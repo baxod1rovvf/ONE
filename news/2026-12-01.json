@@ -1,0 +1,295 @@
+{
+ "date": "2026-12-01",
+ "generatedAt": "2026-12-01T17:27:40.713Z",
+ "fact": {
+  "key": "Hippos make their own sunscreen",
+  "title": "Hippos make their own sunscreen",
+  "text": "Their skin gives off a red-orange fluid that protects it from the sun.",
+  "source": "Wikipedia",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Portrait_Hippopotamus_in_the_water.jpg/960px-Portrait_Hippopotamus_in_the_water.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "imageSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Portrait_Hippopotamus_in_the_water.jpg/330px-Portrait_Hippopotamus_in_the_water.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "url": "https://en.wikipedia.org/wiki/Hippopotamus",
+  "lang": "en",
+  "tr": {
+   "uz": {
+    "title": "Begemotlar oʻzlarining quyosh kremlarini ishlab chiqaradilar",
+    "text": "Ularning terisi quyoshdan himoya qiluvchi qizil-toʻq sariq rangli suyuqlik chiqaradi."
+   }
+  }
+ },
+ "items": [
+  {
+   "id": "1as2oyj",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Natija",
+   "short": "Natija - 2026 - Janubiy Koreya - Yaponiya",
+   "title": "Korea Republic v Japan - FIFA U-17 World Cup 2026",
+   "summary": "Enjoy all goals and match highlights from Korea Republic vs Japan in the Round of 32 of the FIFA U-17 World Cup Qatar 2026. Japan beat Korea Republic 3-0 at Aspire Zone in Doha. Kakeru Saito scored in the first half, Riku Nakashima added a second and Eito Takaki got the third in stoppage time. Japan go through to the…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/mXTLQaEUoVs/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=mXTLQaEUoVs",
+   "source": "FIFA",
+   "publishedAt": "2026-12-01T17:15:07.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "mXTLQaEUoVs"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Koreya Respublikasi - Yaponiya - FIFA U-17 Jahon chempionati 2026",
+     "summary": "Qatar—2026 FIFA U-17 Jahon chempionati 32-turi doirasidagi Koreya Respublikasi va Yaponiya oʻrtasidagi barcha gollar va oʻyinning muhim lavhalaridan bahramand boʻling. Yaponiya Dohadagi Aspire Zone stadionida Koreya Respublikasini 3:0 hisobida magʻlub etdi. Birinchi boʻlimda Kakeru Saito, ikkinchi boʻlimda Riku Nakashima, qoʻshib berilgan vaqtda esa Eito Takaki uchinchi golni kiritdi. Yaponiya oʻtadi ..."
+    }
+   }
+  },
+  {
+   "id": "qrn9hh",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Bellingham",
+   "title": "'Bellingham would never lie' - Mourinho defends red card",
+   "summary": "Jose Mourinho says Jude Bellingham \"would never lie\" to him as Real Madrid hope to have his red card against Alaves overturned.",
+   "body": [
+    "Bellingham is currently facing a suspension that would rule him out of Wednesday's La Liga trip to Real Sociedad.",
+    "However, Real Madrid have appealed the decision and are awaiting the outcome, with Mourinho confirming the player would still travel with the squad.",
+    "\"I need to have this hope that he can play,\" he added.",
+    "\"I just hope that now they can be fair because we already suffered one injustice in that game.",
+    "\"We will fight until the end, regardless of the decisions.\"",
+    "Mourinho was critical of the referee's handling of the incident, suggesting Grado had been given insufficient access to different camera angles before making his decision.",
+    "He revealed: \"Jude's parents were watching the game in Germany and they sent him the video involving that play immediately. I saw it before the post-match press conference that day.",
+    "\"I was already asked today if I thought it was normal for the referee to only have one angle and one replay, because apparently, in Germany, they had seen much more than the referee who officiated this game.",
+    "\"So why did he only see that one image when people in another country had more access to images than the referee? That wasn't just the case in Germany. I'm pretty sure people in other countries saw more, too.",
+    "\"The father of our player saw much more than the referee did.\""
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8d45/live/840052c0-eda0-11f1-b42b-bf3e2a1d8570.jpg",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cw7v2men5pnyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "publishedAt": "2026-12-01T17:21:50.000Z",
+   "video": null,
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "\"Bellingem hech qachon yolgʻon gapirmaydi\" - Mourino qizil kartochkani himoya qildi",
+     "summary": "Joze Mourinoning aytishicha, Jude Bellingem unga \"hech qachon yolgʻon gapirmaydi\", chunki \"Real\" \"Alaves\"ga qarshi oʻyinda olgan qizil kartochkasini bekor qilishga umid qilmoqda.",
+     "body": [
+      "Ayni damda Bellingem diskvalifikatsiyaga duchor boʻlib, u chorshanba kungi La Liga doirasidagi \"Real Sosedad\"ga safarda qatnasha olmaydi.",
+      "Biroq, \"Real Madrid\" qaror ustidan apellyatsiya berdi va natijani kutmoqda, Mourino esa futbolchi hali ham jamoa bilan birga borishini tasdiqladi.",
+      "\"U oʻynashi mumkinligiga umid qilishim kerak\", deya qoʻshimcha qildi u.",
+      "\"Umid qilamanki, endi ular adolatli boʻlishadi, chunki biz oʻsha oʻyinda bir marta adolatsizlikka uchragan edik.",
+      "Qarorlar qanday boʻlishidan qat'i nazar, oxirigacha kurashamiz”, - deydi u.",
+      "Mourino hakamning voqeani qanday boshqarishini tanqid qilib, Gradoga qaror qabul qilishdan oldin kameraning turli burchaklaridan yetarlicha foydalanish huquqi berilmaganini aytdi.",
+      "U shunday dedi: \"Judaning ota-onasi Germaniyadagi oʻyinni tomosha qilishdi va ular darhol unga oʻsha oʻyin ishtirokidagi videoni yuborishdi. Oʻsha kuni oʻyindan keyingi matbuot anjumani oldidan buni koʻrdim.",
+      "\"Bugun mendan hakamning faqat bitta burchak va bitta takroriy oʻyinga ega boʻlishini normal deb oʻylaysizmi, deb soʻrashdi, chunki Germaniyada ular ushbu oʻyinni boshqargan hakamdan koʻra koʻproq narsani koʻrishgan.",
+      "“Xoʻsh, nega u boshqa davlatdagi odamlar hakamdan koʻra koʻproq tasvirlarga kirish imkoniga ega boʻlganida, u faqat bitta rasmni koʻrdi? Bu faqat Germaniyada emas edi. Ishonchim komilki, boshqa mamlakatlardagi odamlar ham koʻproq narsani koʻrgan.",
+      "– Futbolchimizning otasi hakamdan koʻra koʻproq narsani koʻrdi."
+     ]
+    }
+   }
+  },
+  {
+   "id": "j3ubtl",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - 2026 - Chelsea",
+   "title": "November Goal of the Month - Chelsea FC 2026/27",
+   "summary": "🤔 Which goal is your favourite from November? You decide... GOALS: 0:00 - GOAL 1 - Ibrahim Rabbaj vs Flora Tallinn U19s (h) - UEFA Youth League qualifying 0:24 - GOAL 2 - Chizaram Ezenwata vs Tottenham Hotspur U21s (a) - Premier League 2 0:43 - GOAL 3 - Reggie Watson vs Arsenal U18s (h) - U18 Premier League 1:02…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/HXHq5QNuqH0/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=HXHq5QNuqH0",
+   "source": "Chelsea FC",
+   "publishedAt": "2026-12-01T17:00:32.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "HXHq5QNuqH0"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Noyabr oyining eng yaxshi goli - \"Chelsi\" 2026/27",
+     "summary": "🤔 Noyabr oyidan qaysi gol sizga yoqadi? Siz qaror qilasiz... GOLLAR: 0:00 - GOL 1 - Ibrohim Rabbaj - Flora Tallin U19 (h) - UEFA Yoshlar ligasi saralashi 0:24 - GOL 2 - Chizaram Ezenvata - Tottenxem U21 (a) - Premer-liga 2 (a) 0:43 - Arsenal3 - Reggio 8 - GOL U18 Premer-liga 1:02…"
+    }
+   }
+  },
+  {
+   "id": "2j7iri",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Scot Prem: OʻNil jarima sharhlarini…",
+   "title": "Scot Prem: O'Neill faces possible ban as SFA to review penalty comments",
+   "summary": "",
+   "body": null,
+   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-oneill-celtic_7420037.jpg?20261129190539",
+   "url": "https://www.skysports.com/football/live-blog/12040/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
+   "source": "Sky Sports",
+   "publishedAt": "2026-12-01T17:05:00.000Z",
+   "video": null,
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Scot Prem: OʻNil jarima sharhlarini koʻrib chiqish uchun SFA sifatida taqiqlanishi mumkin"
+    }
+   }
+  },
+  {
+   "id": "1qp7u8m",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - U Bundesliga va Germaniya terma jamoasi…",
+   "title": "HE Is TAKING OVER the Bundesliga and the German National Team I Brajan Gruda",
+   "summary": "Brajan Gruda has got defenders on strings! Quick feet, incredible close control and the confidence to take on anyone – Brajan Gruda has all the ingredients to keep defenders guessing. The young German talent combines flair, creativity and an eye for goal to make things happen whenever he gets on the ball. We’re…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/wCGVdIMCkhs/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=wCGVdIMCkhs",
+   "source": "Bundesliga",
+   "publishedAt": "2026-12-01T13:00:27.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "wCGVdIMCkhs"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "U Bundesliga va Germaniya terma jamoasi I Brayan Grudani Oʻz zimmasiga olmoqda",
+     "summary": "Brayan Gruda himoyachilarga ega! Tez oyoqlar, aql bovar qilmaydigan darajada yaqin nazorat va har kimni qabul qilish uchun ishonch - Brajan Gruda himoyachilarni taxmin qilish uchun barcha ingredientlarga ega. Nemis yosh iste'dodi oʻzida qobiliyat, ijodkorlik va maqsad sari intilishni oʻzida mujassamlashtirib, har safar toʻpga tushganda hammasini amalga oshiradi. Biz…"
+    }
+   }
+  },
+  {
+   "id": "aypl3c",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - 2026 - Raphinha",
+   "title": "TODOS LOS GOLES de la JORNADA 14 - LALIGA EA SPORTS 2026/27",
+   "summary": "Raphinha anotó un impresionante hat-trick en la contundente victoria por 5-1 del FC Barcelona sobre el RC Deportivo, Pablo García marcó dos espectaculares goles desde fuera del área en la remontada por 3-1 del Real Racing Club ante el Levante UD, y el Athletic Club se llevó un emocionante triunfo por 4-3 frente al…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/AEYXlIDVyRw/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=AEYXlIDVyRw",
+   "source": "LaLiga",
+   "publishedAt": "2026-12-01T11:00:22.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "AEYXlIDVyRw"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "TODOS LOS GOLES de la JORNADA 14 - LALIGA EA SPORTS 2026/27",
+     "summary": "Raphinha anotó un impressionante het-trick and la contundente victoria for 5-1 del FC Barcelona sobre el RC Deportivo, Pablo Garcia Marco dos espectaculares golles desde desde fuera del área and la remontada fuera del área and la remontada 3-1 del Realvante Club, AUDill. 4-3 marta emosionante triunfo al…"
+    }
+   }
+  },
+  {
+   "id": "1aoyfhc",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Husanov",
+   "title": "Husanov kuchli uchlikda: Li Kang In Osiyoning eng yaxshi futbolchisi deb topildi",
+   "summary": "“Atletiko” futbolchisi Li Kang In dunyo boʻylab sport jurnalistlari oʻrtasida oʻtkazilgan soʻrovnomada Osiyoning eng yaxshi futbolchisi deb topildi . Xalqaro sport matbuoti assotsiatsiyasi (AIPS) 1-dekabr kuni 2026-yilgi Asian Golden Player mukofoti uchun oʻtkazilgan ovoz berish natijalarini e’lon qildi. Unda 83…",
+   "body": [
+    "“Atletiko” futbolchisi Li Kang In dunyo boʻylab sport jurnalistlari oʻrtasida oʻtkazilgan soʻrovnomada Osiyoning eng yaxshi futbolchisi deb topildi.",
+    "Xalqaro sport matbuoti assotsiatsiyasi (AIPS) 1-dekabr kuni 2026-yilgi Asian Golden Player mukofoti uchun oʻtkazilgan ovoz berish natijalarini e’lon qildi. Unda 83 mamlakatdan 246 nafar jurnalist ishtirok etdi. Li Kang In jami 353 ochko toʻplab, birinchi oʻrinni egalladi.",
+    "Ovoz berish yakunlariga koʻra, “Bavariya” himoyachisi Kim Min Je 163 ochko bilan ikkinchi, “Manchester Siti”ning oʻzbekistonlik himoyachisi Abduqodir Husanov esa 140 ochko bilan uchinchi oʻrinni egalladi.",
+    "Shuningdek, sovrin uchun Eldor Shomurodov va Abbosbek Fayzullayev ham da’vogarlik qilayotgan edi. Yakunda Shomurodov 14-pogʻonani egallagan boʻlsa (60 ochko), Fayzullayev 20-oʻrinni band etdi (36 ochko).",
+    "AIPS Media",
+    "Asian Golden Player mukofoti avval Asian Golden Globe Awards deb atalgan. Oʻtgan yilga qadar gʻolib Xitoyning Titan Sports nashri tomonidan aniqlab kelingan.",
+    "Fransiyaning France Football nashri tomonidan topshiriladigan “Oltin toʻp” mukofotidan ilhomlangan Titan Sports 2013-yildan buyon Osiyoning eng yaxshi futbolchisini aniqlab keladi.",
+    "Bu yil esa turli mamlakatlar jurnalistlarining ishtirokini kengaytirish maqsadida AIPS va AIPS Sport Media Asia tashkilotlari loyihaning hamkor tashkilotchilariga aylandi.",
+    "Ovoz berishda oʻtgan yilning 1-sentyabridan joriy yilning 31-avgustiga qadar koʻrsatgan natijalariga koʻra, Osiyo futbol konfederatsiyasiga (OFK) a’zo mamlakatlar vakili boʻlgan 30 nafar futbolchi nomzod sifatida tanlab olindi. Har bir jurnalist nomzodlar orasidan eng yaxshi uch nafar futbolchini belgiladi. Birinchi oʻringa 5, ikkinchi oʻringa 3, uchinchi oʻringa esa 1 ochko berildi.",
+    "Li Kang In ushbu sovrinni ilk bor qoʻlga kiritdi. U 2025/2026-yilgi mavsumdagi oʻyinlari uchun e’tirof etildi. Futbolchi oʻsha mavsumda “PSJ” safida ketma-ket ikkinchi marta UEFA Chempionlar Ligasida, shuningdek, ketma-ket uchinchi bor Fransiya chempionatida gʻolib chiqishga hissa qoʻshgan.",
+    "Mukofotning rekordchisi, 2014-yildan oʻtgan yilga qadar jami 10 marta gʻolib chiqqan Son Hyon Min bu yilgi ovoz berishda 88 ochko bilan 11-oʻrinni band etdi."
+   ],
+   "image": "https://gocdn.daryo.uz/large/2026/12/01/15d4631ff14117ead028760b94e3c7ed1343654b9a397789dee56a7fe2c0cfc9.webp",
+   "url": "https://daryo.uz/2026/12/01/husanov-kuchli-uchlikda-li-kang-in-osiyoning-eng-yaxshi-futbolchisi-deb-topildi/",
+   "source": "Daryo",
+   "publishedAt": "2026-12-01T17:01:56.000Z",
+   "video": null,
+   "lang": "uz",
+   "tr": {}
+  },
+  {
+   "id": "3bn4vi",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - Premer-liga tarixidagi har bir…",
+   "title": "EVERY Direct Corner Goal in Premier League History!",
+   "summary": "Love this video? Have you ever heard of an Olympico? That is exactly what these players have achieved, scoring directly from a corner! Did they shoot, or were they completely unintentional, we'll never know... 0:00 James Maddison Spurs v Sunderland 0:13 Noni Madueke Arsenal v Leeds 0:24 Bruno Guimaraes Newcastle v…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/giqC_oz96xA/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=giqC_oz96xA",
+   "source": "Premier League",
+   "publishedAt": "2026-12-01T10:10:13.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "giqC_oz96xA"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Premer-liga tarixidagi har bir toʻgʻridan-toʻgʻri burchak gol!",
+     "summary": "Bu video yoqdimi? Olimpiko haqida eshitganmisiz? Bu oʻyinchilar toʻgʻridan-toʻgʻri burchakdan gol urishga erishdilar! Ular oʻq uzganmi yoki bexosdan boʻlganmi, biz hech qachon bilmaymiz... 0:00 Jeyms Maddison Shpurs – “Sanderlend” 0:13 Noni Madueke “Arsenal” – “Lids” 0:24 Bruno Gimaraysh “Nyukasl” –…"
+    }
+   }
+  },
+  {
+   "id": "tgkck1",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Shavkat Mirziyoyev Yangi Toshkentda…",
+   "title": "Shavkat Mirziyoyev Yangi Toshkentda qurilayotgan futbol stadionini borib koʻrdi",
+   "summary": "Shavkat Mirziyoyev Yangi Toshkentda barpo etilayotgan 55 ming oʻrinli futbol stadioni qurilishi bilan tanishdi. Pastki tribunalari 96, yuqorisi 87 foizga tayyor boʻlgan majmuada tom oʻrnatish ishlari boshlangan. Prezident bu tribunalari toʻliq tom bilan yopiladigan Oʻzbekistondagi ilk yirik arena ekanini qayd etdi.",
+   "body": [
+    "Oʻzbekiston prezidenti Shavkat Mirziyoyev Yangi Toshkentda barpo etilayotgan futbol stadioni qurilishining borishi bilan tanishdi. Bu haqda Prezident matbuot xizmati xabar berdi.",
+    "Maʼlum qilinishicha, Yangi Toshkentda 55 ming tomoshabinga moʻljallangan zamonaviy futbol stadioni qurilmoqda. 2025 yil noyabr oyida tamal toshi qoʻyilgan mazkur olti qavatli majmua 21,5 gektar maydonni egallaydi va mamlakatdagi eng yirik futbol arenasiga aylanadi. Qiyoslash uchun, «Paxtakor» stadioni 35 ming, «Bunyodkor» stadioni esa 34 ming tomoshabinni sigʻdiradi.",
+    "Loyiha 2027 yilda Oʻzbekiston va Ozarbayjon mezbonlik qiladigan 20 yoshgacha boʻlgan futbolchilar oʻrtasidagi jahon chempionatiga tayyorgarlik doirasida amalga oshirilmoqda. Musobaqa oʻyinlari har ikki mamlakatda uchtadan stadionda oʻtkaziladi. FIFA talablariga koʻra, turnirning yarim final va final bahslari kamida 50 ming tomoshabinni sigʻdira oladigan arenalarda oʻtkazilishi lozim va yangi stadion aynan ushbu talablarga muvofiq bunyod etilmoqda.",
+    "Infratuzilma va texnik imkoniyatlar",
+    "Qurilish ishlari Turkiyaning «Koch Construction» kompaniyasi tomonidan olib borilmoqda. Arena yopiq turda loyihalashtirilgan boʻlib, tribunalar toʻliq tom bilan qoplanadi. Yuqori qavatlardagi sektorlarga chiqishni yengillashtirish maqsadida eskalatorlar oʻrnatiladi. Shuningdek, stadion atrofida metro infratuzilmasi va mehmonxonalar barpo etilishi rejalashtirilgan. Majmua ishga tushirilgach, 250 ta yangi ish oʻrni yaratiladi.",
+    "Hududda oʻlchami 105×68 metr boʻlgan gibrid chimli futbol maydoni, uchta mashgʻulot maydoni va avtoturargoh barpo etilmoqda. Energiya taʼminoti uchun 10 megavatt quvvatga ega quyosh elektr stansiyasi quriladi, stadion faoliyatini samarali boshqarishda esa «aqlli» tizimlardan foydalaniladi.",
+    "Qurilish jarayoni va prezident topshiriqlari",
+    "Ayni paytda qurilishga 2 ming 330 nafar mutaxassis va quruvchi jalb etilgan. Majmuaning sakkizta blokida temir-beton karkaslarni barpo etish ishlari toʻliq yakunlanib, pastki tribunalar 96 foizga, yuqori tribunalar 87 foizga bitkazilgan. Hozirda tom konstruksiyalarini oʻrnatish ishlari davom etmoqda.",
+    "Tashrif davomida prezidentga stadion qurilishining navbatdagi bosqichlari, xususan, mahalliy iqlim sharoitiga mos sifatli chim qoplamasini yotqizish va uni parvarishlash, tomoshabinlar uchun zarur qulayliklar yaratish boʻyicha rejalar haqida axborot berildi.",
+    "Shavkat Mirziyoyev bu mamlakatda tribunalari toʻliq tom bilan qoplanadigan ilk yirik futbol arenasi ekanini taʼkidlab, qurilishning har bir bosqichida sifat va xavfsizlik talablariga qatʼiy rioya etish, muxlislar uchun qulay sharoit yaratish zarurligini qayd etdi. Mutasaddilarga qurilish ishlarini sifatli yakunlash, stadion atrofini obodonlashtirish va koʻkalamzorlashtirish boʻyicha koʻrsatmalar berildi."
+   ],
+   "image": "https://www.gazeta.uz/media/img/2026/12/0il4fdpk27ch62yo2nt17961255957795_212158_og.webp?r=1796126550",
+   "url": "https://www.gazeta.uz/uz/2026/12/01/stadion/",
+   "source": "Gazeta.uz",
+   "publishedAt": "2026-12-01T11:53:00.000Z",
+   "video": null,
+   "lang": "uz",
+   "tr": {}
+  },
+  {
+   "id": "pxhjb0",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Lahza",
+   "short": "Lahza - Arsenal",
+   "title": "Sol Campbell: The Arsenal Defender Who Could Do It All - Premier League Hall Of Fame",
+   "summary": "Sol Campbell: The defender who could do it all! A compilation illustrating why the former Arsenal star has been inducted into the Premier League Hall Of Fame! What’s your favourite Sol Campbell moment? Let us know in the comments. This is the Official YouTube channel for Arsenal Football Club. For more match action…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/ILawDOzNNwQ/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=ILawDOzNNwQ",
+   "source": "Arsenal",
+   "publishedAt": "2026-12-01T08:01:25.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "ILawDOzNNwQ"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Sol Kempbell: \"Arsenal\" himoyachisi, u hammasini qila oladi - Premer-liga shon-sharaf zali",
+     "summary": "Sol Kempbell: Hammasini qila oladigan himoyachi! \"Arsenal\"ning sobiq yulduzi nima uchun Premer-liga Shon-sharaf zaliga kiritilganini koʻrsatuvchi kompilyatsiya! Sizning sevimli Sol Kempbell lahzalaringiz qaysi? Izohlarda bizga xabar bering. Bu \"Arsenal\" futbol klubining rasmiy YouTube kanali. Batafsil oʻyin uchun…"
+    }
+   }
+  }
+ ]
+}
