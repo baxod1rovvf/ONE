@@ -1,0 +1,374 @@
+{
+ "date": "2026-12-06",
+ "generatedAt": "2026-12-06T08:55:34.371Z",
+ "fact": {
+  "key": "A dog found the stolen World Cup",
+  "title": "A dog found the stolen World Cup",
+  "text": "In 1966 the stolen Jules Rimet Trophy was found under a hedge in London by a dog called Pickles.",
+  "source": "Wikipedia",
+  "image": null,
+  "url": "https://en.wikipedia.org/wiki/Pickles_(dog)",
+  "lang": "en",
+  "tr": {
+   "uz": {
+    "title": "It oʻgʻirlangan jahon chempionatini topdi",
+    "text": "1966 yilda oʻgʻirlangan Jyul Rime kubogi Londondagi toʻsiq ostidan Pickles ismli it tomonidan topilgan."
+   }
+  }
+ },
+ "items": [
+  {
+   "id": "1795kwu",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Natija",
+   "short": "Natija - Unai Emeri - bu Aura qiroli",
+   "title": "Unai Emery Is The Aura King",
+   "summary": "Love this video? Three goals in 16 minutes from Aston Villa to rescue a point after trailing 3-0 against Crystal Palace. Unai Emery was the coolest man when the leveller went in.",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/ZL0U4X2AMjs/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/ZL0U4X2AMjs",
+   "source": "Premier League",
+   "publishedAt": "2026-12-06T08:15:39.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "ZL0U4X2AMjs"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Unai Emeri - bu Aura qiroli",
+     "summary": "Bu video yoqdimi? \"Aston Villa\"dan 16 daqiqada uchta gol \"Kristal Pelas\"ga qarshi oʻyinda 3:0 hisobida ortda qolgan ochkoni saqlab qoldi. Unai Emeri tekislovchi kirganida eng zoʻr odam edi."
+    }
+   }
+  },
+  {
+   "id": "1a073t",
+   "side": "football",
+   "topic": "news",
+   "kind": "Natija",
+   "short": "Natija - Rose LIVE Janubiy Afrikada DP World…",
+   "title": "Rose chases DP World Tour victory in South Africa LIVE!",
+   "summary": "",
+   "body": null,
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-justin-rose-golf_7425777.jpg?20261206060416",
+   "url": "https://www.skysports.com/golf/live-blog/12040/13620651/nedbank-golf-challenge-live-latest-scores-highlights-as-justin-rose-bryson-dechambeau-chase-dp-world-tour-win",
+   "source": "Sky Sports",
+   "publishedAt": "2026-12-06T08:45:00.000Z",
+   "video": null,
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Rose LIVE Janubiy Afrikada DP World Tour gʻalabasini ta'qib qilmoqda!"
+    }
+   }
+  },
+  {
+   "id": "1ttqw8e",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - 2026 - Meksika - Janubiy Koreya",
+   "title": "Every Stunner From Group A - Mexico, Czechia, South Korea, South Africa - 2026 World Cup",
+   "summary": "Missed the action from Group A at the 2026 FIFA World Cup? Revisit the best goals! FIFA World Cup: FIFA Women’s World Cup: FIFA Club Football:",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/wpDoza627eg/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=wpDoza627eg",
+   "source": "FIFA",
+   "publishedAt": "2026-12-06T06:30:40.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "wpDoza627eg"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "A guruhidagi har bir ajoyib oʻyinchi - Meksika, Chexiya, Janubiy Koreya, Janubiy Afrika - JCh-2026",
+     "summary": "2026 yilgi futbol boʻyicha jahon chempionatida A guruhidagi oʻyinni oʻtkazib yubordingizmi? Eng yaxshi maqsadlarni qayta koʻrib chiqing! FIFA Jahon kubogi: FIFA ayollar oʻrtasidagi Jahon chempionati: FIFA klub futboli:"
+    }
+   }
+  },
+  {
+   "id": "1noamwp",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Plymouth Parkway - millionlarsiz Yaqin…",
+   "title": "Plymouth Parkway - a Middle East takeover without the millions",
+   "summary": "Plymouth Parkway's Kuwaiti owner Muizz Mirza tells BBC Sport why he feels his model for the club will bring success.",
+   "body": [
+    "Plymouth Parkway - a Middle East takeover without the millions",
+    "Image source, Shutterstock",
+    "Muizz Mirza hopes to eventually guide Plymouth Parkway into the National League or English Football League",
+    "ByBrent Pilnick",
+    "BBC Sport, South West",
+    "\"Someone coming in with money doesn't make you sustainable,\" Plymouth Parkway's co-chairman Mark Russell explained a few moments after his side had reached the second round of the FA Cup last month.",
+    "The Southern League Premier Division South side have come a long way from the park team set up less than 40 years ago.",
+    "Now they host League Two side Barnet for a place in the third round of the FA Cup (17:30 GMT kick-off), but their Middle East-backed ambitions do not end with a dream of a tie at a Premier League side.",
+    "\"When it comes to chucking millions, we could do that, but we don't want to do that,\" explains the club's new majority shareholder Muizz Mirza from his base in Kuwait.",
+    "Having studied in England, Mirza returned to his homeland and set up a company that helps students from the Middle East and South Asia get places at universities in the West.",
+    "While in England, he fell in love with football and the idea of owning a club - and after approaching more than 20 around England he finally found one in Parkway that believed in his idea.",
+    "Now he hopes that by setting up football academies with Parkway in places such as Kuwait, India, Pakistan and Brunei, he can find good young footballers who can earn a place at a UK university and play football for Parkway at the same time - bolstering his side while taking advantage of an untapped market.",
+    "\"We're focusing on the essential things that clubs miss out on, even clubs above us, they don't have these structures in place,\" he says.",
+    "\"They don't have the academy models in place internationally, they don't have a lot of other things that we're doing on the right track to get the players out there.",
+    "\"We want to give chances to players out here in the Middle East, we want to make sure that we get players from Pakistan, India, Brunei, South Asia.",
+    "\"Since I bought Parkway there've been millions and millions of emails coming saying 'why don't you buy our club as well?'.",
+    "\"Not a lot of clubs were interested, thinking 'he's not doing the right thing or he doesn't have the right financial model to do it', but now as they've seen Parkway doing well, everyone wants to jump on the same boat as us.\"",
+    "Parkway's rise up the leagues has been impressive - they were playing in the 10th tier less than a decade ago but have won promotion through the Western League and the lower tier of the Southern League to find themselves in the seventh tier.",
+    "They are currently fifth in their division with games in hand on the sides above them and an ambition to keep climbing up the leagues.",
+    "\"I said all along we probably need something different to take the club forward a little bit further,\" says Russell.",
+    "\"When we were talking about it I was like 'if someone turns up with with money to put into the football club is that the right thing?'.",
+    "\"I said 'no it's not, we need someone who's going to bring a different business model', and Muizz turned up.\"",
+    "Since then, the local businessman has been busy jetting between Devon and the Middle East helping lay the foundations that he hopes will see Parkway's unique model grow and enable Plymouth's second club after Argyle to push towards the National League and eventually the English Football League.",
+    "\"I was in Kuwait and I went and watched a school tournament and I saw a lad that took on the whole team with both feet, ran around every player and put the ball in the back of the net,\" he says.",
+    "\"I thought 'that's a lad that's got an opportunity to actually come and be part of a football club that want to give people that opportunity'.",
+    "\"I think that something that Muizz has brought to the club is that it has opened our eyes to the market that is there.",
+    "\"I think that's really important because as you start looking at how we can progress this football club forward we need to have different opportunities, we need to look at different markets.\"",
+    "'We want to make sure we have the right financial structure'",
+    "Image source, Shutterstock",
+    "Plymouth Parkway's top scorer Andrew 'Rocky' Neal (right) scored both the goals as they beat Berkhamsted 2-1 in the first round",
+    "But while plans and aims to bring in talented young students from overseas are good for the future, they will take time to bear fruit.",
+    "The reality for Mirza and Parkway is that if they want to be promoted they will have to find the money to pay players who are capable of moving them up the tiers of the English pyramid.",
+    "\"Someone who's a mid-table side in National League South or upper mid-table, they're spending somewhere around £800,000,\" claims Mirza.",
+    "\"We want to make sure that we are in that position when we go into the next league, rather than just going there and showing ourselves up, we want to make sure we have the right financial structure and we are ready for that.",
+    "\"So my job when I came on board was we wanted to make sure within the next 12 months, let's say if you are promoted, it's great. If you don't, we want to make sure that we get the finances until we're ready for the next season.",
+    "\"It's not the very next season, but our academies and all of these, they give us a bit of a push from basically getting the right players in.",
+    "\"So if we've got an amazing player somewhere in Pakistan or India or Kuwait, who's basically at the level of someone in National League, that gives us an extra bit of push that we don't have to overspend on our budget, but at the same time we've got our own academy graduate.\"",
+    "'People don't realise how much an FA Cup run means to a non-league club'",
+    "Image source, Shutterstock",
+    "Plymouth Parkway had never reached the first round of the FA Cup before this year",
+    "Having beaten Berkhamsted live on television in the last round, Parkway will be televised again on Sunday against League Two's second-placed side Barnet.",
+    "It gives the club an extra financial windfall to help with their ambitions. They have guaranteed themselves just under £200,000 in prize money and television fees alone so far.",
+    "Should they reach round three, that would rise to a minimum of £283,625 before any more television exposure, win bonuses or any gate receipts that may come if they get a lucrative tie away at a big club.",
+    "\"I think when you're in round two, you've got to believe you can get into round three,\" says Russell.",
+    "\"Barnet's going to be a tough test. We've played them before, we lost to them in the FA Trophy a few years ago.",
+    "\"But I think anybody coming down here is going to find Bolitho Park a little bit intimidating.",
+    "\"The players will never believe they've lost the game until the full-time whistle goes and I think the players really care about this football club.",
+    "\"So Barnet will come down here and they'll get a good game. I believe we'll give them a battle and you just hope that you can get the result on the night.\"",
+    "And what would be a dream tie for the Devon side should they reach the third round when sides from the Premier League and Championship enter the competition?",
+    "\"With the amount of people around this football club that seem to support Chelsea, I think it'd probably be a Chelsea game, wouldn't it?\" jokes Russell.",
+    "\"I've never really had a Premier League club, I was a Plymouth Argyle fan for years and then came here.",
+    "\"If we can get a good tie, that would obviously help us massively. I think that's the thing, people don't realise how much an FA Cup run means to a non-league club.",
+    "\"Financially it makes a massive difference.",
+    "\"Some of the supporters maybe in the Premier League don't realise that to clubs like ourselves this this can set you up for a couple of years and it can allow you to build the infrastructure to put you forward for the next 10, so it is a massive day for the football club.\"",
+    "More on this story"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/646e/live/b7ab0560-eccf-11f1-9bde-a990e3a760d4.jpg",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqj9m7zvpk2mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "publishedAt": "2026-12-06T08:35:58.000Z",
+   "video": null,
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Plymouth Parkway - millionlarsiz Yaqin Sharqni egallash",
+     "summary": "Plymouth Parkwayning Quvaytlik egasi Muizz Mirza BBC Sportga nima uchun oʻzining klub uchun namunasi muvaffaqiyat keltirishiga ishonishini aytdi.",
+     "body": [
+      "Plymouth Parkway - millionlarsiz Yaqin Sharqni egallash",
+      "Rasm manbai, Shutterstock",
+      "Muizz Mirza oxir-oqibat Plimut Parkveyni Milliy ligaga yoki Angliya futbol ligasiga olib borishga umid qilmoqda",
+      "Brent Pilnik tomonidan",
+      "BBC Sport, janubi-gʻarbiy",
+      "Plymouth Parkway hamraisi Mark Rassell oʻtgan oy Angliya kubogining ikkinchi bosqichiga chiqqanidan keyin bir necha daqiqadan soʻng: \"Pul bilan kelgan kimdir sizni barqaror qilmaydi\", dedi.",
+      "Janubiy Liga Premer-divizionining janubiy tomoni 40 yildan kamroq vaqt oldin tashkil etilgan park jamoasidan uzoq yoʻlni bosib oʻtdi.",
+      "Endi ular Angliya kubogining uchinchi bosqichiga chiqish uchun Ikkinchi liga vakili Barnetni qabul qilishadi (GMT soat 17:30), ammo ularning Yaqin Sharqdagi ambitsiyalari Premer-liga jamoasi bilan durang oʻynash orzusi bilan tugamaydi.",
+      "\"Millionlab pul yigʻish haqida gap ketganda, biz buni qilishimiz mumkin edi, lekin biz buni xohlamaymiz\", deb tushuntiradi klubning yangi asosiy aktsiyadori Muizz Mirza Quvaytdagi bazasidan.",
+      "Angliyada tahsil olib, Mirza vataniga qaytib, Yaqin Sharq va Janubiy Osiyodan kelgan talabalarga Gʻarbdagi universitetlarga oʻqishga kirishda yordam beruvchi kompaniya tashkil qiladi.",
+      "Angliyada boʻlganida, u futbolga va klubga egalik qilish gʻoyasiga oshiq boʻldi - va Angliya boʻylab 20 dan ortiqroqqa yaqinlashgach, nihoyat Parkwayda uning gʻoyasiga ishonadigan klubni topdi.",
+      "Endi u Quvayt, Hindiston, Pokiston va Bruney kabi joylarda Parkway bilan futbol akademiyalarini tashkil etish orqali Buyuk Britaniya universitetida joy topa oladigan va bir vaqtning oʻzida Parkwayda futbol oʻynay oladigan yaxshi yosh futbolchilarni topishiga umid qilmoqda - bu oʻz tomonini mustahkamlab, foydalanilmagan bozor imkoniyatlaridan foydalangan holda.",
+      "\"Biz asosiy e'tiborni klublar oʻtkazib yuboradigan narsalarga qaratmoqdamiz, hatto bizdan yuqoridagi klublar ham, ularda bunday tuzilmalar yoʻq\", deydi u.",
+      "\"Ularda xalqaro miqyosda akademiya modellari yoʻq, ularda oʻyinchilarni u erga olib chiqish uchun biz toʻgʻri yoʻlda qilayotgan boshqa koʻp narsalar yoʻq.",
+      "“Biz Yaqin Sharqdagi futbolchilarga imkoniyat berishni istaymiz, Pokiston, Hindiston, Bruney va Janubiy Osiyodan futbolchilarni olishimizga ishonch hosil qilishni istaymiz.",
+      "\"Men Parkwayni sotib olganimdan beri millionlab va millionlab elektron pochta xabarlari kelib tushdi. \"Nega bizning klubni ham sotib olmaysiz?\".",
+      "\"U toʻgʻri ish qilmayapti yoki buni amalga oshirish uchun toʻgʻri moliyaviy modelga ega emas\" deb oʻylagan koʻp klublar qiziqish bildirmadi, ammo endi Parkway yaxshi ishlayotganini koʻrib, hamma biz bilan bir qayiqda sakrashni xohlaydi.\"",
+      "Parkwayning ligada yuqoriga koʻtarilishi ta'sirli boʻldi - ular oʻn yildan kamroq vaqt oldin 10-darajada oʻynashgan, ammo Gʻarbiy liga va Janubiy liganing quyi pogʻonasi orqali yettinchi bosqichda koʻtarilishdi.",
+      "Ular hozirda oʻz divizionida beshinchi oʻrinni egallab turishibdi, ularning tepasida oʻyinlar bor va ligada yuqoriga koʻtarilishni davom ettirish niyatida.",
+      "\"Men hamma vaqt aytgandim, ehtimol, klubni biroz oldinga olib borish uchun bizga boshqacha narsa kerak\", - deydi Rassel.",
+      "\"Biz bu haqda gaplashganimizda, men: \"Kimdir futbol klubiga qoʻyish uchun pul topsa, bu toʻgʻrimi?\"",
+      "\"Men \"yoʻq, unday emas, bizga boshqa biznes modelini olib keladigan odam kerak\" dedim va Muizz keldi.\"",
+      "Oʻshandan beri mahalliy tadbirkor Devon va Yaqin Sharq oʻrtasida parvoz qilish bilan band boʻlib, u Parkwayning noyob modeli oʻsib borishiga va Plimutning Argyledan keyin ikkinchi klubiga Milliy Liga va oxir-oqibat Angliya Futbol Ligasi sari intilishga imkon berishiga umid qilayotgan poydevor qoʻyishga yordam beradi.",
+      "\"Men Quvaytda edim va maktab turnirini tomosha qildim va men butun jamoani ikki oyogʻi bilan oʻz zimmasiga olgan, har bir oʻyinchini aylanib oʻtib, toʻpni darvozaga joylab qoʻygan yigitni koʻrdim\", deydi u.",
+      "\"Men\" bu yigit haqiqatan ham kelib, odamlarga shunday imkoniyat berishni xohlaydigan futbol klubining bir qismi boʻlish imkoniyatiga ega\" deb oʻyladim.",
+      "\"Menimcha, Muizz klubga olib kelgan narsa shundaki, u bizning koʻzimizni u yerdagi bozorga ochdi.",
+      "\"Menimcha, bu juda muhim, chunki siz ushbu futbol klubini qanday qilib oldinga siljitishimiz mumkinligini koʻrib chiqishni boshlaganingizda, bizda turli imkoniyatlar boʻlishi kerak, biz turli bozorlarni koʻrib chiqishimiz kerak.\"",
+      "\"Biz toʻgʻri moliyaviy tuzilishga ega ekanligimizga ishonch hosil qilishni xohlaymiz\"",
+      "Rasm manbai, Shutterstock",
+      "\"Plimut Parkuey\"ning eng yaxshi toʻpurari Endryu \"Rokki\" Nil (oʻngda) birinchi turda Berkhamstedni 2:1 hisobida magʻlub etganida ikkala golni ham kiritdi.",
+      "Ammo xorijdan iqtidorli yosh talabalarni olib kelish rejalari va maqsadlari kelajak uchun foydali boʻlsa-da, ular oʻz mevasini berish uchun vaqt talab etadi.",
+      "Mirza va Parkvey uchun haqiqat shundaki, agar ular koʻtarilish istagida boʻlsalar, ularni ingliz piramidasi pogʻonasiga koʻtarishga qodir boʻlgan oʻyinchilarga toʻlash uchun pul topishlari kerak boʻladi.",
+      "\"Milliy Liga Janubiy yoki yuqori oʻrta-jadvalning oʻrta-jadvalining bir tomoni boʻlgan kishi, taxminan 800,000 funt sterling sarflaydi\", - deydi Mirza.",
+      "“Keyingi ligaga oʻtganimizda, oʻzimizni koʻrsatishdan koʻra, toʻgʻri moliyaviy tuzilmaga ega ekanligimizga ishonch hosil qilishni istaymiz va bunga tayyormiz.",
+      "\"Shunday qilib, men bortga kelganimda mening ishim shu ediki, biz keyingi 12 oy ichida, deylik, lavozimga koʻtarilgan boʻlsangiz, bu juda zoʻr. Agar yoʻq boʻlsa, kelasi mavsumga tayyor boʻlgunimizcha moliyaviy yordam olishimizga ishonch hosil qilishni xohlaymiz.",
+      "\"Bu keyingi mavsum emas, lekin bizning akademiyalarimiz va bularning barchasi bizga toʻgʻri oʻyinchilarni jalb qilishda biroz turtki beradi.",
+      "\"Agar bizda Pokiston yoki Hindiston yoki Quvaytda biron bir joyda ajoyib oʻyinchi boʻlsa, u asosan Milliy ligada kimdir darajasida boʻlsa, bu bizga qoʻshimcha turtki beradi, biz byudjetimizni ortiqcha sarflamasligimiz kerak, lekin shu bilan birga bizda oʻz akademiyamiz bitiruvchisi ham bor.\"",
+      "\"Odamlar Angliya kubogi gʻolibi boʻlmagan klub uchun qanchalik muhimligini tushunishmaydi\"",
+      "Rasm manbai, Shutterstock",
+      "Plimut Parkuey bu yilgacha Angliya kubogining birinchi bosqichiga chiqa olmagandi",
+      "Oxirgi turda Berkhamstedni televizor orqali jonli ravishda magʻlub etgan Parkway yakshanba kuni ikkinchi ligada ikkinchi oʻrinni egallagan Barnetga qarshi yana namoyish etiladi.",
+      "Bu klubga oʻz ambitsiyalariga yordam berish uchun qoʻshimcha moliyaviy daromad beradi. Ular hozirgacha faqat mukofot pullari va televidenie toʻlovlari sifatida oʻzlarini 200 000 funt sterlingdan ozroq kafolatlagan.",
+      "Agar ular uchinchi raundga chiqsalar, televizor koʻrishdan, bonuslarni yutib olishdan yoki katta klubda daromadli galstuk oʻynasalar kelishi mumkin boʻlgan har qanday darvozabon kvitansiyalaridan oldin bu kamida 283 625 funtga koʻtariladi.",
+      "\"Menimcha, siz ikkinchi raundda boʻlganingizda, uchinchi bosqichga chiqishingiz mumkinligiga ishonishingiz kerak\", deydi Rassell.",
+      "\"Barnet qiyin sinov boʻladi. Biz ular bilan oldin oʻynaganmiz, bir necha yil oldin Angliya kubogida ularga yutqazgandik.",
+      "\"Ammo menimcha, bu erga kelgan har qanday odam Bolito Parkni biroz qoʻrqitadi.",
+      "\"Oʻyinchilar toʻliq vaqt hushtaklari yangraguncha oʻyinni yutqazganiga hech qachon ishonishmaydi va oʻylaymanki, oʻyinchilar bu futbol klubiga juda gʻamxoʻrlik qilishadi.",
+      "\"Shunday qilib, Barnet bu erga tushadi va ular yaxshi oʻyin koʻrsatadilar. Ishonamanki, biz ularga jang qilamiz va siz kechasi natijaga erishishingizga umid qilasiz.\"",
+      "Premer-liga va chempionat jamoalari musobaqaga kirishsa, Devon jamoasi uchinchi bosqichga chiqsa, orzusi qanday boʻlardi?",
+      "\"Bu futbol klubi atrofida koʻp odamlar \"Chelsi\"ni qoʻllab-quvvatlayotgandek, menimcha, bu \"Chelsi\" oʻyini boʻlardi, shunday emasmi? hazil qiladi Rassell.",
+      "“Men hech qachon Premer-liga klubiga ega boʻlmaganman, men koʻp yillar davomida Plimut Argyle muxlisi boʻlganman va keyin bu erga kelganman.",
+      "\"Agar biz yaxshi durang oʻynay olsak, bu bizga katta yordam berishi aniq. Menimcha, odamlar Angliya kubogida qatnashish ligaga kirmaydigan klub uchun qanchalik muhimligini tushunishmaydi.",
+      "“Moliyaviy jihatdan bu katta farq qiladi.",
+      "\"Balki Premer-ligadagi ba'zi tarafdorlar oʻzimizga oʻxshagan klublar uchun bu sizni bir necha yilga tayyorlab qoʻyishi va sizni keyingi 10 yilga oldinga olib chiqish uchun infratuzilmani yaratishga imkon berishini tushunishmaydi, shuning uchun bu futbol klubi uchun katta kun.\"",
+      "Ushbu hikoya haqida koʻproq"
+     ]
+    }
+   }
+  },
+  {
+   "id": "1m2egly",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Seyv",
+   "short": "Seyv - 2026 - SOʻNGI DAKİKALARDA GOLLAR QOʻYILADI!…",
+   "title": "KEEPER SCORES In LAST Minute! - HANNOVER 96 - HERTHA BSC - Matchday 14 – Bundesliga 2",
+   "summary": "Hannover 96 vs. Hertha BSC – Highlights from Matchday 14! Watch the Bundesliga 2 highlights of Hannover 96 vs. Hertha BSC from Matchday 14 of the 2026/27 season! Goals: 0-1 Brekalo (15'), 0-2 Thorsteinsson (18'), 1-2 Okon (74'), 1-3 Adewumi (75'), 2-3 Thordarson (86'), 3-3 Weinkauf (90+5') We’ve seen another Matchday…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/4NyldUiA41U/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=4NyldUiA41U",
+   "source": "Bundesliga",
+   "publishedAt": "2026-12-05T22:41:52.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "4NyldUiA41U"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "SOʻNGI DAKİKALARDA GOLLAR QOʻYILADI! - GANNOVER 96 - HERTHA BSC - 14-tur - Bundesliga 2",
+     "summary": "Hannover 96 - Gerta BSC - 14-turdan e'tiborga molik lavhalar! 2026/27 yilgi mavsumning 14-turidan boshlab Bundesliganing 2-turidan oʻrin olgan “Gannover 96” – “Gerta” oʻrtasidagi oʻyinni tomosha qiling! Gollar: 0-1 Brekalo (15'), 0-2 Torsteinsson (18'), 1-2 Okon (74'), 1-3 Adevumi (75'), 2-3 Tordarson (86'), 3-3 Vaynkauf (90+5') Biz yana bir oʻyinni koʻrdik..."
+    }
+   }
+  },
+  {
+   "id": "ruvt7u",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Natija",
+   "short": "Natija - Klassik ESTAVAO",
+   "title": "Classic ESTAVAO",
+   "summary": "Chelsea defeat Liverpool 3-0 at Stamford Bridge. --- For all the latest updates, team news and launches, visit:",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/CLUcHY05K9c/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/CLUcHY05K9c",
+   "source": "Chelsea FC",
+   "publishedAt": "2026-12-05T22:10:07.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "CLUcHY05K9c"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Klassik ESTAVAO",
+     "summary": "\"Chelsi\" \"Stemford Brij\"da \"Liverpul\"ni 3:0 hisobida magʻlub etdi. --- Barcha soʻnggi yangilanishlar, jamoa yangiliklari va ishga tushirish uchun tashrif buyuring:"
+    }
+   }
+  },
+  {
+   "id": "1bede1f",
+   "side": "football",
+   "topic": "news",
+   "kind": "Natija",
+   "short": "Natija - Barsa»da yana yirik gʻalaba, «Siti»…",
+   "title": "«Barsa»da yana yirik gʻalaba, «Siti» yana ochko yoʻqotdi",
+   "summary": "Hakamlarning xatolari «Liverpul»ga yordam bermadi va «Chelsi» yirik hisobda gʻalaba qozondi; Italiyada «Komo» autsayderga yutqazdi, «Inter» uchta gol farqini yoʻqqa chiqardi.",
+   "body": [
+    "Hakamlarning xatolari «Liverpul»ga yordam bermadi va «Chelsi» yirik hisobda gʻalaba qozondi; Italiyada «Komo» autsayderga yutqazdi, «Inter» uchta gol farqini yoʻqqa chiqardi.",
+    "Angliya: hal qiluvchi xato",
+    "«Brentford» – «Manchester Siti» 1:1Gollar: Holand, 45 – penalti (0:1). Tiago, 88 (1:1)«Brentford»: Kelleher, van der Berg, Ayer, Lyuis-Potter (Diuf, 67), Kayode, Sangare (Yarmolyuk, 67), Yanelt (Yensen, 80), Damsgor (Fabiu Karvalio, 85), Uattara, Entoni (Shade, 67), Tiago«Manchester Siti»: Donnarumma, Ruben Diash, Geyi, OʻRayli (Sherki, 77), Mateush Nunesh, Anderson, Kovachich (Buaddi, 55), Fernandes (Gvardiol, 66), Semenyo (Doku, 66), Ndiay (Foden, 55), HolandOgohlantirishlar: Yarmolyuk, 90 – Anderson, 78",
+    "Kit Endryus shogirdlari bir hafta ichida APLning birinchi va ikkinchi oʻrindagi jamoalariga qarshi oʻyin oʻtkazdi. Hafta oʻrtasida «Brentford» «Arsenal»ni soʻnggi daqiqalarda gʻalabasiz qoldirgandi (1:1). Hafta oxirida esa «Manchester Siti» «asalarilar» mehmoni boʻldi. Oʻyinning birinchi boʻlimida ikki jamoa darvozasi qarshisida ham bir-biridan xavfli vaziyatlar yuzaga keldi, faqat Kelleher va Donnarummaning seyvlari tabloda hisob ochilmay qolishini taʼminladi. Ammo boʻlim oxirida OʻRayli penalti ishladi. Himoyaga yordam berishga kelgan Entoni jarima maydoni ichida ortidan kelgan raqib futbolchisini koʻrmay qoldi va uning toʻpni tepishga boʻlgan urinishi fol bilan yakunlandi. Holand esa penaltini aniq ijro etib, hisobni ochdi.",
+    "Bu gol norvegiyalik hujumchi uchun APLdagi 124-gol boʻldi va u endi liga tarixidagi eng yaxshi toʻpurarlar yigirmataligiga kirdi.",
+    "Ikkinchi boʻlimda «shaharliklar» oʻyinni nazorat qilishdi va gʻalabani saqlab qoladigandek koʻringandi. Ammo oʻyinning 88-daqiqasida Enso Mareska shogirdlari alamli tarzda gʻalabani qoʻldan boy berishdi. Diufning qanotdan uzatmasini Geyi qaytargandi, ammo toʻp uning jamoadoshi Ruben Diashga tekkan holda yoʻnalishini oʻzgartirdi, mezbonlar hujumchisi Igor Tiago esa shusiz ham darvoza toʻriga kirib ketayotgan toʻpga teginib, oʻz nomiga gol yozdirib qoʻydi.",
+    "Eʼtiborli jihati, «Brentford» har ikki top-raqibga qarshi oʻyinlarda 87:49-daqiqada magʻlubiyatdan qutulib qoldi.",
+    "Qoʻshimcha daqiqalarda esa «Brentford» gʻalabani ilib ketishi ham mumkin edi, ammo Uattara qulay vaziyatda turib toʻgʻri zarba bera olmadi. Endi agar yakshanba kuni «Arsenal» «Tottenhem»ga qarshi derbida gʻalaba qozonadigan boʻlsa, ikkinchi oʻrindagi «Siti» bilan oradagi farqni olti ochkoga yetkazib oladi."
+   ],
+   "image": "https://storage.kun.uz/source/1/jpQNyr1l9BMAeR3OMyBor9rNoezBbCxK.jpg",
+   "url": "https://kun.uz/news/2026/12/06/barsada-yana-yirik-galaba-siti-yana-ochko-yoqotdi-63699",
+   "source": "Kun.uz",
+   "publishedAt": "2026-12-06T08:14:55.000Z",
+   "video": null,
+   "lang": "uz",
+   "tr": {}
+  },
+  {
+   "id": "i9p03t",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Natija",
+   "short": "Natija - Chelsea - Liverpool",
+   "title": "Highlights: Chelsea 3-0 Liverpool - 10-Man Reds lose at Stamford Bridge",
+   "summary": "Watch the key action from Stamford Bridge, where the Bradley Barcola was sent off amongst goals from Moses Caicedo, Emmanuel Emegha & Estevao 🔴 Get closer to LFC this season with All Red Video! Full-match replays, exclusive interviews, live audio and much more available now with a 14 day free trial. - Full details…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/S69BGpOPjXU/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=S69BGpOPjXU",
+   "source": "Liverpool FC",
+   "publishedAt": "2026-12-05T22:00:28.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "S69BGpOPjXU"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Eng muhim voqealar: \"Chelsi\" 3:0 \"Liverpul\" - \"Stemford Brij\"da 10 kishilik \"qizillar\" magʻlub boʻldi",
+     "summary": "Bredli Barkola Moses Kaysedo, Emmanuel Emegha va Estevao tomonidan kiritilgan gollar orasidan chetlatilgan Stamford Brijdagi asosiy harakatni tomosha qiling 🔴 All Red Video bilan bu mavsumda LFCga yaqinlashing! Oʻyinni toʻliq takrorlash, eksklyuziv intervyular, jonli audio va boshqa koʻp narsalarni hozir 14 kunlik bepul sinov muddati bilan olish mumkin. - Toʻliq ma'lumot..."
+    }
+   }
+  },
+  {
+   "id": "co2we9",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Chelsea",
+   "title": "“Chelsi” oʻzbekistonlik futbolchiga rasmiy taklif joʻnatdi — manba",
+   "summary": "Angliyaning “Chelsi” klubi “Gʻazalkent” jamoasining 17 yoshli himoyachisi Muhammadaziz Roʻziboyevni oʻz safiga qoʻshib olish uchun rasmiy taklif yubordi. Bu haqda jurnalist Narzulla Saydullayev oʻzining Telegram-kanalida ma’lum qildi . Avvalroq yosh oʻzbekistonlik futbolchiga Ispaniyaning “Vilyarreal” klubi ham jiddiy…",
+   "body": [
+    "Angliyaning “Chelsi” klubi “Gʻazalkent” jamoasining 17 yoshli himoyachisi Muhammadaziz Roʻziboyevni oʻz safiga qoʻshib olish uchun rasmiy taklif yubordi. Bu haqda jurnalist Narzulla Saydullayev oʻzining Telegram-kanalida ma’lum qildi.",
+    "Avvalroq yosh oʻzbekistonlik futbolchiga Ispaniyaning “Vilyarreal” klubi ham jiddiy qiziqish bildirgan edi. Xususan, Ispaniyaning nufuzli Marca nashri Qatarda oʻtgan U-17 jahon chempionati vaqtida skautlar e’tiborini tortgan eng qiziqarli nomzodlardan biri sifatida boʻyi 1,87 metr boʻlgan oʻzbekistonlik markaziy himoyachini alohida e’tirof etgan. Nashr ma’lumotiga koʻra, mundialdan avval “Vilyarreal” koʻrigidan oʻtgan Roʻziboyev uchun ispan klubi 500 ming yevro taklif qilgan, biroq bu taklif rad etilgan.",
+    "Ma’lumot uchun, 2009-yilda tugʻilgan Muhammadaziz Roʻziboyev “Bunyodkor” akademiyasi tarbiyalanuvchisi hisoblanadi. U yakunlangan mavsumda “Gʻazalkent” safida 14 ta oʻyinda maydonga tushgan. Shuningdek, himoyachi Oʻzbekiston U-17 terma jamoasi tarkibida Qatardagi jahon chempionatida ham ishtirok etdi. 30-noyabr kuni Ispaniyaga qarshi kechgan pley-off bahsida (1:4) u zaxirada qoldirilgan edi."
+   ],
+   "image": "https://gocdn.daryo.uz/large/2026/12/06/8fd3a97f5600a7a44277e7c4b884e718d42bfbb199a5797122c3822cbd7c3424.webp",
+   "url": "https://daryo.uz/2026/12/06/chelsi-ozbekistonlik-futbolchiga-rasmiy-taklif-jonatdi-manba/",
+   "source": "Daryo",
+   "publishedAt": "2026-12-06T07:40:09.000Z",
+   "video": null,
+   "lang": "uz",
+   "tr": {}
+  },
+  {
+   "id": "gap64t",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Natija",
+   "short": "Natija - Bruno Fernandes - Manchester United",
+   "title": "Man Utd 3-1 Coventry City",
+   "summary": "Watch highlights from Old Trafford as goals from Matheus Cunha (2) and Bruno Fernandes give the Reds a first win under the leadership of Mauricio Pochettino. Join us to access Manchester United's most exclusive content:",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/iQ2QuljtRi8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=iQ2QuljtRi8",
+   "source": "Manchester United",
+   "publishedAt": "2026-12-05T22:00:22.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "iQ2QuljtRi8"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "MYU 3:1 Koventri Siti",
+     "summary": "Mateus Kunya (2) va Bruno Fernandesning gollari Maurisio Pochettino boshchiligida \"qizillar\"ga ilk gʻalabani taqdim etayotgani uchun \"Old Trafford\"dan muhim voqealarni tomosha qiling. Manchester Yunaytedning eng eksklyuziv tarkibiga kirish uchun bizga qoʻshiling:"
+    }
+   }
+  }
+ ]
+}
