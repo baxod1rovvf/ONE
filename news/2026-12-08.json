@@ -1,0 +1,298 @@
+{
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T11:53:57.193Z",
+ "fact": {
+  "key": "Pelé scored over 1,000 goals",
+  "title": "Pelé scored over 1,000 goals",
+  "text": "Counting friendlies, Pelé is credited with more than 1,200 goals.",
+  "source": "Wikipedia",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Pele_con_brasil_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "imageSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Pele_con_brasil_%28cropped%29.jpg/330px-Pele_con_brasil_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "url": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+  "lang": "en",
+  "tr": {
+   "uz": {
+    "title": "Pele 1000 dan ortiq gol urgan",
+    "text": "Oʻrtoqlik oʻyinlarini hisobga olsak, Pele 1200 dan ortiq gol urgan."
+   }
+  }
+ },
+ "items": [
+  {
+   "id": "xmvs19",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - 2026 - Ispaniya - Austriya",
+   "title": "Spain's Knockout Statement - Spain v Austria - 2026 World Cup EXTENDED HIGHLIGHTS",
+   "summary": "Spain breeze past Austria in the 2026 FIFA World Cup Round of 32, with two goals from Mikel Oyarzabal. Dive into the goals and highlights as they stay on course in the race for the title. FIFA World Cup: FIFA Women’s World Cup: FIFA Club Football:",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/NqlgwtchUmc/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=NqlgwtchUmc",
+   "source": "FIFA",
+   "publishedAt": "2026-12-08T11:30:34.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "NqlgwtchUmc"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Ispaniyaning nokaut haqidagi bayonoti - Ispaniya - Avstriya - 2026 yilgi Jahon chempionati KENGAYDI",
+     "summary": "Ispaniya JCh-2026 32-turida Avstriyani Mikel Oyarzabalning ikkita goli evaziga ortda qoldirdi. Maqsadlar va muhim voqealarga shoʻngʻing, ular chempionlik uchun kurashda yoʻlda qolishadi. FIFA Jahon kubogi: FIFA ayollar oʻrtasidagi Jahon chempionati: FIFA klub futboli:"
+    }
+   }
+  },
+  {
+   "id": "b0d0hk",
+   "side": "football",
+   "topic": "news",
+   "kind": "Natija",
+   "short": "Natija - Ayollar oʻrtasidagi jahon chempionati…",
+   "title": "When is the Women's World Cup draw and how does it work?",
+   "summary": "Our Ask Me Anything team tell you all you need to know ahead of the Women's World Cup draw.",
+   "body": [
+    "The 29 already-qualified sides, along with three placeholder places for the inter-confederation play-off winners, have been divided into four pots of eight teams.",
+    "As tournament hosts, Brazil were automatically placed in pot one and assigned top seed, with all other teams distributed across pots according to the latest Fifa rankings.",
+    "England are currently ranked second in the world behind Spain, and so sit as third seed in pot one.",
+    "Play-off sides have been allocated to pot four, with deciding matches scheduled for between 23 February and 6 March 2027.",
+    "Brazil will be allocated a different-coloured ball from the rest of the nations and will begin the draw procedure, which will form eight groups of four sides labelled from A to H.",
+    "The next seven teams from pot one will then be drawn and assigned to groups B to H, followed by all teams from pots two, three then four.",
+    "This means England won't face any of the other top-seeded teams from pot one in the group stage, as the top eight teams will be initially spread across the eight groups.",
+    "Each pot will be emptied before moving onto the next, with the draw concluding once all teams from pot four have been assigned a group."
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/48e2/live/cb0f1230-f17b-11f1-99a1-253766e7ad8b.jpg",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cvglrd20x96go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "publishedAt": "2026-12-08T11:33:47.000Z",
+   "video": null,
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Ayollar oʻrtasidagi jahon chempionati qur'a tashlash marosimi qachon va u qanday ishlaydi?",
+     "summary": "Ayollar oʻrtasidagi jahon chempionati qur’a tashlash marosimi oldidan “Mendan soʻrang” jamoamiz sizga bilishingiz kerak boʻlgan barcha narsalarni aytib beradi.",
+     "body": [
+      "Konfederatsiyalararo pley-off gʻoliblari uchun uchta oʻrinni egallagan 29 ta allaqachon saralangan tomonlar sakkizta jamoadan iborat toʻrtta qozonga boʻlingan.",
+      "Turnir mezbonlari sifatida Braziliya avtomatik ravishda birinchi oʻringa qoʻyildi va birinchi oʻrinni egalladi, qolgan barcha jamoalar FIFAning soʻnggi reytingiga koʻra idishlar boʻylab taqsimlandi.",
+      "Angliya hozirda Ispaniyadan keyin dunyoda ikkinchi oʻrinni egallab turibdi va shuning uchun birinchi pogʻonada uchinchi oʻrinni egallab turibdi.",
+      "Pley-off tomonlari toʻrtinchi pogʻonaga ajratildi, hal qiluvchi oʻyinlar 2027 yilning 23 fevralidan 6 martiga qadar boʻlishi rejalashtirilgan.",
+      "Braziliyaga boshqa davlatlardan farqli rangdagi toʻp ajratiladi va qura tashlash jarayoni boshlanadi, unda A dan H gacha boʻlgan toʻrt tomondan sakkizta guruh tashkil etiladi.",
+      "Birinchi potdan keyingi yettita jamoa qura tashlanadi va B dan Hgacha boʻlgan guruhlarga ajratiladi, keyin esa ikkinchi, uchta va toʻrtta idishdagi barcha jamoalar.",
+      "Bu shuni anglatadiki, Angliya guruh bosqichida birinchi oʻrinni egallagan boshqa jamoalar bilan toʻqnash kelmaydi, chunki eng yaxshi sakkizta jamoa dastlab sakkizta guruhga taqsimlanadi.",
+      "Har bir idish keyingisiga oʻtishdan oldin boʻshatiladi, toʻrtinchi idishdagi barcha jamoalar guruhga ajratilgandan soʻng qur'a yakunlanadi."
+     ]
+    }
+   }
+  },
+  {
+   "id": "opcabz",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Lahza",
+   "short": "Lahza - Rice",
+   "title": "DEC AND ROMESH - Our midfielder on signing a new deal - Rice and Romesh Ranganathan Interview",
+   "summary": "Watch friends Declan Rice and Romesh Ranganathan take a tour of Emirates Stadium for a very special chat following the announcement of our midfield maestro's new long-term deal. The pair chat about Dec's time at the club so far, his ambitions for the future, his relationship with supporters and that incredible parade…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/pls_ct2aGd0/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=pls_ct2aGd0",
+   "source": "Arsenal",
+   "publishedAt": "2026-12-08T11:03:57.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "pls_ct2aGd0"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "DEK VA ROMES - Yarim himoyachimiz yangi shartnoma imzoladi - Rays va Romesh Ranganatan intervyu",
+     "summary": "Doʻstlar Deklan Rays va Romesh Ranganatan yarim himoyachimizning yangi uzoq muddatli shartnomasi e'lon qilinganidan soʻng juda maxsus suhbat uchun \"Emireyts\" stadioniga tashrif buyurishlarini tomosha qiling. Er-xotin Dekabrning klubdagi faoliyati, kelajakka boʻlgan ambitsiyalari, tarafdorlari bilan munosabatlari va ajoyib parad haqida suhbatlashdi ..."
+    }
+   }
+  },
+  {
+   "id": "izs67",
+   "side": "football",
+   "topic": "news",
+   "kind": "Transfer",
+   "short": "Transfer - Arsenal",
+   "title": "«Arsenal» Deklan Rays bilan shartnomani yangiladi",
+   "summary": "27 yoshli yarimhimoyachi kamida 2031-yilgacha London klubida qoladi.",
+   "body": [
+    "27 yoshli yarimhimoyachi kamida 2031-yilgacha London klubida qoladi.",
+    "Angliyalik 27 yoshli yarimhimoyachi Deklan Rays «Arsenal» bilan yangi shartnomaga imzo chekdi. Bu haqda klub rasmiy saytida rasman xabar berildi.",
+    "«Deklan – salmoqli figura va boshqalarga oʻrnak boʻladigan yetakchi. U jamoamizdagi uch mavsumda PFA talqini boʻyicha mavsum terma jamoasidan oʻrin oldi va bu uning barqarorligi hamda jamoa uchun qanchalik muhimligini koʻrsatadi. Oʻtgan mavsumda u hammadan koʻra koʻproq vaziyat yaratdi, hammadan koʻra koʻproq toʻp olib qoʻyishga urinishni amalga oshirdi va toʻp olib qoʻyish boʻyicha jamoamizdagi eng yaxshisi boʻldi.",
+    "Uning ajoyib oʻyinlari muxlislarimiz tomonidan ham munosib eʼtirof etildi – ular ketma-ket ikki mavsum davomida uni erkaklar oʻrtasida mavsumning eng yaxshi futbolchisi deb topishdi. Bu uni jamoamiz tarixida ushbu nufuzli mukofotga ketma-ket ikki mavsum sazovor boʻlgan oltinchi futbolchiga aylantirdi hamda uning ham hujumda, ham himoyadagi yuksak mahorati va oʻyinga boʻlgan taʼsirini yana bir bor namoyish etdi», – deyiladi klub xabarida.",
+    "OAV maʼlumotiga koʻra, futbolchi bilan yangi shartnoma 2031-yil yoziga qadar amal qiladi va uning haftalik maoshi miqdori hozirgi 240 ming funtdan 350 ming funtga yetadi.",
+    "Ushbu futbolchi «Arsenal»ga 2023-yil iyulida «Vest Hem Yunayted»dan 100 mln funt (yana 5 mln funt bonuslar koʻrinishida vaʼda qilingan) evaziga oʻtgan va bu klub tarixidagi rekord transfer boʻlgandi. Oʻtgan vaqt mobaynida u jamoa safida barcha turnirlar doirasida 175 oʻyinda maydonga tushdi va oʻtgan mavsumdagi chempionlikda asosiy rollardan birini oʻynadi."
+   ],
+   "image": "https://storage.kun.uz/source/1/KZ8IVh_MEDjhzOvckeOiSsiQ8W3uYclO.jpg",
+   "url": "https://kun.uz/news/2026/12/08/arsenal-deklan-rays-bilan-shartnomani-yangiladi-63952",
+   "source": "Kun.uz",
+   "publishedAt": "2026-12-08T11:20:45.000Z",
+   "video": null,
+   "lang": "uz",
+   "tr": {}
+  },
+  {
+   "id": "1byzz68",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Lahza",
+   "short": "Lahza - Nega hech kim Sesk Fabregasni toʻxtata…",
+   "title": "Why Nobody Could Stop Cesc Fabregas",
+   "summary": "Love this video? Cesc Fabregas was one of the best midfielders the Premier League has ever seen with only two players recorded more assists than him. How did Arsene Wenger change his title-winning system to get the best out of the Spanish midfielder? James Lawrence Allcot explains how as we celebrate Cesc Fabregas…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/_9EpnZfxrdw/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=_9EpnZfxrdw",
+   "source": "Premier League",
+   "publishedAt": "2026-12-08T11:00:43.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "_9EpnZfxrdw"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Nega hech kim Sesk Fabregasni toʻxtata olmadi",
+     "summary": "Bu video yoqdimi? Sesk Fabregas Premer-ligada koʻrgan eng yaxshi yarim himoyachilardan biri boʻlib, faqat ikkita futbolchi undan koʻproq golli uzatmani amalga oshirgan. Qanday qilib Arsen Venger ispaniyalik yarim himoyachidan eng yaxshi natijani olish uchun chempionlik tizimini oʻzgartirdi? Jeyms Lourens Allkot Sesk Fabregasni qanday nishonlayotganimizni tushuntiradi ..."
+    }
+   }
+  },
+  {
+   "id": "1ltjrt9",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Dribling",
+   "short": "Dribling - Rashford - Leipzig",
+   "title": "Marcus Rashford’s HAT-TRICK RB Leipzig!",
+   "summary": "",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/cxz-gHTbi2I/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/cxz-gHTbi2I",
+   "source": "Manchester United",
+   "publishedAt": "2026-12-08T10:00:34.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "cxz-gHTbi2I"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Markus Reshfordning XET-TRIK RB Leyptsig!"
+    }
+   }
+  },
+  {
+   "id": "zb8xij",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Cristiano Ronaldo",
+   "title": "Krishtianu Ronaldu Yaqin Sharqda “Yilning eng yaxshi futbolchisi” boʻlishga nomzod",
+   "summary": "“An-Nassr” va Portugaliya milliy jamoasi hujumchisi Krishtianu Ronaldu nufuzli Globe Soccer Awards mukofotiga “Yaqin Sharqning eng yaxshi futbolchisi” nominatsiyasida nomzodlar roʻyxatiga kiritildi. Bu haqida tashkilot matbuot xizmati e'lon qildi . 41 yoshli portugaliyalik hujumchi Saudiya Arabistoni va Birlashgan…",
+   "body": [
+    "“An-Nassr” va Portugaliya milliy jamoasi hujumchisi Krishtianu Ronaldu nufuzli Globe Soccer Awards mukofotiga “Yaqin Sharqning eng yaxshi futbolchisi” nominatsiyasida nomzodlar roʻyxatiga kiritildi.",
+    "Bu haqida tashkilot matbuot xizmati e'lon qildi. 41 yoshli portugaliyalik hujumchi Saudiya Arabistoni va Birlashgan Arab Amirliklari klublarini himoya qiluvchi yana besh nafar futbolchi bilan raqobatlashadi. Ular orasida Ronalduning “An-Nassr”dagi jamoadoshi Joao Feliks, shuningdek, ashaddiy raqibi “Al-Hilol”dan ikki futbolchi: darvozabon Yassin Bunu va yarim himoyachi Joao Nevesh bor. Shuningdek, Saudiya Arabistonining “Al Ahli” hujumchisi Ivan Toney va BAAning “Al-Ayn” hujumchisi Sufyan Rahimiy ham nomzodlar roʻyxatiga kiritilgan.",
+    "Globe Soccer Awards taqdirlash marosimi 28-dekabr, dushanba kuni boʻlib oʻtishi rejalashtirilgan. Yaqin Sharqning eng yaxshi futbolchisidan tashqari, marosimda yana bir qator nominatsiyalar boʻyicha gʻoliblar ham e’lon qilinadi: eng yaxshi darvozabon, eng yaxshi himoyachi, eng yaxshi yarim himoyachi va eng yaxshi hujumchii."
+   ],
+   "image": "https://gocdn.daryo.uz/large/2026/12/08/3f579fdfbfb03259a4a429db29ad167c27b043d3bd3b7a5b796be23a2eafc901.webp",
+   "url": "https://daryo.uz/2026/12/08/krishtianu-ronaldu-yaqin-sharqda-yilning-eng-yaxshi-futbolchisi-bolishga-nomzod/",
+   "source": "Daryo",
+   "publishedAt": "2026-12-08T11:05:38.000Z",
+   "video": null,
+   "lang": "uz",
+   "tr": {}
+  },
+  {
+   "id": "4ipbgc",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Lahza",
+   "short": "Lahza - Harakat darajasi: afsonaviy",
+   "title": "Movement level: legendary",
+   "summary": "UEFA Champions League: UEFA Europa League: UEFA Conference League: UEFA Women's Champions League:",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/e4AeSVyfYR0/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/e4AeSVyfYR0",
+   "source": "UEFA",
+   "publishedAt": "2026-12-07T18:00:25.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "e4AeSVyfYR0"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Harakat darajasi: afsonaviy",
+     "summary": "UEFA Chempionlar Ligasi: UEFA Yevropa Ligasi: UEFA Konferentsiya Ligasi: UEFA Ayollar Chempionlar Ligasi:"
+    }
+   }
+  },
+  {
+   "id": "aelld",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Angliya",
+   "title": "England's schedule for two-match Test series against Bangladesh confirmed",
+   "summary": "England's schedule for their two-Test tour of Bangladesh in February has been confirmed.",
+   "body": [
+    "England's schedule for their two-Test tour of Bangladesh in February has been confirmed.",
+    "The first Test will be played at the Sher-e-Bangla National Cricket Stadium in Mirpur from February 14 to 18, before England play in Sylhet for the first time to conclude the series between February 22 and 26.",
+    "The two-match Test series will be preceded by a three-day warm-up match against a BCB XI in Dhaka from February 8.",
+    "More to follow...",
+    "England Men tour of Bangladesh schedule:",
+    "Warm-up match: February 8-10, Basundhara Sports Complex, Dhaka",
+    "First Test: February 14-18, Sher-e-Bangla National Cricket Stadium, Mirpur",
+    "Second Test: February 22-26, Sylhet International Cricket Stadium, Sylhet"
+   ],
+   "image": "https://e2.365dm.com/26/09/1920x1080/skysports-joe-root-england_7348978.jpg?20260912125913",
+   "url": "https://www.skysports.com/cricket/news/12040/13621481/englands-schedule-for-bangladesh-test-series-in-february-confirmed",
+   "source": "Sky Sports",
+   "publishedAt": "2026-12-08T10:56:00.000Z",
+   "video": null,
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Angliya terma jamoasining Bangladeshga qarshi ikki oʻyindan iborat test seriyasi taqvimi tasdiqlandi",
+     "summary": "Angliyaning fevral oyida Bangladeshga ikki sinovli safari taqvimi tasdiqlandi.",
+     "body": [
+      "Angliyaning fevral oyida Bangladeshga ikki sinovli safari taqvimi tasdiqlandi.",
+      "Birinchi sinov Mirpurdagi Sher-e-Bangla milliy kriket stadionida 14-18-fevral kunlari, Angliya Sylhetda birinchi marta 22-26-fevral oraligʻida seriyani yakunlashdan oldin oʻtkaziladi.",
+      "Ikki oʻyindan iborat Test seriyasi oldidan 8 fevraldan boshlab Dakkada BCB XIga qarshi uch kunlik tayyorgarlik oʻyinlari boʻlib oʻtadi.",
+      "Kuzatish uchun yana...",
+      "Bangladesh boʻylab Angliya erkaklar safari jadvali:",
+      "Isitish oʻyini: 8-10 fevral, Basundxara sport majmuasi, Dakka",
+      "Birinchi sinov: 14-18 fevral, Sher-e-Bangla milliy kriket stadioni, Mirpur",
+      "Ikkinchi sinov: 22-26 fevral, Sylhet xalqaro kriket stadioni, Sylhet"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gp7daa",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - Dortmund",
+   "title": "A Dortmund derby winner",
+   "summary": "Schlotterbeck ➡️ Beier ➡️ Guirassy ➡️ Goal!",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/h0DMD9UcSa0/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/h0DMD9UcSa0",
+   "source": "Bundesliga",
+   "publishedAt": "2026-12-07T10:15:40.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "h0DMD9UcSa0"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Dortmund derbisi gʻolibi",
+     "summary": "Shlotterbek ➡️ Beier ➡️ Guirassi ➡️ Gol!"
+    }
+   }
+  }
+ ]
+}
