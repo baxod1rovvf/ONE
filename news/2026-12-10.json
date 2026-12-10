@@ -1,0 +1,351 @@
+{
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-10T15:26:12.250Z",
+ "fact": {
+  "key": "The first World Cup was in 1930",
+  "title": "The first World Cup was in 1930",
+  "text": "It was played in Uruguay, and Uruguay won it.",
+  "source": "Wikipedia",
+  "image": null,
+  "url": "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup",
+  "lang": "en",
+  "tr": {
+   "uz": {
+    "title": "Birinchi jahon chempionati 1930 yilda boʻlib oʻtgan",
+    "text": "Urugvayda oʻynadi va Urugvay gʻalaba qozondi."
+   }
+  }
+ },
+ "items": [
+  {
+   "id": "2tfioh",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - Manchester United",
+   "title": "Manchester United’s goal",
+   "summary": "UEFA Champions League: UEFA Europa League: UEFA Conference League: UEFA Women's Champions League:",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/-Izr_kJGAdg/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/-Izr_kJGAdg",
+   "source": "UEFA",
+   "publishedAt": "2026-12-10T15:00:17.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "-Izr_kJGAdg"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "\"Manchester Yunayted\"ning goli",
+     "summary": "UEFA Chempionlar Ligasi: UEFA Yevropa Ligasi: UEFA Konferentsiya Ligasi: UEFA Ayollar Chempionlar Ligasi:"
+    }
+   }
+  },
+  {
+   "id": "xd26ar",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - VAR uslubidagi menejer EFL Trophy uchun…",
+   "title": "VAR-style manager challenges trial confirmed for EFL Trophy",
+   "summary": "A variation of VAR which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's Trophy.",
+   "body": [
+    "VAR-style manager challenges trial confirmed for EFL Trophy",
+    "Image source, Getty Images",
+    "In the Fifa trial each coach gets two challenge cards which they submit to initiate a football video support review",
+    "By",
+    "Football issues correspondent",
+    "A variation of the video assistant referee which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's Trophy, the EFL has confirmed.",
+    "BBC Sport revealed last week that football video support (FVS) was to be used for all 15 EFL Trophy ties from the last 16 in January to the final at Wembley Stadium in April.",
+    "There will be no VAR in operation at Stockley Park, with reviews solely done by the match referee, following a manager's challenge, with the aid of a replay operator.",
+    "\"The participation in the trial reflects the EFL's ongoing commitment to exploring developments in officiating technology that have the potential to improve decision-making, while also balancing cost, infrastructure requirements and supporter experience,\" the EFL said in a statement.",
+    "\"The trial follows extensive consultation with both clubs and stakeholders, most recently at our all-club meeting in October, where the decision to proceed with the trial was supported.\"",
+    "Challenge system 'changes dynamic' of VAR",
+    "FVS is already being extensively trialled across Europe.",
+    "It is being trialled in the third tiers in Spain, Italy and France, plus the women's top flight in Spain, and also in Canada and Malta.",
+    "Ths system has also been used in several Fifa youth tournaments, including the Under-17 World Cup, currently taking place in Qatar.",
+    "It is intended as a less intrusive method of video review.",
+    "Each manager is allowed two reviews per game. If a review is successful, they keep it; if not, it is lost.",
+    "The news comes eight months after Championship clubs turned down the chance to introduce FVS fully.",
+    "\"I believe we have a responsibility as a league to explore and interrogate the different technologies available to support match officials and enhance decision-making, while still preserving the things which make EFL football so special,\" said EFL chief executive Trevor Birch.",
+    "\"While there is clear consensus on not wanting VAR in the EFL, greater support has been indicated for a challenge system like FVS, which requires fewer interruptions and shorter delays.",
+    "\"By running this trial over the coming months, we can properly consider and evaluate its impact - including the views of players, managers and supporters - before any longer-term decisions are made.\"",
+    "The four categories of reviewable incidents mirror that of VAR: goals, penalty kicks, red cards and cases of mistaken identity.",
+    "The EFL added: \"Alongside the reviewable incidents, following every goal, including a goal disallowed on-field, the fourth official will undertake a routine check of the available footage to identify any attacking offences in the build-up.",
+    "\"These checks do not count towards either team's review allocation. If no offence is identified during the routine check, a team can still request a review if it has an available request for the referee to review.\"",
+    "It added that the trial \"is intended as a learning exercise\" and that \"no decision has been taken on its usage beyond the end of this limited trial\".",
+    "Earlier this year, Football Association chief executive Mark Bullingham said he was supportive of trying a challenge system.",
+    "\"It changes the dynamic,\" Bullingham said. \"It reduces the amount of times when there is a VAR intervention and effectively puts the onus on the coach.",
+    "\"That's something which we might continue to learn as we trial that model.\"",
+    "Bullingham, who is on the International Football Association Board (Ifab), suggested it could be applied at higher levels if successful.",
+    "\"Parts of the game [that use FVS] fundamentally can't afford VAR at the moment,\" Bullingham added.",
+    "\"But that doesn't mean it's necessarily the wrong model for the future.\"",
+    "More on this story"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ebd4/live/25077e60-ed0a-11f1-80a2-134e283dd7fd.jpg",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "publishedAt": "2026-12-10T15:08:32.000Z",
+   "video": null,
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "VAR uslubidagi menejer EFL Trophy uchun sinov sinovi tasdiqlandi",
+     "summary": "Menejerlarga hakamlar qarorlariga e'tiroz bildirish imkonini beruvchi VAR varianti joriy mavsum Jersi Mayk kubogida sinovdan oʻtkaziladi.",
+     "body": [
+      "VAR uslubidagi menejer EFL Trophy uchun sinov sinovi tasdiqlandi",
+      "Tasvir manbai, Getty Images",
+      "FIFA sinovida har bir murabbiyga ikkita sinov kartasi beriladi va ular futbol videosini koʻrib chiqish uchun taqdim etadilar",
+      "tomonidan",
+      "Futbol masalalari muxbiri",
+      "Menejerlarga hakamlar qarorlariga e'tiroz bildirish imkonini beruvchi videoyordamchi hakamning oʻzgarishi joriy mavsumda Jersi Mayk kubogida sinovdan oʻtkaziladi, EFL tasdiqladi.",
+      "BBC Sport oʻtgan haftada futbol video koʻmagidan (FVS) yanvar oyidagi soʻnggi 16-turdan aprel oyida “Uembli” stadionida boʻlib oʻtadigan finalgacha boʻlgan barcha 15 EFL Trophy musobaqalari uchun foydalanilishi kerakligini ma’lum qildi.",
+      "Stokli Parkda VAR ishlamaydi, koʻrib chiqishlar faqat oʻyin hakami tomonidan, menejerning chaqirigʻidan keyin, takrorlash operatori yordamida amalga oshiriladi.",
+      "\"Sinovda ishtirok etish EFLning qaror qabul qilishni yaxshilash potentsialiga ega boʻlgan, shuningdek, xarajatlar, infratuzilma talablari va qoʻllab-quvvatlovchilar tajribasini muvozanatlashi mumkin boʻlgan vakolatli texnologiya sohasidagi ishlanmalarni oʻrganish boʻyicha davom etayotgan majburiyatini aks ettiradi\", deyiladi EFL bayonotida.",
+      "\"Sud jarayoni klublar va manfaatdor tomonlar bilan keng koʻlamli maslahatlashuvlardan soʻng boʻlib oʻtdi, yaqinda oktyabr oyida boʻlib oʻtgan barcha klublar yigʻilishida sud jarayonini davom ettirish qarori qoʻllab-quvvatlandi.\"",
+      "Challenge tizimi VAR \"dinamikini oʻzgartiradi\"",
+      "FVS allaqachon butun Evropada keng koʻlamda sinovdan oʻtkazilmoqda.",
+      "U Ispaniya, Italiya va Frantsiyada uchinchi bosqichda, shuningdek, Ispaniyada, shuningdek, Kanada va Maltada ayollarning eng yuqori pogʻonasida sinovdan oʻtkazilmoqda.",
+      "Ushbu tizim FIFAning bir qancha yoshlar turnirlarida, jumladan, Qatarda boʻlib oʻtayotgan 17 yoshgacha boʻlgan jahon chempionatida ham qoʻllanilgan.",
+      "Bu video koʻrib chiqishning kamroq intruziv usuli sifatida moʻljallangan.",
+      "Har bir menejerga har bir oʻyin uchun ikkita koʻrib chiqishga ruxsat beriladi. Agar koʻrib chiqish muvaffaqiyatli boʻlsa, ular uni saqlab qoladilar; boʻlmasa, u yoʻqoladi.",
+      "Yangilik chempionat klublari FVSni toʻliq joriy etish imkoniyatidan voz kechganidan sakkiz oy oʻtgach paydo boʻldi.",
+      "\"Oʻylaymanki, biz liga sifatida oʻyin rasmiylarini qoʻllab-quvvatlash va qarorlar qabul qilishni yaxshilash uchun mavjud boʻlgan turli texnologiyalarni oʻrganish va soʻroq qilish, shu bilan birga EFL futbolini oʻziga xos qiladigan narsalarni saqlab qolish uchun javobgarmiz\", dedi EFL ijrochi direktori Trevor Birch.",
+      "\"EFLda VARni istamaslik boʻyicha aniq konsensus mavjud boʻlsa-da, kamroq uzilishlar va qisqaroq kechikishlarni talab qiladigan FVS kabi sinov tizimi uchun koʻproq yordam koʻrsatilgan.",
+      "\"Keyingi oylarda ushbu sinovni oʻtkazish orqali biz uzoq muddatli qarorlar qabul qilinishidan oldin uning ta'sirini, jumladan, oʻyinchilar, menejerlar va tarafdorlarning fikrlarini toʻgʻri koʻrib chiqishimiz va baholashimiz mumkin.\"",
+      "Koʻrib chiqiladigan hodisalarning toʻrtta toifasi VARni aks ettiradi: gollar, penaltilar, qizil kartochkalar va notoʻgʻri identifikatsiya holatlari.",
+      "EFL qoʻshimcha qildi: \"Koʻrib chiqilishi mumkin boʻlgan voqealar bilan bir qatorda, har bir goldan keyin, jumladan, maydonda ruxsat etilmagan goldan soʻng, toʻrtinchi hakam mavjud boʻlgan tasvirlarni muntazam tekshiruvdan oʻtkazadi.",
+      "\"Ushbu tekshiruvlar har ikkala jamoaning koʻrib chiqish taqsimotida hisobga olinmaydi. Agar muntazam tekshiruv davomida hech qanday qoidabuzarlik aniqlanmasa, jamoada hakamni koʻrib chiqish uchun mavjud soʻrovi boʻlsa, tekshiruvni soʻrashi mumkin.\"",
+      "Qoʻshimchasiga koʻra, sinov \"oʻrganish uchun moʻljallangan\" va \"ushbu cheklangan sinovdan keyin undan foydalanish boʻyicha hech qanday qaror qabul qilinmagan\".",
+      "Joriy yilning boshida futbol assotsiatsiyasi bosh ijrochi direktori Mark Bullingem chalgʻich tizimini sinab koʻrishni qoʻllab-quvvatlashini aytdi.",
+      "\"Bu dinamikani oʻzgartiradi\", dedi Bullingem. “Bu VAR aralashuvi sonini kamaytiradi va murabbiyga samarali yuklaydi.",
+      "\"Bu biz ushbu modelni sinab koʻrishda oʻrganishni davom ettirishimiz mumkin boʻlgan narsadir.\"",
+      "Xalqaro Futbol Assotsiatsiyasi Kengashida (Ifab) boʻlgan Bullingham, agar muvaffaqiyatli boʻlsa, uni yuqori darajalarda qoʻllash mumkinligini taklif qildi.",
+      "\"Oʻyinning [FVS-dan foydalanadigan] qismlari hozirda VARni koʻrib chiqa olmaydi\", deya qoʻshimcha qildi Bullingem.",
+      "\"Ammo bu kelajak uchun notoʻgʻri model degani emas.\"",
+      "Ushbu hikoya haqida koʻproq"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sv3ql4",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Seyv",
+   "short": "Seyv - Darvozabonlarning ENG YAXSHI gollari",
+   "title": "The BEST Goals from GOALKEEPERS",
+   "summary": "Best Goalkeeper Goals in the Bundesliga and Bundesliga 2 When goalkeepers don’t just save shots but also score goals themselves, it’s always thrilling. In Bundesliga 2, Hannover’s goalkeeper Leo Weinkauf scored a last-second goal against Hertha Berlin. So we’ve put together a compilation of the best goalkeeper goals…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/5iZO9wJhg7o/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=5iZO9wJhg7o",
+   "source": "Bundesliga",
+   "publishedAt": "2026-12-10T13:00:19.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "5iZO9wJhg7o"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Darvozabonlarning ENG YAXSHI gollari",
+     "summary": "Bundesliga va Bundesliga 2 dagi eng yaxshi darvozabon gollari Darvozabonlar nafaqat zarbalarni saqlab qolsa, balki oʻzlari ham gol urishsa, bu har doim hayajonli boʻladi. Bundesliga 2da \"Gannover\" darvozaboni Leo Vaynkauf \"Gerta\" darvozasiga soʻnggi soniyada gol urdi. Shunday qilib, biz eng yaxshi darvozabonlarning gollarini jamladik..."
+    }
+   }
+  },
+  {
+   "id": "1w0lepm",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Kilmarnokning yangi boshligʻi Grey…",
+   "title": "'Time was right' for new Kilmarnock boss Gray",
+   "summary": "David Gray has told Sky Sports News that the \"time was right\" to return to the dugout just three months after being sacked by Hibernian.",
+   "body": [
+    "The 38-year-old has taken over at struggling Kilmarnock after spending 12 years at Easter Road as a player, coach and manager. He replaces Neil McCann at Rugby Park with the club sitting bottom of the Scottish Premiership. Watch FREE Scottish Prem highlights | Latest Scottish Prem news Got Sky? Watch Scottish Premiership games on your phone Not got Sky? Stream Scottish Premiership games flexibly on your phone Gray will take charge for the first time on Saturday with a home game against Dundee. \\\"I feel that I have had that time to reflect and I probably needed it as well. You don't feel at the time,\\\" he told Sky Sports News. \\\"I felt if the time was right and the right opportunity came up, I would be ready to do that and I'm delighted to be here now because I feel that's the case. \\\"I tried to use the time when I was out of the game to be critical of myself, to reflect, to look at how I can improve, because it's very much about that. I'm trying to improve all the time. \\\"It feels like I've been out for a while, a lot longer than people are saying, because I've had a lot of texts to say 'welcome back', not out of the game for long, but you want to be involved in it and I'm really looking forward to the weekend now. As Hibs captain, Gray led Hibs to the Scottish Cup title in 2016 before taking them into European football twice as head coach. But he insists his loyalty is now with Killie. \\\"I'm very much a person that worries about things you can affect, matter of fact on that front. So as soon as that's done, it's done for me. \\\"I think the hardest thing was probably family. I've got young kids, who have only ever known that, so probably a bit more of a change in their lifestyle. Whereas for me, it's very much like, that's that, done. \\\"And when you're involved in football management and you're involved as a player, supporting teams and all these things, that goes out the window. You're fully invested in the club that you work for at that time and that's certainly the case now moving forward. \\\"My eyes are firmly where I need to be here. I'm really looking forward to the opportunity. A lot of good work's been done here already.\\\" 'Fantastic club with a lot of quality' Neil McCann guided Kilmarnock out of a relegation battle to secure top-flight safety, but was sacked after winning just three of 16 Premiership games this season, leaving them five points adrift at the foot of the table. Interim boss Kris Doolan led them to victory at Motherwell last weekend, meaning they could move off the bottom if Gray wins his first match in charge on Saturday. \\\"The way Neil [McCann] had them playing, scoring a lot of goals, a lot of quality going forward, which is the hardest thing to do in football,\\\" he added ahead of the game at home to Dundee. \\\"So there's a lot of good work being done here. \\\"There's a lot of quality within the squad, there's a lot of youth within it as well, and some really good senior players who have been at the club for a long time, but also been at the level for a long time. \\\"It's a fantastic club, really well run. Everyone I spoke to before I joined the club, in terms of trying to get references and doing a bit of homework, as you naturally would, everyone says the same thing. \\\"Really good people, really hard-working, with an ambition to drive the club forward because of the investment in the pitch, especially this season, and the training ground, which is an ongoing process as well, which shows the direction of the football club.\\\" Will Gray be a success? Time will tell Sky Sports' Gordon Duncan: \\\"For many people, three months, 12 weeks out of football management is no time at all but David Gray says it feels like it's been a lot longer. \\\"When any manager moves club, there will be a settling-in period, a period to get used to new surroundings and new environments, but this might be felt in an even more extreme way by a man who spent 12 years at Hibs and has become synonymous with the club. \\\"That was his first managerial job, the only managerial job he's ever known, so time will tell how those experiences translate to working at a different club. \\\"From Kilmarnock's perspective, there might have been a temptation to go down the foreign route which has served Motherwell so well with the appointment of Jens Berthel Askou. Aberdeen have experienced a level of success already under Mario Frick, and even David Grey's successor at Hibs, Marink Reedijk pointed to a shift in attitudes from Scottish clubs and their willingness to look abroad. \\\"However, that feels like a very un-Kilmarnock thing to do. The Rugby Park side have only had one foreign manager in the last 15 years and, following Angelo Alessio's departure in 2019, David Gray is the sixth consecutive British manager to sit in the Rugby Park dugout.\\\" Kilmarnock's upcoming Premiership fixtures Dundee (H) - December 12 Dundee Utd (A) - December 19 Rangers (H) - December 26 Fakirk (H) - December 30 Hearts (A) - January 2 St Mirren (H) - January 9 \",\"mainEntityOfPage\": {\"@type\": \"WebPage\",\"url\": \"/football/news/13622328/david-gray-new-kilmarnock-boss-says-time-was-right-to-return-to-dugout-after-hibernian-departure\"},\"wordCount\": \"1077\",\"inLanguage\": \"en-GB\",\"genre\": \"soccer\",\"publisher\": {\"@type\": \"Organization\",\"@id\": \"#Publisher\",\"name\": \"Sky Sports\",\"logo\": {\"@type\": \"ImageObject\",\"@id\": \"#Logo\",\"url\": \"https://e0.365dm.com/tvlogos/channels/Sky-Sports-Logo.png\",\"width\": \"172\",\"height\": \"36\"}},\"headline\": \"David Gray: New Kilmarnock boss says 'time was right' to return to dugout after Hibernian departure\",\"description\": \"The 38-year-old takes over with the club sitting bottom of the Scottish Premiership; he was sacked by Hibernian three months ago; his first game in charge will be Saturday's home game against Dundee\",\"dateline\": \"London,UK\",\"copyrightHolder\": {\"@id\":\"#Publisher\"},\"author\": {\"@type\": \"Person\",\"name\": \"Gordon Duncan and Alison Conroy\" } ,\"datePublished\": \"2026-12-10T15:00:00+0000\",\"dateModified\": \"2026-12-10T15:13:14+0000\",\"dateCreated\": \"2026-12-10T12:54:56+0000\",\"image\": {\"@type\": \"ImageObject\",\"url\": \"https://e0.365dm.com/26/12/2048x1152/skysports-david-gray-kilmarnock_7429670.jpg?20261210141049\",\"width\": 2048,\"height\": 1152 } ,\"url\":\"/football/news/13622328/david-gray-new-kilmarnock-boss-says-time-was-right-to-return-to-dugout-after-hibernian-departure\" } Skip to main content Sky Sports Homepage Open menu Home Sports Football F1 Cricket Rugby Union Rugby League Golf Boxing NFL Tennis NBA Racing Darts Netball MMA More Sports Scores Football F1 Cricket Rugby Union Rugby League Golf NFL Tennis Watch Sky Bet More Podcasts Upcoming on Sky Get Sky Sports Sky Sports App Sky Sports with no contract Kick It Out British South Asians in Football Watch Sky Sports Football",
+    "The 38-year-old takes over with the club sitting bottom of the Scottish Premiership; he was sacked by Hibernian three months ago; his first game in charge will be Saturday's home game against Dundee",
+    "By Gordon Duncan and Alison Conroy",
+    "Thursday 10 December 2026 15:13, UK",
+    "Please use Chrome browser for a more accessible video player",
+    "David Gray has told Sky Sports News that the \"time was right\" to return to the dugout just three months after being sacked by Hibernian.",
+    "The 38-year-old has taken over at struggling Kilmarnock after spending 12 years at Easter Road as a player, coach and manager.",
+    "He replaces Neil McCann at Rugby Park with the club sitting bottom of the Scottish Premiership.",
+    "Gray will take charge for the first time on Saturday with a home game against Dundee.",
+    "\"I feel that I have had that time to reflect and I probably needed it as well. You don't feel at the time,\" he told Sky Sports News.",
+    "\"I felt if the time was right and the right opportunity came up, I would be ready to do that and I'm delighted to be here now because I feel that's the case."
+   ],
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-david-gray-kilmarnock_7429670.jpg?20261210141049",
+   "url": "https://www.skysports.com/football/news/12040/13622328/david-gray-new-kilmarnock-boss-says-time-was-right-to-return-to-dugout-after-hibernian-departure",
+   "source": "Sky Sports",
+   "publishedAt": "2026-12-10T15:00:00.000Z",
+   "video": null,
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Kilmarnokning yangi boshligʻi Grey uchun \"vaqt toʻgʻri keldi\"",
+     "summary": "Devid Grey Sky Sports News nashriga Hibernian tomonidan ishdan boʻshatilganidan atigi uch oy oʻtgach, qazib olish joyiga qaytish uchun \"toʻgʻri vaqt\" ekanligini aytdi.",
+     "body": [
+      "38 yoshli futbolchi, Pasxa yoʻlida 12 yilni futbolchi, murabbiy va menejer sifatida oʻtkazganidan soʻng, Kilmarnock bilan kurash olib bordi. U Regbi Parkdagi Nil MakKenni Shotlandiya Premer-ligasining quyida joylashgan klubi bilan almashtiradi. Scottish Prem-ning asosiy voqealarini BEPUL tomosha qiling | Shotlandiya Premning soʻnggi yangiliklari Got Sky? Shotlandiya Premer-ligasi oʻyinlarini telefoningizda tomosha qiling Not got Sky? Shotlandiya Premer-ligasi oʻyinlarini telefoningizda moslashuvchan tarzda oʻtkazing Grey shanba kuni Dandiga qarshi uy oʻyinida birinchi marta mas'ul boʻladi. \"Men oʻylash uchun vaqtim borligini his qilaman va bu menga ham kerak edi. Siz oʻsha paytda his qilmaysiz\", dedi u Sky Sports Newsga. \\\"Agar vaqt toʻgʻri boʻlsa va toʻgʻri imkoniyat paydo boʻlsa, buni qilishga tayyor boʻlardim va hozir bu erda boʻlganimdan xursandman, chunki men shunday ekanini his qildim. \\\"Men oʻyindan tashqarida boʻlgan vaqtimni oʻzimni tanqid qilish, oʻylash, qanday yaxshilanishim mumkinligini koʻrish uchun ishlatishga harakat qildim, chunki bu juda koʻp. Men doimo yaxshilanishga harakat qilaman. \\\"Men bir muncha vaqt tashqarida boʻlgandek boʻldim, odamlar aytganidan ancha uzoqroq, chunki menga \"xush kelibsiz\" deb aytish uchun koʻp xatlar keldi, lekin siz bu oʻyinda ishtirok etishni xohlaysiz va men hozir dam olish kunini intiqlik bilan kutyapman. Xibs sardori sifatida Grey Xibsni Shotlandiya kubogi chempioni sifatida 2016-yilda oʻzining 2016-yilgi chempionligini qoʻlga kiritgan. Sodiqlik hozir Killi bilandir \\\"Men siz ta'sir qilishi mumkin boʻlgan narsalar haqida juda tashvishlanadigan odamman. Shunday qilib, bu amalga oshishi bilanoq, men uchun bajarildi. \\\"Menimcha, eng qiyini oila boʻlsa kerak. Mening yosh bolalarim bor, ular buni allaqachon bilgan, shuning uchun ularning turmush tarzi biroz oʻzgargan boʻlsa kerak. Men uchun esa, bu juda oʻxshaydi. \\\"Va siz futbol boshqaruvida ishtirok etsangiz va oʻyinchi sifatida ishtirok etsangiz, jamoalarni qoʻllab-quvvatlash va bularning barchasi derazadan chiqib ketadi. Siz oʻsha paytda ishlagan klubga toʻliq sarmoya kiritgansiz va bu, albatta, hozir oldinga siljishda. \\\"Mening koʻzlarim shu yerda boʻlishim kerak boʻlgan joyda. Men imkoniyatni intiqlik bilan kutyapman. Bu erda juda koʻp yaxshi ishlar amalga oshirildi.\\\" \"Koʻp sifatga ega fantastik klub\" Nil Makkenn Kilmarnokni yuqori parvozlar xavfsizligini ta'minlash uchun quyi ligaga chiqish uchun kurashdan olib chiqdi, biroq joriy mavsumdagi 16ta oʻyinning atigi uchtasida gʻalaba qozonib, Premer-ligada besh ochkoni qoldirib, ishdan boʻshatildi. Vaqtinchalik xoʻjayin Kris Dulan ularni oʻtgan dam olish kunlari Motherwellda gʻalabaga olib keldi, ya'ni shanba kuni Grey oʻzining birinchi oʻyinida gʻalaba qozonsa, ular pastdan pastga tushishlari mumkin. \\\"Nil [MakKenn] ularni qanday oʻynadi, koʻp gol urdi, yuqori sifatli oldinga oʻtdi, bu futboldagi eng qiyin narsa\", - deya qoʻshimcha qildi u Dandiga uydagi oʻyin oldidan. \\\"Demak, bu erda juda koʻp yaxshi ishlar qilinmoqda. \\\"Tarkibda sifat juda koʻp, tarkibida yoshlar ham koʻp va klubda anchadan beri boʻlgan, lekin anchadan buyon oʻz saviyasida boʻlgan chinakam yaxshi keksa futbolchilar bor. \\\"Bu fantastik klub, juda yaxshi boshqariladigan klub. Klubga qoʻshilishdan oldin hamma bilan gaplashganman, ma'lumot olish va uy vazifasini bajarish borasida, tabiiyki, hamma bir xil narsani aytadi. \\\"Haqiqatan ham yaxshi odamlar, chindan ham mehnatkash, maydonga, ayniqsa, joriy mavsumga sarmoya kiritilishi va mashgʻulot maydonchasi tufayli klubni olgʻa siljitish ambitsiyasi bilan futbol klubining yoʻnalishini koʻrsatadigan davomiy jarayon.\\\" Grey muvaffaqiyatga erishadimi? Sky Sports muxbiri Gordon Dunkanni vaqt koʻrsatadi: \\\"Koʻpchilik uchun uch oylik, 12 haftalik futbolni boshqarish vaqt emas, ammo Devid Greyning aytishicha, bu ancha uzoqroq boʻlgandek tuyuladi. \\\"Har qanday menejer klubga koʻchib oʻtganda, oʻrnashish davri boʻladi, yangi muhit va yangi muhitga koʻnikish davri boʻladi, lekin bu oʻzini koʻproq his qilgan boʻlishi mumkin sobiq erkak klub bilan sinonim. \\\"Bu uning birinchi boshqaruv ishi, u bilgan yagona boshqaruv ishi edi, shuning uchun bu tajribalar boshqa klubda ishlashga qanday oʻtishini vaqt koʻrsatadi. \\\"Kilmarnok nuqtai nazaridan, Jens Berthel Askouning tayinlanishi bilan Motherwellga juda yaxshi xizmat qilgan chet el yoʻliga borish vasvasasi boʻlishi mumkin edi. Aberdin Mario Frik qoʻl ostida allaqachon muvaffaqiyatga erishgan va hatto Devid Greyning Xibsdagi vorisi Marink Ridiyk Shotlandiya klublariga boʻlgan munosabatning oʻzgarishiga va ularning chet elga qarashga tayyorligiga ishora qildi. \"Biroq, bu Kilmarnokka toʻgʻri kelmaydigan ishdek tuyuladi. Regbi Park jamoasida soʻnggi 15 yil ichida faqat bitta xorijlik menejeri boʻlgan va 2019 yilda Anjelo Alessio ketganidan soʻng Devid Grey Regbi Parki dugonasida oʻtirgan ketma-ket oltinchi britaniyalik menejer boʻldi.\" 12 Dandi Utd (A) - 19 dekabr Reynjers (H) - 26 dekabr Fakirk (H) - 30 dekabr Hearts (A) - 2 yanvar Sent-Mirren (H) - 9 yanvar \",\"mainEntityOfPage\": {\"@type\": \"WebPage\",\"url\": \"/futbol/news/13622328/david-gray-new-kilmarnock-boss-says-was-was-to-return-to-dugout-after-hibernian-departure\"},\"wordCount\": \"1077\",\"inLanguage\": \"en-\":GBp\":\"gen\"er {\"@type\": \"Organization\",\"@id\": \"#Publisher\",\"name\": \"Sky Sports\",\"logo\": {\"@type\": \"ImageObject\",\"@id\": \"#Logo\",\"url\": \"https://e0.365dm.com/tvlogos/channels/Sky-go\":width\":\"p \"172\",\"balandlik\": \"36\"}},\"headline\": \"Devid Grey: Kilmarnokning yangi bosh murabbiyi Xibernian ketganidan keyin qazib olish uchun \"vaqt toʻgʻri keldi\" dedi\",\"tavsif\": \"38 yoshli futbolchi Shotlandiya Premer-ligasining quyi pogʻonasida oʻtirgan klubni egallaydi; u uch oy oldin Hibernian tomonidan ishdan boʻshatildi; uning boshqaruvidagi birinchi oʻyini shanba kuni Dandiga qarshi uy oʻyini boʻladi\",\"dateline\": \"London,BK\",\"copyrightHolder\": {\"@id\":\"#Publisher\"},\"muallif\": {\"@type\": \"Person\",\"name\": \"Gordon Duncan and Alison Conroy\" } ,\"datete\" \"2026-12-10T15:00:00+0000\",\"Oʻzgartirilgan sana\": \"2026-12-10T15:13:14+0000\",\"Yaratilgan sana\": \"2026-12-10T12:54:56+0000: {:\"tasvir\" \"ImageObject\",\"url\": \"https://e0.365dm.com/26/12/2048x1152/skysports-david-gray-kilmarnock_7429670.jpg?20261210141049\",\"kenglik\": 2048:21he ,\"url\":\"/futbol/news/13622328/david-gray-new-kilmarnock-boss-deyki-vaqt-kuytishdan-ketgandan-soʻng-dugout-ga qaytish-toʻgʻri boʻlgan\" } Asosiy tarkibga oʻtish Sky Sports Bosh sahifa Ochiq menyu Bosh sahifa Sports Ruckets Ruckets Futbol Boks F1. NBA Racing Darts Netbol MMA Koʻproq Sport natijalari Futbol F1 Kriket Regbi Ittifoqi Regbi Ligasi Golf NFL Tennis Sky Bet Koʻproq podkastlar Osmonda Kelgusi Sky Sports Sky Sports ilovasini oling Sky Sports hech qanday shartnomasiz Kick It Out Britaniya janubiy osiyoliklari Futbolda Sky Sports Futbol tomosha qiling",
+      "38 yoshli futbolchi Shotlandiya premer-ligasining quyi pogʻonasida joylashgan klubni egallaydi; u uch oy oldin Hibernian tomonidan ishdan boʻshatildi; uning boshqaruvidagi birinchi oʻyini shanba kuni Dandiga qarshi uy oʻyini boʻladi",
+      "Gordon Dunkan va Alison Konroy tomonidan",
+      "payshanba 10 dekabr 2026 15:13, Buyuk Britaniya",
+      "Iltimos, qulayroq video pleer uchun Chrome brauzeridan foydalaning",
+      "Devid Grey Sky Sports News nashriga Hibernian tomonidan ishdan boʻshatilganidan atigi uch oy oʻtgach, qazib olish joyiga qaytish uchun \"toʻgʻri vaqt\" ekanligini aytdi.",
+      "38 yoshli futbolchi, Pasxa yoʻlida 12 yilni futbolchi, murabbiy va menejer sifatida oʻtkazganidan soʻng, Kilmarnock bilan kurash olib bordi.",
+      "U Regbi Parkdagi Nil MakKenni Shotlandiya Premer-ligasining quyida joylashgan klubi bilan almashtiradi.",
+      "Grey shanba kuni \"Dandi\"ga qarshi uy oʻyinida birinchi marta bosh murabbiy boʻladi.",
+      "\"Men oʻylash uchun vaqtim borligini his qilaman va bu menga ham kerak edi. Siz oʻsha paytda his qilmaysiz\", dedi u Sky Sports Newsga.",
+      "“Agar vaqt toʻgʻri kelganida va toʻgʻri imkoniyat paydo boʻlsa, men buni qilishga tayyor boʻlardim va hozir bu yerda boʻlganimdan xursandman, chunki shunday ekanini his qilyapman."
+     ]
+    }
+   }
+  },
+  {
+   "id": "y07s3o",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Natija",
+   "short": "Natija - 2026 - Ispaniya - Austriya",
+   "title": "Spain Cruise Past Austria Into The Round of 16 - 2026 World Cup Highlights",
+   "summary": "Goals from Mikel Oyarzabal and Pedro Porro continue Spain's campaign and draws an end to the competition for Austria. FIFA World Cup: FIFA Women’s World Cup: FIFA Club Football:",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/oKBu-k8gZaI/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=oKBu-k8gZaI",
+   "source": "FIFA",
+   "publishedAt": "2026-12-10T10:30:06.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "oKBu-k8gZaI"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Ispaniya kruiz Avstriyani magʻlub etib, JCh-2026 1/8 final bosqichiga chiqdi.",
+     "summary": "Mikel Oyarzabal va Pedro Porroning gollari Ispaniyaning kampaniyasini davom ettirdi va Avstriya uchun raqobatga nuqta qoʻydi. FIFA Jahon kubogi: FIFA ayollar oʻrtasidagi Jahon chempionati: FIFA klub futboli:"
+    }
+   }
+  },
+  {
+   "id": "33cfp8",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - Leipzig",
+   "title": "Mount’s IMPORTANT Goal RB Leipzig",
+   "summary": "",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/inof3Qb7EWg/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/inof3Qb7EWg",
+   "source": "Manchester United",
+   "publishedAt": "2026-12-10T09:57:34.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "inof3Qb7EWg"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Mountning MUHIM maqsadi RB Leyptsig"
+    }
+   }
+  },
+  {
+   "id": "6tr4am",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Mbappé - Arsenal",
+   "title": "Kilian Mbappe “Arsenal”ga qarshi bahsda 3 ta rekordni yangiladi",
+   "summary": "Madridning “Real” klubi hujumchisi Kilian Mbappe Chempionlar Ligasi guruh bosqichining 6-turidan oʻrin olgan “Arsenal”ga qarshi (4:2) bahsda dubl qayd etib, 3 ta rekordni yangiladi . Fransiyalik futbolchi joriy mavsum Chempionlar Ligasining dastlabki 6 ta oʻyinida ham gol urishni uddaladi. Musobaqa tarixida bunday…",
+   "body": [
+    "Madridning “Real” klubi hujumchisi Kilian Mbappe Chempionlar Ligasi guruh bosqichining 6-turidan oʻrin olgan “Arsenal”ga qarshi (4:2) bahsda dubl qayd etib, 3 ta rekordni yangiladi.",
+    "Fransiyalik futbolchi joriy mavsum Chempionlar Ligasining dastlabki 6 ta oʻyinida ham gol urishni uddaladi. Musobaqa tarixida bunday natijaga faqat Krishtianu Ronaldu (2017/18) va Sebastyan Aller (2021/22) erishgan.",
+    "Mbappe Chempionlar Ligasidagi golli seriyasini ketma-ket 8 ta oʻyinga yetkazdi. “Real” safida bungacha bu kabi natijani faqat Ronaldu qayd etgan.",
+    "Bundan tashqari, Mbappe 28 yoshga toʻlmasdan turib Chempionlar Ligasi oʻyinlarini asosiy tarkibda boshlash boʻyicha “Real” afsonasi Raul Gonsalesning rekordini yangiladi. Fransiyalik hujumchi “Emireyts”dagi bahsda bu koʻrsatkichni 94 taga yetkazdi (Raulda 93 ta oʻyin).",
+    "Eslatib oʻtamiz, Mbappe joriy mavsum Chempionlar Ligasida urgan gollari sonini 8 taga yetkazib, toʻpurarlar jadvalida yakka peshqadam boʻlib oldi. Undan keyingi oʻrinda 6 tadan gol urgan Erling Holand (“Manchester Siti”), Anastasios Duvikas (“Komo”), Luis Suares (“Sporting”) va Nikolo Trezoldi (“Bryugge”) bormoqda.",
+    "Ma’lumot uchun, Kilian Mbappe Chempionlar Ligasi tarixidagi eng yaxshi toʻpurarlar roʻyxatida 5-oʻrinni egallab turibdi. Undan yuqorida Karim Benzema (90 ta gol), Robert Levandovski (109), Lionel Messi (129) va Krishtianu Ronaldu (140) joylashgan."
+   ],
+   "image": "https://gocdn.daryo.uz/large/2026/12/10/f69bf283f9ab536fd8e6f89fbbeec5710c282c3429f674312be0948dfaffda0f.webp",
+   "url": "https://daryo.uz/2026/12/10/kilian-mbappe-arsenalga-qarshi-bahsda-3-ta-rekordni-yangiladi/",
+   "source": "Daryo",
+   "publishedAt": "2026-12-10T14:44:57.000Z",
+   "video": null,
+   "lang": "uz",
+   "tr": {}
+  },
+  {
+   "id": "102zfhv",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Lahza",
+   "short": "Lahza - Sarlavha va aravacha ?!",
+   "title": "Header And CARTWHEEL?!",
+   "summary": "During Sunderland's incredible derby day victory against Newcastle, Nordi Mukiele was the star man - just look at the commitment and the landing in this challenge with Harvey Barnes. Incredible.",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/WwVFPqY0aOk/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/WwVFPqY0aOk",
+   "source": "Premier League",
+   "publishedAt": "2026-12-10T09:41:05.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "WwVFPqY0aOk"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Sarlavha va aravacha ?!",
+     "summary": "\"Sanderlend\"ning \"Nyukasl\"ga qarshi derbi kunidagi ajoyib gʻalabasi paytida Nordi Mukiele yulduz odam edi - Xarvi Barns bilan ushbu qiyinchilikdagi majburiyat va qoʻnimga qarang. Ajoyib."
+    }
+   }
+  },
+  {
+   "id": "1vnpwx3",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Oʻzbekneftgaz» Rivaldoning qarzini…",
+   "title": "«Oʻzbekneftgaz» Rivaldoning qarzini toʻlamasligini maʼlum qildi",
+   "summary": "«Oʻzbekneftgaz» kompaniyasi «Bunyodkor» futbol klubining Rivaldo oldidagi qarzini qoplashi va klubni qayta moliyalashtirishi haqida tarqalgan xabarlar rad etildi. «Oʻzbekneftgaz» matbuot xizmati bayonotida kompaniya yil boshidan futbol klublariga homiylik qilishni toʻxtatgani va ushbu qarorida qatʼiyligi taʼkidlanadi.",
+   "body": [
+    "«Oʻzbekneftgaz» kompaniyasi «Bunyodkor» futbol klubining Rivaldo oldidagi qarzini qoplashi va klubni qayta moliyalashtirishi haqida tarqalgan xabarlar rad etildi. «Oʻzbekneftgaz» matbuot xizmati bayonotida kompaniya yil boshidan futbol klublariga homiylik qilishni toʻxtatgani va ushbu qarorida qatʼiyligi taʼkidlanadi.",
+    "«Bunyodkor»ning sobiq bosh direktori Ulugʻbek Mirzayev oʻz intervyusida «Oʻzbekneftgaz» klubining braziliyalik sobiq futbolchisi Rivaldo oldidagi qariyb 60 mlrd soʻmlik qarzini toʻlab berishi va 2027-yilda jamoani moliyalashtirish uchun mablagʻ ajratishi kutilayotgani haqida aytgandi.",
+    "«Oʻzbekneftgaz» matbuot xizmati yuqoridagi gaplarga rasmiy munosabat bildirdi va kompaniya futbol klublarini moliyalashtirishni rejalashtirmayotganini maʼlum qildi.",
+    "«Kompaniya asosiy faoliyatini gaz qazib chiqarish va mahsulotlarni qayta ishlashga, umuman aholini tabiiy gaz va neft mahsulotlari bilan barqaror taʼminlashga qaratgan va barcha mablagʻlari mana shu yuqorida koʻrsatilgan ishlarga sarf etilmoqda. Xabaringiz bor, yil boshidan boshlab tegishli topshiriqqa koʻra «Oʻzbekneftgaz» futbol klublariga homiylik qilishni toʻxtatgan va bugungi kunda ham mana shu qarorda qatʼiy qolmoqda», deyiladi rasmiy munosabatda.",
+    "Maʼlumot uchun, «Oʻzbekneftgaz» hukumat topshirigʻiga asosan 2026-yil 1-yanvardan futbol klublarini moliyalashtirishni butunlay toʻxtatgandi hamda «Bunyodkor»ning Rivaldo oldidagi qarzni toʻlamasligini maʼlum qilgandi. Bu qarzdorlik klub majburiyati ekani bilan izohlangan."
+   ],
+   "image": "https://storage.kun.uz/source/1/v5vgiGv_0bvoWDi9mmSX4FNlhVMjRRNN.jpg",
+   "url": "https://kun.uz/news/2026/12/10/ozbekneftgaz-rivaldoning-qarzini-tolamasligini-malum-qildi-64227",
+   "source": "Kun.uz",
+   "publishedAt": "2026-12-10T11:09:11.000Z",
+   "video": null,
+   "lang": "uz",
+   "tr": {}
+  },
+  {
+   "id": "1qmomy8",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Natija",
+   "short": "Natija - Barcelona - Manchester City",
+   "title": "FC BARCELONA 2 vs 1 MAN CITY - UEFA CHAMPIONS LEAGUE",
+   "summary": "A professional 2-1 win sees the blaugranes sit atop the UCL League Phase table at the end of the day's play, with goals by Fermín and Raphinha sealing the victory",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/Azj5LIjcLic/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=Azj5LIjcLic",
+   "source": "FC Barcelona",
+   "publishedAt": "2026-12-09T22:00:08.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "Azj5LIjcLic"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "FC BARCELONA 2 vs 1 MAN CITY - UEFA CHEMPIONLAR LIGA",
+     "summary": "Professional 2:1 hisobida gʻalaba qozongan blaugranes kunlik oʻyin oxirida UCL ligasi jadvalining tepasida oʻtiradi va Fermin va Rafinyaning gollari gʻalabani ta'minladi."
+    }
+   }
+  }
+ ]
+}
