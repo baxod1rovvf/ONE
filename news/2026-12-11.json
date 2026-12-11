@@ -1,0 +1,373 @@
+{
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-11T16:28:07.878Z",
+ "fact": {
+  "key": "Soldiers played football in a war",
+  "title": "Soldiers played football in a war",
+  "text": "During the Christmas truce of 1914, soldiers on both sides met in no man's land, and some played football.",
+  "source": "Wikipedia",
+  "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/42/Illustrated_London_News_-_Christmas_Truce_1914.jpg/960px-Illustrated_London_News_-_Christmas_Truce_1914.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "imageSmall": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/42/Illustrated_London_News_-_Christmas_Truce_1914.jpg/330px-Illustrated_London_News_-_Christmas_Truce_1914.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "url": "https://en.wikipedia.org/wiki/Christmas_truce",
+  "lang": "en",
+  "tr": {
+   "uz": {
+    "title": "Askarlar urushda futbol oʻynashdi",
+    "text": "1914 yilgi Rojdestvo sulhida har ikki tomonning askarlar hech kim yashamaydigan joyda uchrashishdi va ba'zilari futbol oʻynashdi."
+   }
+  }
+ },
+ "items": [
+  {
+   "id": "1kc609b",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Lahza",
+   "short": "Lahza - Foden",
+   "title": "The sound of every Phil Foden touch",
+   "summary": "Listen in! 🌟 Go deeper with CITY+. Watch live games, full-match replays and exclusive City Studios documentaries with a subscription: Explore more from Manchester City:",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/s_iAB1u7Ei4/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/s_iAB1u7Ei4",
+   "source": "Manchester City",
+   "publishedAt": "2026-12-11T16:00:20.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "s_iAB1u7Ei4"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Fil Fodenning har bir teginish ovozi",
+     "summary": "Eshiting! 🌟 CITY+ bilan chuqurroq boring. Obuna bilan jonli oʻyinlar, toʻliq oʻyin takrori va City Studios hujjatli filmlarini tomosha qiling: Manchester Siti haqida koʻproq maʼlumot oling:"
+    }
+   }
+  },
+  {
+   "id": "1j9b62y",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Manchester United",
+   "title": "Man Utd in 'a race to believe' - Pochettino",
+   "summary": "Manchester United head coach Mauricio Pochettino says he needs results to make his players believe in his methods.",
+   "body": [
+    "Head coach Mauricio Pochettino says Manchester United are in a \"race to believe\" as he tries to reverse the club's fortunes.",
+    "United head to Crystal Palace on Sunday, when defeat by three goals or more would mean they slip below their opponents to the bottom of the Premier League.",
+    "A win for the visitors, though, could take them out of the relegation zone for the first time since 7 November.",
+    "Pochettino is adamant he has seen huge improvement in his six games in charge but, with just one win, accepts results are needed to fuel belief in his methods.",
+    "\"The improvement is massive,\" he said. \"Now is the most critical situation and period that is about belief, belief, belief, belief.",
+    "\"We need to believe today, tomorrow, despite what happens Sunday, believe, Monday believe, Tuesday believe. Now it's about a race to believe; to believe in what we are doing and that going forward, they are going to be rewarded with the performance and the result.\"",
+    "United lost Pochettino's opening two Premier League matches 4-0 - at Liverpool, then at home to Brentford - either side of a 2-2 Champions League draw with Sporting.",
+    "They have since lost 2-1 at Newcastle, beaten Coventry 3-1 and draw 1-1 with RB Leipzig.",
+    "Pochettino likens his role to that of head of performance, rather than head coach.",
+    "He wants to ensure all areas of the club - including coaching, medical, scouting and recruitment - are aligned in their thinking and the way they work.",
+    "\"I joke with my staff I am not a head coach, I am the head of performance, because if the team doesn't perform, who is the first guy who is leaving?\" he said. \"It's always the coaches, no?",
+    "\"I am coach, but I am a head of performance. I am a manager because I need to manage but I am also scouting, recruitment too.",
+    "\"In the end you are in front of the player and you need to manage them. You want the player fit, strong and healthy. If we don't care from the top to the bottom, it's difficult to unify all the criteria in every single aspect.",
+    "\"It a small detail that can make the difference, helping the structure, and creating the philosophy and culture about how to work.\"",
+    "Pochettino is already outlining his principles, which include demanding injured players attend team meetings.",
+    "He is also happy to talk individually to players, as captain Bruno Fernandes discovered before training on Friday when he spent so long talking to the Argentine he eventually had to be ushered out.",
+    "\"We don't schedule,\" he said. \"Meetings need to be spontaneous. Sometimes we cross in the canteen. I say, 'I want to see you', arrive with a cappuccino or a latte or a coffee, and we share a nice conversation.",
+    "\"Today, he spent an hour in my office. We were talking about plenty of things that are important for the group, for team-mates, for players and the club. We always have this relationship with the captain. We had to say, 'Bruno, you need some treatment' and in 10 or 15 minutes it was our collective team meeting.",
+    "\"It's priceless to have a player like him. He's a player who always want to play 90 minutes. He always wants to train, never wants to rest.",
+    "\"Sometimes we say: 'But you come from the World Cup, and you need one day to rest and to recover your energy.' But he will go: 'No coach, I want to be here.' That is amazing.\"",
+    "Not that Fernandes gets preferential treatment.",
+    "Pochettino wants the \"whole group\" to feel involved. That includes players who are injured.",
+    "\"Injured players are suffering because they cannot help,\" he said. \"The other day Lisandro [Martinez] said: 'Coach, can all the injured players go for the meeting?' Today someone missed the meeting and then we go to the gym said, 'you missed, next time you pay for a dinner with me.",
+    "\"I'm not going to say the name, but he knows, for I think if he's going to listen to the press conference.\""
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/76fd/live/992c2500-f572-11f1-9d6e-911d62292df9.jpg",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "publishedAt": "2026-12-11T16:19:28.000Z",
+   "video": null,
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "\"MYu\" \"ishonish poygasida\" - Pochettino",
+     "summary": "\"Manchester Yunayted\" bosh murabbiyi Maurisio Pochettino oʻyinchilarni uning usullariga ishontirishi uchun natija kerakligini aytdi.",
+     "body": [
+      "Bosh murabbiy Maurisio Pochettinoning aytishicha, \"Manchester Yunayted\" \"ishonish poygasi\"da, u klub taqdirini oʻzgartirishga harakat qilmoqda.",
+      "\"Yunayted\" yakshanba kuni \"Kristal Pelas\"ga yoʻl oladi, bunda uchta yoki undan koʻp gol farqi magʻlub boʻlsa, ular raqiblaridan pastga tushib, Premer-liganing eng quyi pogʻonasiga tushib qolishadi.",
+      "Mehmonlarning gʻalaba qozonishi esa ularni 7 noyabrdan beri birinchi marta tushib ketish zonasidan olib chiqishi mumkin.",
+      "Pochettino oʻzining oltita oʻyinida katta oʻsishni koʻrganiga qat'iy ishonadi, ammo bitta gʻalaba bilan uning usullariga ishonchni kuchaytirish uchun natijalar zarurligini tan oladi.",
+      "\"Yaxshilanish juda katta\", dedi u. \"Hozir e'tiqod, e'tiqod, e'tiqod, e'tiqod bilan bogʻliq eng muhim vaziyat va davr.",
+      "\"Biz bugun, ertaga ishonishimiz kerak, yakshanba kuni nima boʻlishiga qaramay, ishoning, dushanbaga ishoning, seshanba kuni ishoning. Endi bu ishonish uchun poyga haqida; Biz qilayotgan ishimizga va kelajakdagi ishlarimizga ishonish uchun ular ishlash va natija bilan taqdirlanadilar.\"",
+      "\"Yunayted\" Pochettinoning Premer-liganing dastlabki ikkita oʻyinida \"Liverpul\"da 4:0 hisobida magʻlub boʻldi, keyin esa \"Brentford\"ga oʻz uyida - \"Sporting\" bilan 2:2 hisobida durang oʻynadi.",
+      "Oʻshandan beri ular \"Nyukasl\"da 2:1 hisobida magʻlub boʻlishdi, \"Koventri\"ni 3:1 hisobida magʻlub etishdi va \"RB Leypsig\" bilan 1:1 hisobida durang oʻynashdi.",
+      "Pochettino oʻz rolini bosh murabbiy emas, balki ishlash boshligʻi roliga oʻxshatadi.",
+      "U klubning barcha yoʻnalishlari, jumladan, murabbiylik, tibbiy, skautlik va ishga yollash - ularning fikrlash va ish uslubida bir xil boʻlishini ta'minlashni xohlaydi.",
+      "\"Men oʻz xodimlarim bilan hazillashaman, men bosh murabbiy emasman, men ishlash boshligʻiman, chunki jamoa oʻyin koʻrsatmasa, birinchi boʻlib kim ketadi?\" - dedi u. “Har doim murabbiylar, shunday emasmi?",
+      "\"Men murabbiyman, lekin men ishlash boshligʻiman. Men menejerman, chunki men boshqarishim kerak, lekin men ham skautlik, ishga yollash bilan shugʻullanaman.",
+      "“Oxir-oqibat, siz oʻyinchi oldida turibsiz va ularni boshqarishingiz kerak. Siz oʻyinchining sogʻlom, kuchli va sogʻlom boʻlishini xohlaysiz. Agar biz yuqoridan pastgacha e'tibor qilmasak, barcha mezonlarni har bir jihatda birlashtirish qiyin.",
+      "\"Bu oʻzgarishlarni keltirib chiqaradigan, tuzilishga yordam beradigan va qanday ishlash haqida falsafa va madaniyatni yaratadigan kichik tafsilot.\"",
+      "Pochettino allaqachon oʻz tamoyillarini aytib oʻtmoqda, jumladan, jarohatlangan oʻyinchilarni jamoa yigʻinlariga borishni talab qilish.",
+      "U, shuningdek, futbolchilar bilan individual suhbatlashishdan xursand, chunki juma kuni mashgʻulot oldidan sardor Bruno Fernandes argentinalik bilan juda uzoq vaqt gaplashib, oxir-oqibat uni haydab chiqarishga toʻgʻri kelganini aniqladi.",
+      "“Biz reja tuzmaymiz”, dedi u. \"Uchrashuvlar oʻz-oʻzidan boʻlishi kerak. Ba'zan biz oshxonada oʻtamiz. \"Men sizni koʻrishni xohlayman\" deyman, kapuchino yoki latte yoki qahva bilan kelamiz va biz yoqimli suhbatni baham koʻramiz.",
+      "“Bugun u mening ofisimda bir soat vaqt oʻtkazdi. Biz guruh, jamoadoshlar, futbolchilar va klub uchun muhim boʻlgan koʻp narsalar haqida gapirgan edik. Kapitan bilan hamisha shunday munosabatdamiz. Biz: \"Bruno, senga davolanish kerak\" deyishimiz kerak edi va 10-15 daqiqadan soʻng jamoamiz yigʻilishi boʻldi.",
+      "\"U kabi futbolchiga ega boʻlish bebaho. U har doim 90 daqiqa oʻynashni xohlaydigan futbolchi. U har doim mashgʻulot oʻtkazishni xohlaydi, hech qachon dam olishni istamaydi.",
+      "\"Ba'zida biz:\" Lekin siz Jahon chempionatidan keldingiz va sizga bir kun dam olish va kuchingizni tiklash kerak \"deymiz. Lekin u ketadi: \"Yoʻq murabbiy, men shu erda boʻlishni xohlayman\". Bu ajoyib.\"",
+      "Fernandes imtiyozli muolaja oladi degani emas.",
+      "Pochettino \"butun guruh\" oʻzini daxldor his qilishini istaydi. Bunga jarohat olgan futbolchilar ham kiradi.",
+      "“Jarohat olgan futbolchilar yordam bera olmagani uchun qiynalmoqda. \"Kecha kuni Lisandro [Martines]: \"Murabbiy, barcha jarohat olgan futbolchilar uchrashuvga borishi mumkinmi?\" Bugun kimdir yigʻilishni oʻtkazib yubordi, keyin biz sport zaliga boramiz, dedi: \"Siz oʻtkazib yubordingiz, keyingi safar men bilan kechki ovqat uchun pul toʻlaysiz.",
+      "\"Men ismini aytmayman, lekin u biladi, chunki u matbuot anjumanini tinglasa, deb oʻylayman.\""
+     ]
+    }
+   }
+  },
+  {
+   "id": "1piihyo",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - El golazo de QUAGLIATA!",
+   "title": "¡El golazo de QUAGLIATA!",
+   "summary": "",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/35WPChgd5WQ/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/35WPChgd5WQ",
+   "source": "LaLiga",
+   "publishedAt": "2026-12-11T15:50:04.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "35WPChgd5WQ"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "El golazo de QUAGLIATA!"
+    }
+   }
+  },
+  {
+   "id": "4jay5k",
+   "side": "football",
+   "topic": "news",
+   "kind": "Natija",
+   "short": "Natija - Everton - Fulham",
+   "title": "Why did Everton fans boo Moyes after Fulham draw?",
+   "summary": "At the risk of stating the obvious, if Everton didn’t squander a lead twice against Fulham, then there would have been no adverse fan reaction.",
+   "body": [
+    "Ultimately, on the back of losing a lead in the defeat at Aston Villa, the frustration proved too much to bear. Like all managers, David Moyes shoulders responsibility for results, and the criticism directed at him from the stands stems from the lateness of his substitutions against Fulham. When Tyler Dibling and Hayden Hackney were withdrawn minutes after Tete's equaliser, the feeling at the time appeared to be that they were two players who had as much chance as anyone of sparking something in the dying embers of the game that could see Everton rescue all three points. Transfer Centre LIVE! | Everton news & transfers \\ud83d\\udd35 Everton fixtures & scores | FREE Evertonhighlights \\u25b6\\ufe0f Got Sky? Watch Premier League games LIVE on your phone \\ud83d\\udcf1 Not got Sky? Latest Sky Sports deals or stream PL games with no contract \\ud83d\\udcfa The added criticism being that instead of being proactive at a time of strength when leading 2-1, the changes were in fact reactive. All understandable points, particularly with the benefit of hindsight. The frustration manifested itself in boos directed towards the manager, when only a few weeks ago he'd taken Everton into the European places. So it's here that maybe a reminder needs to be served - Everton's squad is desperately short of numbers. After what looked like being a relatively successful window, Moyes had the rug pulled out from under his feet with the sale of the one player many would argue with real star quality, Iliman Ndiaye. The attempt to reinvest some of that money in the squad failed when a medical flagged up a problem with Folarin Balogun, while the decision to sign Christian Norgaard with an Achilles injury has backfired. Not only has that left Everton with just one out and out striker following the decision to let Beto go before the Balogun deal was done (or loan move for Joshua Zirkzee ), but it's also left them without a recognised No 6. In an ideal world, James Garner would be playing in a more advanced midfield role. Add to that Everton are still to come up with a long term solution at right-back. Moyes wanted Guela Doue from Strasbourg. The number crunchers decided the fee was too big for a right-back. The problem with a lack of numbers is that when injuries, suspensions or dips in individual form hits, there a very few options to change things up. All of which we have seen over recent games. Now we are told that despite having a conversation with Everton's owners representative Rishi Majithia and being told incomings are a possibility in January, Moyes is still unclear exactly what they can attempt to do when a striker and a holding midfielder are a must. Surely the very least he should be given at this stage is clarity. I agree the fans have every right to take recent results to heart and question where things can be better - but the manager also deserves better too. \",\"mainEntityOfPage\": {\"@type\": \"WebPage\",\"url\": \"/football/news/13622708/why-everton-fans-were-booing-david-moyes-after-fulham-draw-with-january-transfer-window-on-the-horizon-reporter-notebook\"},\"wordCount\": \"674\",\"inLanguage\": \"en-GB\",\"genre\": \"soccer\",\"publisher\": {\"@type\": \"Organization\",\"@id\": \"#Publisher\",\"name\": \"Sky Sports\",\"logo\": {\"@type\": \"ImageObject\",\"@id\": \"#Logo\",\"url\": \"https://e0.365dm.com/tvlogos/channels/Sky-Sports-Logo.png\",\"width\": \"172\",\"height\": \"36\"}},\"headline\": \"Why Everton fans were booing David Moyes after Fulham draw with January transfer window on the horizon - Reporter Notebook\",\"description\": \"Everton drew 2-2 with Fulham on Sunday in the Premier League; David Moyes was booed by the Toffees fans after letting a lead slip twice; however, Everton are very short on numbers in their squad with the January transfer window opening in three weeks\",\"dateline\": \"London,UK\",\"copyrightHolder\": {\"@id\":\"#Publisher\"},\"author\": {\"@type\": \"Person\",\"name\": \"Sky Sports News' Vinny O'Connor\" } ,\"datePublished\": \"2026-12-11T15:35:00+0000\",\"dateModified\": \"2026-12-11T16:22:14+0000\",\"dateCreated\": \"2026-12-11T15:10:26+0000\",\"image\": {\"@type\": \"ImageObject\",\"url\": \"https://e0.365dm.com/26/12/2048x1152/skysports-david-moyes-everton_7430564.jpg?20261211154422\",\"width\": 2048,\"height\": 1152 } ,\"url\":\"/football/news/13622708/why-everton-fans-were-booing-david-moyes-after-fulham-draw-with-january-transfer-window-on-the-horizon-reporter-notebook\" } Skip to main content Sky Sports Homepage Open menu Home Sports Football F1 Cricket Rugby Union Rugby League Golf Boxing NFL Tennis NBA Racing Darts Netball MMA More Sports Scores Football F1 Cricket Rugby Union Rugby League Golf NFL Tennis Watch Sky Bet More Podcasts Upcoming on Sky Get Sky Sports Sky Sports App Sky Sports with no contract Kick It Out British South Asians in Football Watch Sky Sports Football",
+    "Everton drew 2-2 with Fulham on Sunday in the Premier League; David Moyes was booed by the Toffees fans after letting a lead slip twice; however, Everton are very short on numbers in their squad with the January transfer window opening in three weeks",
+    "By Sky Sports News' Vinny O'Connor",
+    "Friday 11 December 2026 16:22, UK",
+    "At the risk of stating the obvious, if Everton didn’t squander a lead twice against Fulham, then there would have been no adverse fan reaction.",
+    "Ultimately, on the back of losing a lead in the defeat at Aston Villa, the frustration proved too much to bear.",
+    "Like all managers, David Moyes shoulders responsibility for results, and the criticism directed at him from the stands stems from the lateness of his substitutions against Fulham.",
+    "When Tyler Dibling and Hayden Hackney were withdrawn minutes after Tete's equaliser, the feeling at the time appeared to be that they were two players who had as much chance as anyone of sparking something in the dying embers of the game that could see Everton rescue all three points.",
+    "The added criticism being that instead of being proactive at a time of strength when leading 2-1, the changes were in fact reactive.",
+    "All understandable points, particularly with the benefit of hindsight.",
+    "Please use Chrome browser for a more accessible video player",
+    "The frustration manifested itself in boos directed towards the manager, when only a few weeks ago he'd taken Everton into the European places.",
+    "So it's here that maybe a reminder needs to be served - Everton's squad is desperately short of numbers.",
+    "After what looked like being a relatively successful window, Moyes had the rug pulled out from under his feet with the sale of the one player many would argue with real star quality, Iliman Ndiaye.",
+    "The attempt to reinvest some of that money in the squad failed when a medical flagged up a problem with Folarin Balogun, while the decision to sign Christian Norgaard with an Achilles injury has backfired.",
+    "Not only has that left Everton with just one out and out striker following the decision to let Beto go before the Balogun deal was done (or loan move for Joshua Zirkzee ), but it's also left them without a recognised No 6. In an ideal world, James Garner would be playing in a more advanced midfield role.",
+    "Add to that Everton are still to come up with a long term solution at right-back. Moyes wanted Guela Doue from Strasbourg. The number crunchers decided the fee was too big for a right-back.",
+    "The problem with a lack of numbers is that when injuries, suspensions or dips in individual form hits, there a very few options to change things up. All of which we have seen over recent games.",
+    "Now we are told that despite having a conversation with Everton's owners representative Rishi Majithia and being told incomings are a possibility in January, Moyes is still unclear exactly what they can attempt to do when a striker and a holding midfielder are a must. Surely the very least he should be given at this stage is clarity.",
+    "I agree the fans have every right to take recent results to heart and question where things can be better - but the manager also deserves better too.",
+    "Play Super 6 for a chance to win! Enter for free.",
+    "© 2026 Sky UK"
+   ],
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-david-moyes-everton_7430564.jpg?20261211154422",
+   "url": "https://www.skysports.com/football/news/12040/13622708/why-everton-fans-were-booing-david-moyes-after-fulham-draw-with-january-transfer-window-on-the-horizon-reporter-notebook",
+   "source": "Sky Sports",
+   "publishedAt": "2026-12-11T15:35:00.000Z",
+   "video": null,
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Nega \"Everton\" muxlislari \"Fulxem\" durangdan soʻng Moyesni aldashdi?",
+     "summary": "Ochigʻini aytish xavfi ostida, agar \"Everton\" \"Fulxem\"ga qarshi oʻyinda ikki marta ustunlikni qoʻldan boy bermaganida, muxlislarning salbiy munosabati boʻlmasdi.",
+     "body": [
+      "Oxir-oqibat, Aston Villadagi magʻlubiyatda peshqadamlikni yoʻqotib, umidsizlik juda koʻp boʻldi. Barcha menejerlar singari Devid Moyes ham natijalar uchun mas'uliyatni oʻz zimmasiga oladi va tribunadan unga qaratilayotgan tanqidlar uning \"Fulxem\"ga qarshi oʻyindagi almashtirishlari kechikib ketganidan kelib chiqadi. Tayler Dibling va Xeyden Xekni Tetening tenglashtirgan golidan bir necha daqiqa oʻtib maydondan chetlatilganida, oʻsha paytdagi hissiyotlar ular ikki futbolchi edi, ular oʻyinning oʻlayotgan choʻgʻida nimadir uchqun qilish imkoniga ega boʻlib, \"Everton\" uch ochkoni saqlab qolishini koʻrishi mumkin edi. Transfer markazi LIVE! | Everton yangiliklari va transferlari \\ud83d\\udd35 Everton uchrashuvlari va ochkolari | BEPUL Everton Highlights \\u25b6\\ufe0f Got Sky? Premer-liga oʻyinlarini jonli efirda telefoningizda tomosha qiling \\ud83d\\udcf1 Not got Sky? Eng soʻnggi Sky Sports takliflari yoki shartnomasiz PL oʻyinlarini translatsiya qilish \\ud83d\\udcfa Qoʻshimcha tanqid shundaki, 2:1 hisobida oldinda borayotgan paytda faol boʻlish oʻrniga, oʻzgarishlar reaktiv boʻldi. Barcha tushunarli fikrlar, ayniqsa orqaga qarashning foydasi bilan. Bir necha hafta oldin u \"Everton\"ni Evropaga olib ketganida, bu umidsizlik oʻzini murabbiyga qarata boʻlgan holda koʻrsatdi. Shu oʻrinda, ehtimol, bir eslatma oʻtkazish kerak – “Everton” jamoasida raqamlar yetishmayapti. Nisbatan muvaffaqiyatli oyna boʻlganidan soʻng, Moyes gilamni oyogʻi ostidan tortib oldi va koʻpchilik haqiqiy yulduz sifati bilan bahslashadigan Iliman Ndiayeni sotishdi. Ushbu pulning bir qismini jamoaga qayta sarmoya kiritishga urinish, shifokor Folarin Balogun bilan muammoni aniqlaganida muvaffaqiyatsizlikka uchradi, Kristian Norgaardni Axilles jarohati bilan sotib olish qarori teskari natija berdi. Bu \"Everton\"ni Balogun kelishuvi tugashidan oldin (yoki Joshua Zirkzi uchun ijaraga) qoʻyib yuborish qaroridan soʻng faqat bitta hujumchini qoldiribgina qolmay, balki ularni tan olingan 6-raqamsiz ham qoldirdi. Ideal dunyoda Jeyms Garner yanada rivojlangan yarim himoyachi rolida oʻynagan boʻlardi. Bunga qoʻshimcha qilish kerakki, \"Everton\" hali oʻng qanot himoyasida uzoq muddatli yechim topadi. Moyes Strasburgdan Guela Dueni xohlardi. Raqamni buzuvchilar toʻlovni oʻng qanot himoyachisi uchun juda katta deb qaror qilishdi. Raqamlar etishmasligi bilan bogʻliq muammo shundaki, jarohatlar, toʻxtatib turish yoki individual shakldagi pasayishlar sodir boʻlganda, vaziyatni oʻzgartirish uchun juda oz imkoniyatlar mavjud. Bularning barchasini soʻnggi oʻyinlarda koʻrdik. Endi bizga aytilishicha, \"Everton\" xoʻjayinlari vakili Rishi Majitiya bilan suhbatlashganiga va yanvar oyida kelishi mumkinligi aytilganiga qaramay, Moyes hali ham hujumchi va yarim himoyachi kerak boʻlganda nima qilishga urinishi mumkinligi aniq emas. Shubhasiz, unga bu bosqichda berilishi kerak boʻlgan eng kam narsa bu aniqlikdir. Qoʻshilaman, muxlislar soʻnggi natijalarni e'tiborga olish va qayerda yaxshiroq boʻlishi mumkinligi haqida soʻrashga haqli, ammo menejer ham bundan ham yaxshiroq narsaga loyiqdir. \",\"mainEntityOfPage\": {\"@type\": \"WebPage\",\"url\": \"/football/news/13622708/why-everton-fans-wah-booing-david-moyes-after-fulham-draw-with-with-booing-fulham-with-transfer-window-on-word-reporter:\"}, \"674\",\"inLanguage\": \"en-GB\",\"janr\": \"futbol\",\"publisher\": {\"@type\": \"Organization\",\"@id\": \"#Publisher\",\"name\": \"Sky Sports\",\"logo\": {\"@type\": \"ImageObject\",\"@id\": \"l:go\" \"https://e0.365dm.com/tvlogos/channels/Sky-Sports-Logo.png\",\"width\": \"172\",\"height\": \"36\"}},\"headline\": \"Nega \"Everton\" muxlislari Devid Moyesni \"Fulxem\" bilan yanvardagi transfer oynasi ufqdagi durangdan soʻng hayratda qoldirdilar\", \"Reporter\": \"Reporter\" - \"Everton\". Premer-ligada yakshanba kuni Fulxem; Devid Moyes ikki marta qoʻrgʻoshin siljishiga yoʻl qoʻyganidan soʻng, \"Toffees\" muxlislari tomonidan hayajonlandi; ammo, Everton oʻz tarkibidagi raqamlar boʻyicha juda kam, uch haftadan soʻng yanvardagi transfer oynasi ochiladi\",\"dateline\": \"London,BK\",\"copyrightHolder\": {\"@id\":\"#Publisher\"},\"muallif\": {\"@type\": \"Person\",\"name\": \"Sky Sports 'Conlishn\"orny, \"2026-12-11T15:35:00+0000\",\"Oʻzgartirilgan sana\": \"2026-12-11T16:22:14+0000\",\"Yaratilgan sana\": \"2026-12-11T15:10:26+0000: {:\"tasvir\" \"ImageObject\",\"url\": \"https://e0.365dm.com/26/12/2048x1152/skysports-david-moyes-everton_7430564.jpg?20261211154422\",\"kenglik\": 2048:},\"15 balandligi ,\"url\":\"/futbol/news/13622708/nega-everton-muxlislari-devid-moyes-fulxem-yanvar-transfer-derazasida-reportyor-daftar-bilan-booing-booing-booing-oʻynadi-reportyor-notebook\" } Asosiy tarkibga oʻtish Fulxem Rubbi Bosh sahifasini ochish. Liga Golf Boks NFL Tennis NBA Racing Darts Netbol MMA Koʻproq Sport Skorlari Futbol F1 Kriket Regbi Ittifoqi Regbi Ligasi Golf NFL Tennis Sky Bet Koʻproq podkastlar Osmonda yaqinlashib kelayotgan Sky Sports Sky Sports ilovasini oling Sky Sports hech qanday shartnomasiz Kick It Out Britaniya janubiy osiyoliklari Futbolda Sky Sports Futbol",
+      "Yakshanba kuni \"Everton\" Premer-ligada \"Fulxem\" bilan 2:2 hisobida durang oʻynadi; Devid Moyes ikki marta qoʻrgʻoshin siljishiga yoʻl qoʻyganidan soʻng, \"Toffees\" muxlislari tomonidan hayajonlandi; Biroq, Everton oʻz tarkibidagi raqamlar boʻyicha juda kam, uch haftadan soʻng yanvardagi transfer oynasi ochiladi",
+      "Sky Sports News muxbiri Vinni OʻKonnor tomonidan",
+      "juma 11 dekabr 2026 16:22, Buyuk Britaniya",
+      "Ochigʻini aytish xavfi ostida, agar \"Everton\" \"Fulxem\"ga qarshi oʻyinda ikki marta ustunlikni qoʻldan boy bermaganida, muxlislarning salbiy munosabati boʻlmasdi.",
+      "Oxir-oqibat, Aston Villadagi magʻlubiyatda peshqadamlikni yoʻqotib, umidsizlik juda koʻp boʻldi.",
+      "Barcha menejerlar singari Devid Moyes ham natijalar uchun mas'uliyatni oʻz zimmasiga oladi va tribunadan unga qaratilayotgan tanqidlar uning \"Fulxem\"ga qarshi oʻyindagi almashtirishlari kechikib ketganidan kelib chiqadi.",
+      "Tayler Dibling va Xeyden Xekni Tetening tenglashtirgan golidan bir necha daqiqa oʻtib maydondan chetlatilganida, oʻsha paytdagi hissiyotlar ular ikki futbolchi edi, ular oʻyinning oʻlayotgan choʻgʻida nimadir uchqun qilish imkoniga ega boʻlib, \"Everton\" uch ochkoni saqlab qolishini koʻrishi mumkin edi.",
+      "Qoʻshimcha tanqid shundaki, 2:1 hisobida oldinda borayotgan paytda faol boʻlish oʻrniga, oʻzgarishlar reaktiv edi.",
+      "Barcha tushunarli fikrlar, ayniqsa orqaga qarashning foydasi bilan.",
+      "Iltimos, qulayroq video pleer uchun Chrome brauzeridan foydalaning",
+      "Bir necha hafta oldin u \"Everton\"ni Evropaga olib ketganida, bu umidsizlik oʻzini murabbiyga qarata boʻlgan holda koʻrsatdi.",
+      "Shu oʻrinda, ehtimol, bir eslatma oʻtkazish kerak – “Everton” jamoasida raqamlar yetishmayapti.",
+      "Nisbatan muvaffaqiyatli oyna boʻlganidan soʻng, Moyes gilamni oyogʻi ostidan tortib oldi va koʻpchilik haqiqiy yulduz sifati bilan bahslashadigan Iliman Ndiayeni sotishdi.",
+      "Ushbu pulning bir qismini jamoaga qayta sarmoya kiritishga urinish, shifokor Folarin Balogun bilan muammoni aniqlaganida muvaffaqiyatsizlikka uchradi, Kristian Norgaardni Axilles jarohati bilan sotib olish qarori teskari natija berdi.",
+      "Bu \"Everton\"ni Balogun kelishuvi tugashidan oldin (yoki Joshua Zirkzi uchun ijaraga) qoʻyib yuborish qaroridan soʻng faqat bitta hujumchini qoldiribgina qolmay, balki ularni tan olingan 6-raqamsiz ham qoldirdi. Ideal dunyoda Jeyms Garner yanada rivojlangan yarim himoyachi rolida oʻynagan boʻlardi.",
+      "Bunga qoʻshimcha qilish kerakki, \"Everton\" hali oʻng qanot himoyasida uzoq muddatli yechim topadi. Moyes Strasburgdan Guela Dueni xohlardi. Raqamni buzuvchilar toʻlovni oʻng qanot himoyachisi uchun juda katta deb qaror qilishdi.",
+      "Raqamlar etishmasligi bilan bogʻliq muammo shundaki, jarohatlar, toʻxtatib turish yoki individual shakldagi pasayishlar sodir boʻlganda, vaziyatni oʻzgartirish uchun juda oz imkoniyatlar mavjud. Bularning barchasini soʻnggi oʻyinlarda koʻrdik.",
+      "Endi bizga aytilishicha, \"Everton\" xoʻjayinlari vakili Rishi Majitiya bilan suhbatlashganiga va yanvar oyida kelishi mumkinligi aytilganiga qaramay, Moyes hali ham hujumchi va yarim himoyachi kerak boʻlganda nima qilishga urinishi mumkinligi aniq emas. Shubhasiz, unga bu bosqichda berilishi kerak boʻlgan eng kam narsa bu aniqlikdir.",
+      "Qoʻshilaman, muxlislar soʻnggi natijalarni e'tiborga olish va qayerda yaxshiroq boʻlishi mumkinligi haqida soʻrashga haqli, ammo menejer ham bundan ham yaxshiroq narsaga loyiqdir.",
+      "Gʻalaba qozonish imkoniyati uchun Super 6 oʻynang! Bepul kiring.",
+      "© 2026 Sky UK"
+     ]
+    }
+   }
+  },
+  {
+   "id": "r2vu01",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - Brentford",
+   "title": "This Brentford player is making things happen!",
+   "summary": "Mikkel Damsgaard has no goals or assists this Premier League season, yet he's one of the most dangerous players in the league. Every attack begins with the Brentford midfielder, whether it's passing from deep, quick one-twos or a free kick into the box. James Lawrence Allcot explains in this short edition of The…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/htcWwGrIg0w/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/htcWwGrIg0w",
+   "source": "Premier League",
+   "publishedAt": "2026-12-11T15:30:15.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "htcWwGrIg0w"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Bu Brentford oʻyinchisi narsalarni amalga oshirmoqda!",
+     "summary": "Mikkel Damsgaardda Premer-liganing ushbu mavsumida hech qanday gol yoki golli uzatma yoʻq, ammo u ligadagi eng xavfli oʻyinchilardan biri. Har bir hujum Brentford yarim himoyachisidan boshlanadi, xoh u chuqur, tezkor bir-ikki zarbadan yoki jarima maydonchasiga toʻpdan uzatiladimi. Jeyms Lourens Allkot ushbu qisqa nashrda tushuntiradi ..."
+    }
+   }
+  },
+  {
+   "id": "hjyoiz",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - Mbappé",
+   "title": "Mbappé wonder goal from the stands",
+   "summary": "UEFA Champions League: UEFA Europa League: UEFA Conference League: UEFA Women's Champions League:",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/qcOejiOyi0k/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/qcOejiOyi0k",
+   "source": "UEFA",
+   "publishedAt": "2026-12-11T15:10:55.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "qcOejiOyi0k"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Mbappening tribunadan urgan goli hayratlanarli",
+     "summary": "UEFA Chempionlar Ligasi: UEFA Yevropa Ligasi: UEFA Konferentsiya Ligasi: UEFA Ayollar Chempionlar Ligasi:"
+    }
+   }
+  },
+  {
+   "id": "hmmdks",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Yilning “eng yaxshi oʻzbekistonlik…",
+   "title": "Yilning “eng yaxshi oʻzbekistonlik murabbiyi” sovrini uchun nomzodlar e’lon qilindi (foto)",
+   "summary": "Oʻzbekiston futbol assotsiatsiyasi (OʻFA) yakunlanib borayotgan mavsum sarhisobiga bagʻishlangan “Eng zoʻr — Uz Football Awards” taqdirlash marosimi doirasida “Yilning eng yaxshi oʻzbekistonlik murabbiyi” nominatsiyasi boʻyicha yakuniy roʻyxatni taqdim etdi . Nufuzli sovrin uchun jami toʻrt nafar mutaxassis — Dmitriy…",
+   "body": [
+    "Oʻzbekiston futbol assotsiatsiyasi (OʻFA) yakunlanib borayotgan mavsum sarhisobiga bagʻishlangan “Eng zoʻr — Uz Football Awards” taqdirlash marosimi doirasida “Yilning eng yaxshi oʻzbekistonlik murabbiyi” nominatsiyasi boʻyicha yakuniy roʻyxatni taqdim etdi. Nufuzli sovrin uchun jami toʻrt nafar mutaxassis — Dmitriy An, Islom Ismoilov, Kamoliddin Tojiyev hamda Temur Kapadze kurash olib boradi.",
+    "Da’vogarlar orasida joriy mavsumda ichki musobaqalarda yuqori natijalarga erishgan murabbiylar jamlangan. Xususan, Fargʻonaning “Neftchi” klubi bosh murabbiyi Islom Ismoilov 2026-yilgi mavsumda jamoasi bilan ikki yirik sovrin — Oʻzbekiston Superkubogi hamda Superliga chempionligini qoʻlga kiritdi. Toshkentning “Paxtakor” klubi ustozi Kamoliddin Tojiyev esa “sherlar” bilan birgalikda Superliga kumush medallarga ega chiqdi.",
+    "Temur Kapadze boshchiligidagi Namanganning “Navbahor” klubi bu yil Oʻzbekiston Kubogi finaliga qadar yetib bordi hamda Superligada bronza medallarini qoʻlga kiritdi. Nominatsiya aynan oʻzbekistonlik mutaxassislarni qamrab olgani bois roʻyxatdan xorij chempionatida faoliyat yuritayotgan murabbiy ham oʻrin olgan: Qirgʻizistonning Qoʻchqor-Ota shahri sharafini himoya qiluvchi “Neftchi” klubi bosh murabbiyi, 52 yoshli Dmitriy An joriy mavsumda oʻz jamoasi bilan Qirgʻiziston Kubogi gʻolibiga aylandi.",
+    "OʻFA",
+    "Ma’lumot uchun, 2025-yilgi mavsum yakunlariga koʻra ushbu sovrin amaldagi nomzodlardan biri Temur Kapadzega nasib etgan edi."
+   ],
+   "image": "https://gocdn.daryo.uz/large/2026/12/11/060ec6b3782fbb4a363fe255e75a81f8e4290ab071596c568176a315e418f7c7.webp",
+   "url": "https://daryo.uz/2026/12/11/yilning-eng-yaxshi-ozbekistonlik-murabbiyi-sovrini-uchun-nomzodlar-elon-qilindi-foto/",
+   "source": "Daryo",
+   "publishedAt": "2026-12-11T14:38:10.000Z",
+   "video": null,
+   "lang": "uz",
+   "tr": {}
+  },
+  {
+   "id": "n72dzc",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - U TOʻRINCHI DIVIZIONdan Germaniya terma…",
+   "title": "He Went From the FOURTH DIVISION To The German National Team in 18 Months I Younes Ebnoutalib",
+   "summary": "He is one of the Bundesliga’s rising stars Younes Ebnoutalib isn’t just a favorite among Eintracht Frankfurt fans - he’s also been called up to the German national team again. He impresses with his physicality and finishing ability. Having worked his way up from the 4th division, he has already scored 7 goals in the…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/fksJv0liYac/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=fksJv0liYac",
+   "source": "Bundesliga",
+   "publishedAt": "2026-12-11T13:00:03.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "fksJv0liYac"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "U TOʻRINCHI DIVIZIONdan Germaniya terma jamoasiga 18 oyda yoʻl oldi I Younes Ebnoutalib",
+     "summary": "U Bundesliganing oʻsib borayotgan yulduzlaridan biri Yunes Ebnoutalib nafaqat Frankfurtning \"Ayntraxt\" muxlislari orasida sevimli, balki u yana Germaniya terma jamoasiga ham chaqirilgan. U oʻzining jismoniy va yakuniy qobiliyati bilan hayratda qoldiradi. 4-diviziondan koʻtarilgach, u allaqachon 7 ta gol urgan ..."
+    }
+   }
+  },
+  {
+   "id": "1ahtecb",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Rangers",
+   "title": "Hibs & Rangers investigated over pyro incidents",
+   "summary": "Premier Sports Cup finalists Hibernian and Rangers are facing Scottish Professional Football League disciplinary proceedings after recent instances of pyrotechnics use by supporters.",
+   "body": [
+    "Premier Sports Cup finalists Hibernian and Rangers are facing Scottish Professional Football League disciplinary proceedings after recent instances of pyrotechnics use by supporters.",
+    "The SPFL says Hibs are being investigated after \"widescale organised pyrotechnics display at Easter Road\" in Monday's Premiership match against Rangers.",
+    "The investigation into Rangers concerns \"an organised pyrotechnic display at their meeting with Motherwell on 21 November at Fir Park\".",
+    "\"It comes as the SPFL encouraged fans to ensure that Sunday's Premier Sports Cup final between the two clubs is remembered for the action on the pitch and the incredible atmosphere that Scottish football supporters are renowned for,\" the league stated.",
+    "\"Pyrotechnics are both illegal and highly dangerous and the SPFL has been clear that their unauthorised use by supporters brings significant risk of harm to players, fellow supporters and match officials.",
+    "\"The SPFL will take action over any large-scale, organised pyrotechnic display which endangers player and supporter safety and has the potential to disrupt the match itself.\""
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3cdc/live/1b3d3f50-f57a-11f1-bfbb-f7af3aca34ba.jpg",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ckz7457pqxw8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "publishedAt": "2026-12-11T16:02:01.000Z",
+   "video": null,
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Hibs & Rangers piro hodisalari boʻyicha tekshiruv oʻtkazdi",
+     "summary": "Premer-Sport kubogi finalchilari Hibernian va Reynjers Shotlandiya Professional Futbol Ligasi tarafdorlari tomonidan soʻnggi paytlarda pirotexnika vositalaridan foydalanish holatlaridan keyin intizomiy ish qoʻzgʻatmoqda.",
+     "body": [
+      "Premer-Sport kubogi finalchilari Hibernian va Reynjers Shotlandiya Professional Futbol Ligasi tarafdorlari tomonidan soʻnggi paytlarda pirotexnika vositalaridan foydalanish holatlaridan keyin intizomiy ish qoʻzgʻatmoqda.",
+      "SPFLning ta'kidlashicha, Xibs dushanba kungi Premer-liganing \"Reynjers\"ga qarshi oʻyinida \"Pasxa yoʻlida keng miqyosdagi pirotexnika namoyishi\" dan keyin tekshirilmoqda.",
+      "Reynjers boʻyicha tergov \"21 noyabr kuni Fir Parkda Motherwell bilan uchrashuvda uyushtirilgan pirotexnika namoyishi\" bilan bogʻliq.",
+      "\"Bu SPFL muxlislarni ikki klub oʻrtasidagi yakshanba kuni boʻlib oʻtgan Premer-Sport kubogi finali maydondagi harakat va Shotlandiya futboli muxlislari mashhur boʻlgan ajoyib muhit bilan esda qolishini ta'minlashga undadi\", deyiladi ligada.",
+      "\"Pirotexnika ham noqonuniy, ham oʻta xavflidir va SPFL ularning tarafdorlar tomonidan ruxsatsiz ishlatilishi oʻyinchilarga, boshqa tarafdorlarga va oʻyin rasmiylariga katta zarar etkazishi mumkinligini aniq koʻrsatdi.",
+      "\"SPFL oʻyinchi va muxlislar xavfsizligini xavf ostiga qoʻyadigan va oʻyinning oʻzini buzishi mumkin boʻlgan har qanday keng koʻlamli, uyushtirilgan pirotexnika namoyishi boʻyicha chora koʻradi.\""
+     ]
+    }
+   }
+  },
+  {
+   "id": "ixkvlf",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - 2026 - Germaniya",
+   "title": "All The Fantastic Goals From Group E - Germany, Cote D'Ivoire, Ecuador, Curacao - 2026 World Cup",
+   "summary": "Missed the action from Group E at the 2026 FIFA World Cup? Revisit all the best goals! FIFA World Cup: FIFA Women’s World Cup: FIFA Club Football:",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/ca-JeEr-Gx8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=ca-JeEr-Gx8",
+   "source": "FIFA",
+   "publishedAt": "2026-12-11T12:30:13.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "ca-JeEr-Gx8"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "E guruhidagi barcha fantastik gollar - Germaniya, Kot-D'Ivuar, Ekvador, Kyurakao - JCh-2026",
+     "summary": "2026 yilgi futbol boʻyicha jahon chempionatida “E” guruhidagi oʻyinni oʻtkazib yubordingizmi? Barcha eng yaxshi gollarni qayta koʻrib chiqing! FIFA Jahon kubogi: FIFA ayollar oʻrtasidagi Jahon chempionati: FIFA klub futboli:"
+    }
+   }
+  }
+ ]
+}
