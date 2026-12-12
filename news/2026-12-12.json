@@ -1,0 +1,374 @@
+{
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-12T15:38:46.490Z",
+ "fact": {
+  "key": "Messi has won the Ballon d'Or eight times",
+  "title": "Messi has won the Ballon d'Or eight times",
+  "text": "That's more than any other player in history.",
+  "source": "Wikipedia",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/960px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "imageSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/330px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "url": "https://en.wikipedia.org/wiki/Lionel_Messi",
+  "lang": "en",
+  "tr": {
+   "uz": {
+    "title": "Messi sakkiz marta “Oltin toʻp”ni qoʻlga kiritgan",
+    "text": "Bu tarixdagi boshqa oʻyinchilardan koʻproq."
+   }
+  }
+ },
+ "items": [
+  {
+   "id": "iyq5ir",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Natija",
+   "short": "Natija - LEVANTE UD 3 - 3 DEPORTIVO ALAVÉS…",
+   "title": "LEVANTE UD 3 - 3 DEPORTIVO ALAVÉS - RESUMEN LALIGA EA SPORTS",
+   "summary": "Levante UD y Deportivo Alavés firmaron un vibrante empate 3-3 en el Ciutat de València tras un partido lleno de alternativas. Petar Ratkov fue protagonista con un hat-trick para los locales, pero Toni Martínez, letal de cara a portería y autor de dos goles desde el punto de penalti, lideró la reacción del conjunto…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/9KgD1qUmIrs/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=9KgD1qUmIrs",
+   "source": "LaLiga",
+   "publishedAt": "2026-12-12T15:25:04.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "9KgD1qUmIrs"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "LEVANTE UD 3 - 3 DEPORTIVO ALAVÉS - RESUMEN LALIGA EA SPORTS",
+     "summary": "Levante UD va Deportivo Alavés firmasi 3-3 oʻyinda Ciutat de València tras un partido lleno de alternativas. Petar Ratkov xet-trikning bosh qahramoni, shuningdek, Toni Martines va uning muallifi, shuningdek, penaltining muallifi, hujumning bosh qahramoni…"
+    }
+   }
+  },
+  {
+   "id": "rjb5x1",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Manchester City - Chelsea",
+   "title": "Man City vs Chelsea build-up LIVE on Sky!",
+   "summary": "Full Time After Extra Time This is a live match. Extra Time Half Time",
+   "body": [
+    "Full Time After Extra Time This is a live match. Extra Time Half Time",
+    "Manchester City vs Chelsea. Premier League.",
+    "5:30pm, Saturday 12th December 2026.",
+    "Etihad Stadium.",
+    "Latest Premier League Odds",
+    "Get Sky Sports",
+    "Get a NOW Sports Membership",
+    "Watch Live",
+    "Live Updates",
+    "Video",
+    "News",
+    "Stats",
+    "Table",
+    "Betting",
+    "More",
+    "Live",
+    "Man City vs Chelsea LIVE! Premier League score updates, news, prediction, line-ups and how to stream",
+    "Saturday 12 December 2026 15:35, UK",
+    "Around Sky",
+    "Upgrade to get all of Sky Sports, including 1500 live football matches this season",
+    "Not got Sky? Get instant access to Sky Sports with no contract"
+   ],
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-city_7426818.jpg?20261207090220",
+   "url": "https://www.skysports.com/football/manchester-city-vs-chelsea/live/559592",
+   "source": "Sky Sports",
+   "publishedAt": "2026-12-12T15:30:00.000Z",
+   "video": null,
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "\"Man Siti\" - \"CHelsi\" oʻyini Sky on LIVE!",
+     "summary": "Qoʻshimcha vaqtdan keyin toʻliq vaqt Bu jonli oʻyin. Qoʻshimcha vaqt Tanaffus",
+     "body": [
+      "Qoʻshimcha vaqtdan keyin toʻliq vaqt Bu jonli oʻyin. Qoʻshimcha vaqt Tanaffus",
+      "\"Manchester Siti\" - \"Chelsi\". Premer-liga.",
+      "17:30, shanba, 12 dekabr 2026 yil.",
+      "Etihad stadioni.",
+      "Premer-liganing soʻnggi koeffitsientlari",
+      "Sky Sports yuklab oling",
+      "NOW Sport aʼzoligiga ega boʻling",
+      "Jonli tomosha qiling",
+      "Jonli yangilanishlar",
+      "Video",
+      "Yangiliklar",
+      "Statistika",
+      "Jadval",
+      "Gambling",
+      "Batafsil",
+      "Jonli",
+      "\"Man Siti\" - \"CHelsi\" uchrashuvi LIVE! Premer-ligada ochkolar haqidagi yangilanishlar, yangiliklar, bashorat, tarkiblar va translatsiya usullari",
+      "shanba 12 dekabr 2026 15:35, Buyuk Britaniya",
+      "Osmon atrofida",
+      "Barcha Sky Sports, shu jumladan joriy mavsumda 1500 ta jonli futbol oʻyinlarini olish uchun yangilang",
+      "Sky yoʻqmi? Shartnomasiz Sky Sports-ga darhol kiring"
+     ]
+    }
+   }
+  },
+  {
+   "id": "wsqou8",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Lahza",
+   "short": "Lahza - Bu assistentlar Kim buni eng yaxshi…",
+   "title": "These assists Who did it best?",
+   "summary": "UEFA Champions League: UEFA Europa League: UEFA Conference League: UEFA Women's Champions League:",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/uDhJlUimpoI/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/uDhJlUimpoI",
+   "source": "UEFA",
+   "publishedAt": "2026-12-12T14:00:21.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "uDhJlUimpoI"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Bu assistentlar Kim buni eng yaxshi bajardi?",
+     "summary": "UEFA Chempionlar Ligasi: UEFA Yevropa Ligasi: UEFA Konferentsiya Ligasi: UEFA Ayollar Chempionlar Ligasi:"
+    }
+   }
+  },
+  {
+   "id": "kcw1zf",
+   "side": "football",
+   "topic": "news",
+   "kind": "Natija",
+   "short": "Natija - Chelsea",
+   "title": "Chelsea's five-star statement win against London City",
+   "summary": "Chelsea tighten their grip on top spot in the Women's Super League with a statement victory over high-flying London City Lionesses at Stamford Bridge.",
+   "body": [
+    "There was an error",
+    "Chelsea tighten their grip on top spot in the Women's Super League with a statement victory over high-flying London City Lionesses at Stamford Bridge.",
+    "MATCH REPORT: WSL - Chelsea 5-1 London City Lionesses",
+    "Available to UK users only.",
+    "Chelsea go five points clear with statement win against London City Lionesses. Video, 00:06:01 Chelsea go five points clear with statement win against London City Lionesses",
+    "Up Next. Jana Fernandez: 'We are here for business!' Video, 00:01:04 Jana Fernandez: 'We are here for business!'",
+    "'I just play where the manager tells me to play!' - Walsh. Video, 00:03:17 'I just play where the manager tells me to play!' - Walsh",
+    "'I'm not doing this as a charity' - Kang on trying to 'level playing field' Video, 00:02:14 'I'm not doing this as a charity' - Kang on trying to 'level playing field'",
+    "Joshua beats Fury as Cardiff superfight disappoints fans. Video, 00:01:32 Joshua beats Fury as Cardiff superfight disappoints fans",
+    "Emotional Joshua reflects on beating Fury. Video, 00:02:46 Emotional Joshua reflects on beating Fury",
+    "Pope Leo hosts Lazio and Roma squads ahead of derby. Video, 00:00:52 Pope Leo hosts Lazio and Roma squads ahead of derby",
+    "AEK Athens' Nikolic accuses Galatasaray manager of dive that led to mass brawl. Video, 00:01:08 AEK Athens' Nikolic accuses Galatasaray manager of dive that led to mass brawl",
+    "Time is not right yet to engage with Khawaja - Cummins. Video, 00:00:35 Time is not right yet to engage with Khawaja - Cummins",
+    "Pochettino 'so disappointed' with Premier League decision. Video, 00:01:26 Pochettino 'so disappointed' with Premier League decision",
+    "De Zerbi apologises to Arteta for goal celebration. Video, 00:00:41 De Zerbi apologises to Arteta for goal celebration",
+    "Mourinho criticises VAR officials after Real red card. Video, 00:01:38 Mourinho criticises VAR officials after Real red card",
+    "Can anyone catch Arsenal in Premier League title race? Video, 00:02:20 Can anyone catch Arsenal in Premier League title race?",
+    "Tiger Woods upbeat despite last place finish. Video, 00:01:26 Tiger Woods upbeat despite last place finish",
+    "Fans will start to trust me when Man Utd win games - Pochettino. Video, 00:01:40 Fans will start to trust me when Man Utd win games - Pochettino",
+    "Entire world needs VAR explanation - Maresca. Video, 00:01:10 Entire world needs VAR explanation - Maresca",
+    "Copyright © 2026 BBC. The BBC is not responsible for the content of external sites. Read about our approach to external linking."
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/770d/live/34c2cbf0-f63f-11f1-8195-9b194497d3ab.jpg",
+   "url": "https://www.bbc.co.uk/sport/football/videos/ck3wg07le58do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "publishedAt": "2026-12-12T15:28:40.000Z",
+   "video": null,
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "\"Chelsi\"ning besh yulduzli bayonoti London Siti ustidan gʻalaba qozondi",
+     "summary": "\"Chelsi\" Ayollar Superligasida \"Stemford Brij\"da baland uchuvchi \"London Siti Lioness\" ustidan gʻalaba qozonib, peshqadamlikni mustahkamladi.",
+     "body": [
+      "Xatolik yuz berdi",
+      "\"Chelsi\" Ayollar Superligasida \"Stemford Brij\"da baland uchuvchi \"London Siti Lioness\" ustidan gʻalaba qozonib, peshqadamlikni mustahkamladi.",
+      "OʻYIN HESABATI: WSL - \"Chelsi\" 5:1 London Siti Lionesses",
+      "Faqat Buyuk Britaniya foydalanuvchilari uchun mavjud.",
+      "“Chelsi” “London Siti Lioness” ustidan gʻalaba qozonib, besh ochkoga yetib oldi. Video, 00:06:01 \"Chelsi\" London Siti Lionessesga qarshi gʻalaba bilan besh ochkoga erishdi",
+      "Keyingiga. Jana Fernandes: \"Biz biznes uchun keldik!\" Video, 00:01:04 Jana Fernandes: \"Biz biznes uchun shu yerdamiz!\"",
+      "\"Men murabbiy aytgan joyda oʻynayman!\" - Uolsh. Video, 00:03:17 \"Men faqat menejer oʻynashimni aytgan joyda oʻynayman!\" - Uolsh",
+      "'Men buni xayriya sifatida qilmayapman' - Kang on try to 'level playing field' Video, 00:02:14 'I'm not doing this as a xayriya' - Kang on try to 'level playing field'",
+      "Joshua Fyurini magʻlub etdi, chunki Kardiff superjangi muxlislarni hafsalasi pir qildi. Video, 00:01:32 Joshua Fyurini magʻlub etdi, chunki Kardiff superjangi muxlislarning hafsalasi pir boʻldi",
+      "Hissiyotli Joshua Fyurini magʻlub etish haqida oʻylaydi. Video, 00:02:46 Hissiy Joshua Furyni magʻlub etish haqida oʻylaydi",
+      "Papa Leo derbi oldidan “Latsio” va “Roma” jamoalarini qabul qiladi. Video, 00:00:52 Papa Leo derbi oldidan “Latsio” va “Roma” jamoalarini qabul qildi",
+      "AEKning Afina klubi futbolchisi Nikolich \"Galatasaroy\" bosh murabbiyini ommaviy mushtlashuvga olib kelgan shoʻngʻinda aybladi. Video, 00:01:08 AEK Afinadagi Nikolich Galatasaroy menejerini ommaviy mushtlashuvga olib kelgan shoʻngʻinda aybladi",
+      "Khawaja - Cummins bilan shugʻullanish uchun vaqt hali toʻgʻri emas. Video, 00:00:35 Xavaja bilan shugʻullanish uchun vaqt hali toʻgʻri emas - Cummins",
+      "Pochettino Premer-ligadagi qaroridan juda xafa boʻldi. Video, 00:01:26 Pochettino Premer-liga qaroridan juda hafsalasi pir boʻldi",
+      "De Zerbi gol nishonlash uchun Artetadan uzr soʻradi. Video, 00:00:41 De Zerbi gol nishonlash uchun Artetadan kechirim soʻradi",
+      "Mourino \"Real\"ning qizil kartochkasidan soʻng VAR rasmiylarini tanqid qildi. Video, 00:01:38 Mourino \"Real\"ning qizil kartochkasidan soʻng VAR rasmiylarini tanqid qilmoqda",
+      "\"Arsenal\"ni Premer-liga chempionligi uchun kurashda kimdir ushlay oladimi? Video, 00:02:20 Premer-liga chempionligi uchun kurashda \"Arsenal\"ni kimdir ushlay oladimi?",
+      "Tiger Vuds oxirgi oʻrinni egallaganiga qaramay, koʻtarinki kayfiyatda. Video, 00:01:26 Tiger Woods oxirgi oʻrinni egallashiga qaramay, koʻtarildi",
+      "\"MYu\" oʻyinlarda gʻalaba qozonsa, muxlislar menga ishonishni boshlaydi - Pochettino. Video, 00:01:40 \"MYu\" gʻalaba qozonganida muxlislar menga ishonishadi - Pochettino",
+      "Butun dunyo VAR tushuntirishiga muhtoj - Mareska. Video, 00:01:10 Butun dunyo VAR tushuntirishiga muhtoj - Maresca",
+      "Mualliflik huquqi © 2026 BBC. BBC tashqi saytlar mazmuni uchun javobgar emas. Tashqi ulanishga bizning yondashuvimiz haqida oʻqing."
+     ]
+    }
+   }
+  },
+  {
+   "id": "1ptc88x",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - Kane - Angliya",
+   "title": "Brace For Kane As England Edge Out Croatia",
+   "summary": "England's talisman wasted no time getting his golden boot mission underway with two goals v Croatia in England's opening game.",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/6qI32lmlgCQ/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/6qI32lmlgCQ",
+   "source": "FIFA",
+   "publishedAt": "2026-12-12T12:30:36.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "6qI32lmlgCQ"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Angliya Xorvatiyani ortda qoldirayotganda Keyn uchun dubl",
+     "summary": "Angliyalik tumor Angliyaning dastlabki oʻyinida Xorvatiyaga qarshi oʻyinda ikkita gol urib, oʻzining oltin butsa missiyasini davom ettirdi."
+    }
+   }
+  },
+  {
+   "id": "1dnh0t3",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Dribling",
+   "short": "Dribling - Har safar tomosha qilganingizda…",
+   "title": "Gets better every time you watch it!",
+   "summary": "Rodrigo Ribeiro with an insane Rabona!",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/vaRaY0akAE4/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/vaRaY0akAE4",
+   "source": "Bundesliga",
+   "publishedAt": "2026-12-12T11:00:34.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "vaRaY0akAE4"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Har safar tomosha qilganingizda yaxshilanadi!",
+     "summary": "Rodrigo Ribeyro aqldan ozgan Rabona bilan!"
+    }
+   }
+  },
+  {
+   "id": "nlgo35",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Surxon” “Olimpik Mobiuz”ni yengib…",
+   "title": "“Surxon” “Olimpik Mobiuz”ni yengib, Superligada qolish vazifasini uddaladi",
+   "summary": "“Surxon” va “Olimpik Mobiuz” jamoalari oʻrtasida Superligaga oʻtish oʻyini boʻlib oʻtdi. Oʻyinning asosiy vaqti nursiz durang (0:0) bilan yakunlandi. Qoʻshimcha boʻlimlarda hisobni ochgan “Surxon” yakunda gʻalabaga erishib, Superligada qolish vazifasini uddaladi. “Surxon” tarkibida yagona golni 98-daqiqada Humoyun…",
+   "body": [
+    "“Surxon” va “Olimpik Mobiuz” jamoalari oʻrtasida Superligaga oʻtish oʻyini boʻlib oʻtdi.",
+    "Oʻyinning asosiy vaqti nursiz durang (0:0) bilan yakunlandi. Qoʻshimcha boʻlimlarda hisobni ochgan “Surxon” yakunda gʻalabaga erishib, Superligada qolish vazifasini uddaladi.",
+    "“Surxon” tarkibida yagona golni 98-daqiqada Humoyun Sherboʻtayev kiritdi.",
+    "Shu tariqa “Olimpik Mobiuz” yana bir mavsum Pro-liga bahslarida ishtirok etadigan boʻldi.",
+    "Superliga oʻtish oʻyini, 3-bosqich.",
+    "“Surxon” 1:0 “Olimpik Mobiuz”",
+    "Gol: Humoyun Sherboʻtayev 98"
+   ],
+   "image": "https://gocdn.daryo.uz/large/2026/12/12/ebb592a6333f11f078134865bb67a8dfbe4231dbb257008e624dd2cd882745a9.webp",
+   "url": "https://daryo.uz/2026/12/12/surxon-olimpik-mobiuzni-yengib-superligada-qolish-vazifasini-uddaladi/",
+   "source": "Daryo",
+   "publishedAt": "2026-12-12T14:25:54.000Z",
+   "video": null,
+   "lang": "uz",
+   "tr": {}
+  },
+  {
+   "id": "192u835",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Lahza",
+   "short": "Lahza - BTS ogohlantirishi! Erling bilan sport…",
+   "title": "BTS Alert! In the gym with Erling!",
+   "summary": "Some Behind the Scenes 📸 Go deeper with CITY+. Watch live games, full-match replays and exclusive City Studios documentaries with a subscription: Explore more from Manchester City:",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/5OZYlmNDWz4/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/5OZYlmNDWz4",
+   "source": "Manchester City",
+   "publishedAt": "2026-12-12T09:30:25.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "5OZYlmNDWz4"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "BTS ogohlantirishi! Erling bilan sport zalida!",
+     "summary": "Ba'zilar Sahna ortida 📸 CITY+ bilan chuqurroq boring. Obuna bilan jonli oʻyinlar, toʻliq oʻyin takrori va City Studios hujjatli filmlarini tomosha qiling: Manchester Siti haqida koʻproq maʼlumot oling:"
+    }
+   }
+  },
+  {
+   "id": "130fopx",
+   "side": "football",
+   "topic": "news",
+   "kind": "Natija",
+   "short": "Natija - Chelsea",
+   "title": "Chelsea thrash London City to go five points clear at top of WSL",
+   "summary": "Unbeaten Chelsea thrashed London City Lionesses 5-1 in a dominant display at Stamford Bridge to move five points clear at the top of the WSL.",
+   "body": [
+    "Unbeaten Chelsea thrashed London City Lionesses 5-1 in a dominant display at Stamford Bridge to move five points clear at the top of the WSL.",
+    "Eight-time WSL champions Chelsea made a fast start, scoring three goals inside the first 20 minutes, and their unbeaten record never looked in any danger as Sonia Bompastor's side claimed a statement win over their would-be challengers.",
+    "Chelsea move five points clear of second-placed Manchester City while London City Lionesses are now seven points adrift of the WSL leaders and could drop out of the top three by the end of the weekend after the humbling defeat at Stamford Bridge.",
+    "WSL latest news and transfers | FREE WSL highlights",
+    "Got Sky? Watch WSL games LIVE on your phone📱",
+    "Not got Sky? Latest Sky Sports deals or stream WSL games with no contract📺",
+    "It was a difficult first half for London City goalkeeper Elene Lete, who should have done more to keep out Alyssa Thompson's opener after five minutes and then conceded an own goal 11 minutes later.",
+    "Wieke Kaptein's shot on the turn rebounded off the goalkeeper and in after striking the post before the Chelsea midfielder headed in a goal of her own three minutes later with the help of a deflection that took the ball through Lete's legs.",
+    "Chelsea's flying wing-back Ellie Carpenter scored their fourth following the break after getting on the end of Katie McCabe's cross, before substitute Aggie Beever-Jones added a fifth off the bench shortly after Alexia Putellas had pulled a goal back for London City."
+   ],
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-wieke-kaptein-chelsea_7431132.jpg?20261212131149",
+   "url": "https://www.skysports.com/football/chelsea-women-vs-london-city-lionesses/report/575834",
+   "source": "Sky Sports",
+   "publishedAt": "2026-12-12T15:00:00.000Z",
+   "video": null,
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "\"Chelsi\" London Siti ustidan gʻalaba qozonib, WSL turnir jadvalida besh ochkoga ortda qoldi",
+     "summary": "Magʻlub boʻlmagan \"Chelsi\" \"Stemford Bridj\"da \"London Siti Lioness\"ni 5:1 hisobida magʻlub etib, WSL turnirida besh ochko oldinga chiqib oldi.",
+     "body": [
+      "Magʻlub boʻlmagan \"Chelsi\" \"Stemford Bridj\"da \"London Siti Lioness\"ni 5:1 hisobida magʻlub etib, WSL turnirida besh ochko oldinga chiqib oldi.",
+      "Sakkiz karra WSL chempioni \"Chelsi\" tez start oldi va dastlabki 20 daqiqada uchta gol urdi va ularning magʻlubiyatsiz rekordi hech qachon xavf ostida qolmadi, chunki Sonia Bompastor shogirdlari oʻzlarining boʻlajak raqiblari ustidan gʻalaba qozonishdi.",
+      "\"Chelsi\" ikkinchi oʻrindagi \"Manchester Siti\"dan 5 ochko oldinda bormoqda, \"London Siti Lioness\" esa WSL peshqadamidan 7 ochko ortda qolmoqda va \"Stemford Bridj\"dagi kamtarona magʻlubiyatdan keyin hafta oxiriga kelib kuchli uchlikdan chiqib ketishi mumkin.",
+      "WSL soʻnggi yangiliklari va transferlari | BEPUL WSL diqqatga sazovor joylari",
+      "Sky bormi? WSL oʻyinlarini jonli efirda telefoningizda tomosha qiling📱",
+      "Sky yoʻqmi? Eng soʻnggi Sky Sports takliflari yoki shartnomasiz WSL oʻyinlarini translatsiya qiling📺",
+      "“London Siti” darvozaboni Elene Lete uchun birinchi boʻlim qiyin kechdi, u besh daqiqadan soʻng Alissa Tompsonning ochilgan toʻpini oʻtkazib yubormaslik uchun koʻproq harakat qilishi va 11 daqiqadan soʻng avtogol oʻtkazib yuborishi kerak edi.",
+      "Vike Kapteynning burilishdagi zarbasi darvozabondan qaytdi va darvoza ustuniga tegib qaytganidan soʻng, «Chelsi» yarim himoyachisi uch daqiqadan soʻng boshi bilan oʻz darvozasini ishgʻol qildi va toʻpni Letening oyogʻidan oʻtkazib yubordi.",
+      "\"Chelsi\"ning qanot himoyachisi Elli Karpenter tanaffusdan soʻng Keti Makkeybning toʻpini uzatgandan soʻng oʻzining toʻrtinchi golini kiritdi, Aleksiya Putellas \"London Siti\" darvozasini ishgʻol qilganidan koʻp oʻtmay, zaxira oʻrindigʻidan oʻrin olgan Aggie Biver-Jons beshinchi toʻpni qoʻshib oldi."
+     ]
+    }
+   }
+  },
+  {
+   "id": "181jkbo",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - Meni darvozabonlar qiziqtirmaydi!",
+   "title": "\"I Don't Care About Goalies!\"",
+   "summary": "Who holds the record for the most Premier League goals in history? What is the largest stadium to have hosted Premier League football? Which goalkeeper has the most clean sheets? How many teams have won the Premier League? You can watch the full episode here: We quizzed active Premier League players like Alisson…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/rd18udYiGw8/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/rd18udYiGw8",
+   "source": "Premier League",
+   "publishedAt": "2026-12-11T17:00:10.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "rd18udYiGw8"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "\"Meni darvozabonlar qiziqtirmaydi!\"",
+     "summary": "Premer-liga tarixida eng koʻp gol urish boʻyicha rekord kimga tegishli? Premer-liga futboli oʻtkaziladigan eng katta stadion qaysi? Qaysi darvozabon eng koʻp toʻpni tozalagan? Premer-ligada nechta jamoa gʻolib chiqdi? Toʻliq qismni bu yerda koʻrishingiz mumkin: Biz Alisson kabi Premer-liganing faol oʻyinchilaridan soʻrov oʻtkazdik…"
+    }
+   }
+  }
+ ]
+}
