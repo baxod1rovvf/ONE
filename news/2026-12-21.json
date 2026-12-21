@@ -1,0 +1,366 @@
+{
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-21T07:19:01.835Z",
+ "fact": {
+  "key": "Mount Everest is still growing",
+  "title": "Mount Everest is still growing",
+  "text": "The collision of the Indian and Eurasian plates pushes it up by a few millimetres a year.",
+  "source": "Wikipedia",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Mt._Everest_from_Gokyo_Ri_November_5%2C_2012.jpg/960px-Mt._Everest_from_Gokyo_Ri_November_5%2C_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "imageSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Mt._Everest_from_Gokyo_Ri_November_5%2C_2012.jpg/330px-Mt._Everest_from_Gokyo_Ri_November_5%2C_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+  "lang": "en",
+  "tr": {
+   "uz": {
+    "title": "Everest togʻi hali ham oʻsib bormoqda",
+    "text": "Hindiston va Yevrosiyo plitalarining toʻqnashuvi uni yiliga bir necha millimetrga koʻtaradi."
+   }
+  }
+ },
+ "items": [
+  {
+   "id": "1ixzvmv",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Natija",
+   "short": "Natija - 2026 - Barcelona",
+   "title": "LOGROÑO UNITED 0 vs 5 FC BARCELONA - COPA DE LA REINA",
+   "summary": "A resounding victory for Barça against Logroño United (0-5) sees them through to the next round of the Copa de la Reina, with Carla Julià, Sydney, Van Asten, Kika and Pina scoring the goals in the final game of 2026.",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/ccwGCeqBi6g/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=ccwGCeqBi6g",
+   "source": "FC Barcelona",
+   "publishedAt": "2026-12-20T21:34:39.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "ccwGCeqBi6g"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "LOGRONgO UNITED 0 vs 5 BARSELONA - COPA DE LA REYNA",
+     "summary": "\"Barsa\"ning \"Logrongo Yunayted\"ga qarshi ajoyib gʻalabasi (0:5) ularni Copa de la Reinaning keyingi bosqichiga yoʻlladi, Karla Julia, Sidney, Van Asten, Kika va Pina 2026 yilgi soʻnggi oʻyinda gol urishdi."
+    }
+   }
+  },
+  {
+   "id": "npwiqz",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Men oʻzimni barcha qizlarning vakili…",
+   "title": "'I felt I was representing all girls' - life as a female Premier League official",
+   "summary": "Natalie Aspinall opens up about family life, the challenges she faced in football and the legacy she hopes to leave.",
+   "body": [
+    "For more than 30 years, Natalie Aspinall dedicated her weekends to football. She started out in grassroots refereeing at the age of 14, and rose to become just the third female assistant referee to reach the Premier League in 2022.",
+    "The Blackpool official travelled the length and breadth of England during the football season, while summers took her overseas to major international tournaments, including three Fifa Women's World Cups.",
+    "But reaching the top came with sacrifices, as well as the pressure of representing women and girls at the highest level of English football.",
+    "At the end of last season, Aspinall decided it was time to step away from the professional game.",
+    "\"It was a really difficult decision for me because refereeing is something that I've done for so long and it is part of my identity,\" she said.",
+    "\"It's who I am and something that I'm really passionate about.",
+    "\"But, for me, my children are getting a little bit older now, so I know that time with them is really important before it's not cool to have a mum to hang out with.\"",
+    "Her career demanded sacrifices as she juggled life as an elite official with motherhood.",
+    "\"It's really difficult,\" Aspinall said.",
+    "\"Obviously, I'd be away most weekends, we'd have camps during the week, so it's all the organisation needed to do at home before you go away.",
+    "\"To have everything out for all their activities, make sure dad and grandparents know where the children need to be and what they need for all these different things.\"",
+    "Following the birth of her first child, Aspinall returned to training after just six weeks, determined to be part of the officiating team at the 2015 Fifa Women's World Cup.",
+    "But reaching the Premier League brought its own challenges.",
+    "\"I think in the first season I put myself under a lot of pressure and it's something that I speak about quite openly,\" she said.",
+    "\"I felt this great responsibility to do a great job, not just for my children, not just for my family but I felt like for all the girls in the world.",
+    "\"I felt like I was representing a lot of people and I think I put too much pressure on myself.\"",
+    "Having walked away from the professional game, Aspinall's focus is now on training and inspiring the next generation of officials.",
+    "Alongside EFL referee Leigh Doughty, she has established Referee Education, which uses officiating to develop leadership skills and confidence.",
+    "One of its programmes, Mini Match Officials, works with children in local communities.",
+    "\"It's about teaching young children and young leaders resilience, communication, leadership skills,\" she said. \"Things that they can then bring into their schools and the playground.\"",
+    "Having faced barriers herself as a young girl, Aspinall hopes to make the path easier for others.",
+    "She said: \"If I can just get a couple of girls to pick up a whistle and start refereeing... If I can make a difference to young people, to help them become leaders, to go on and do great things in their lives...",
+    "\"I'm really, really passionate about making a difference and for people not to have to face some of the barriers that I've had to face, so that doors are open for them and not closed.\"",
+    "Whatever Aspinall's impact on the wider community might be, her greatest legacy sits closer to home.",
+    "\"When she [my daughter] was three, she did a sports day at nursery and they broke into teams to play football,\" Aspinall said.",
+    "\"One dad said to his son: 'Don't go on that team, there's more girls on that team.'",
+    "\"She turned around with her hands on her hips and said: 'Girls can do football. My mummy does football.'",
+    "\"So, if I've made a difference for my children, to know that they can be anything that they want to be, then that is part of my legacy. And I would hope that other girls can see that they can be whatever they want to be.\""
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ca25/live/804d6270-fa0d-11f1-9bd3-41cc38a77406.jpg",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "publishedAt": "2026-12-21T06:49:31.000Z",
+   "video": null,
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "\"Men oʻzimni barcha qizlarning vakili sifatida his qildim\" - Premer-liganing ayol xodimi sifatidagi hayot",
+     "summary": "Natali Aspinall oilaviy hayot, futbolda duch kelgan qiyinchiliklar va tark etishni umid qilayotgan meros haqida gapiradi.",
+     "body": [
+      "30 yildan ortiq vaqt davomida Natali Aspinall dam olish kunlarini futbolga bagʻishladi. U 14 yoshida hakamlik faoliyatini boshlagan va 2022 yilda Premer-ligaga chiqqan uchinchi ayol yordamchi hakamga aylangan.",
+      "Blekpul rasmiysi futbol mavsumi davomida Angliya boʻylab sayohat qildi, yoz esa uni chet elga yirik xalqaro turnirlarga, jumladan uchta FIFA ayollar oʻrtasidagi jahon chempionatiga olib chiqdi.",
+      "Ammo choʻqqiga chiqish qurbonliklar, shuningdek, ingliz futbolining eng yuqori darajasida ayollar va qizlarni vakillik qilish bosimi bilan keldi.",
+      "Oʻtgan mavsum oxirida Aspinall professional oʻyindan voz kechish vaqti keldi deb qaror qildi.",
+      "\"Bu men uchun juda qiyin qaror edi, chunki hakamlik men uzoq vaqtdan beri qilgan ishim va bu mening shaxsiyatimning bir qismi\", dedi u.",
+      "“Bu mening kimligim va menga juda yoqadigan narsa.",
+      "\"Ammo, men uchun, mening bolalarim endi bir oz ulgʻaymoqda, shuning uchun men ular bilan vaqt oʻtkazish juda muhimligini bilaman, avvalambor, onam bilan birga boʻlish yaxshi emas.\"",
+      "Uning karerasi qurbonlarni talab qildi, chunki u elita amaldor sifatida onalik bilan hayot kechirdi.",
+      "\"Bu juda qiyin\", dedi Aspinall.",
+      "\"Shubhasiz, men koʻpincha dam olish kunlari boʻlardim, hafta davomida lagerlarimiz boʻlardi, shuning uchun siz ketishingizdan oldin uyda qilish kerak boʻlgan hamma narsa.",
+      "\"Barcha faoliyati uchun hamma narsaga ega boʻlish uchun, ota va buvilar bolalarning qaerda boʻlishlari kerakligini va bu turli xil narsalar uchun nima kerakligini bilishlariga ishonch hosil qiling.\"",
+      "Birinchi farzandi tugʻilgandan soʻng, Aspinall atigi olti haftadan soʻng mashgʻulotlarga qaytdi va FIFA ayollar oʻrtasidagi 2015 yilgi Jahon chempionatida hakamlar jamoasining bir qismi boʻlishga qaror qildi.",
+      "Ammo Premer-ligaga chiqish oʻziga xos qiyinchiliklarni keltirib chiqardi.",
+      "\"Oʻylaymanki, birinchi mavsumda men oʻzimni juda koʻp bosimga duchor qildim va bu haqida ochiq gapiraman\", dedi u.",
+      "“Men nafaqat farzandlarim, balki oilam uchun, balki dunyodagi barcha qizlar uchun ham shunday katta mas’uliyatni his qildim.",
+      "\"Men oʻzimni juda koʻp odamlarning vakili sifatida his qildim va oʻzimga haddan tashqari bosim oʻtkazdim deb oʻylayman.\"",
+      "Professional oʻyindan voz kechgan Aspinall endilikda amaldorlarning keyingi avlodini tayyorlash va ilhomlantirishga e'tibor qaratmoqda.",
+      "U EFL hakami Leigh Doughty bilan bir qatorda, etakchilik qobiliyatlari va oʻziga ishonchni rivojlantirish uchun hakamlikdan foydalanadigan Hakamlar ta'limini tashkil etdi.",
+      "Uning dasturlaridan biri Mini Match Officials mahalliy jamoalardagi bolalar bilan ishlaydi.",
+      "“Bu yosh bolalar va yosh liderlarga chidamlilik, muloqot, yetakchilik koʻnikmalarini oʻrgatishdir”, dedi u. \"Ular keyin oʻz maktablari va oʻyin maydonchasiga olib kirishlari mumkin boʻlgan narsalar.\"",
+      "Yoshligida toʻsiqlarga duch kelgan Aspinall boshqalarga yoʻlni osonlashtirishga umid qiladi.",
+      "U shunday dedi: “Agar men bir-ikkita qizni hushtak chalib, hakamlik qilishni boshlasam... Agar men yoshlarni oʻzgartira olsam, ularning yetakchi boʻlishlariga, hayotlarida katta ishlarni davom ettirishlariga yordam bersam...",
+      "\"Men haqiqatan ham oʻzgarishlarni amalga oshirishni va odamlar men duch kelgan ba'zi toʻsiqlarga duch kelmasliklarini, eshiklar ular uchun ochiq va yopiq emasligini xohlayman.\"",
+      "Aspinallning kengroq jamiyatga ta'siri qanday boʻlishidan qat'i nazar, uning eng katta merosi uyga yaqinroqdir.",
+      "\"U [qizim] uch yoshga toʻlganda, u bolalar bogʻchasida sport kuni oʻtkazdi va ular futbol oʻynash uchun jamoalarga boʻlinishdi\", dedi Aspinall.",
+      "“Bir ota oʻgʻliga: “U jamoaga borma, bu jamoada qizlar koʻproq”, dedi.",
+      "“U qoʻllarini beliga qoʻyib ortiga oʻgirildi va shunday dedi: “Qizlar futbol bilan shugʻullanishi mumkin. Mening onam futbol bilan shugʻullanadi.",
+      "\"Shunday qilib, agar men oʻz farzandlarim uchun oʻzgarishlarni yaratgan boʻlsam, ular oʻzlari xohlagan narsa boʻlishi mumkinligini bilib olsam, bu mening merosimning bir qismidir. Va boshqa qizlar ham oʻzlari xohlagan narsa boʻla olishlarini koʻrishlariga umid qilaman.\""
+     ]
+    }
+   }
+  },
+  {
+   "id": "3y21mp",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Lahza",
+   "short": "Lahza - Zidane",
+   "title": "Incredible Zidane touch!",
+   "summary": "UEFA Champions League: UEFA Europa League: UEFA Conference League: UEFA Women's Champions League:",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/h8jsXmTOVME/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/h8jsXmTOVME",
+   "source": "UEFA",
+   "publishedAt": "2026-12-20T17:00:23.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "h8jsXmTOVME"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Zidanning aql bovar qilmaydigan teginishi!",
+     "summary": "UEFA Chempionlar Ligasi: UEFA Yevropa Ligasi: UEFA Konferentsiya Ligasi: UEFA Ayollar Chempionlar Ligasi:"
+    }
+   }
+  },
+  {
+   "id": "migqg2",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Arsenal",
+   "title": "“Biz ikkinchi boʻlimda ‘Arsenal’dan ancha yaxshiroq oʻynadik” — Maurisio Pochettino",
+   "summary": "“Manchester Yunayted” bosh murabiyi Maurisio Pochettino “Arsenal”ga qarshi oʻyindan keyin oʻz fikrlarini bildirib oʻtdi . Oʻyin 3:2 hisobida “Arsenal”ning gʻalabasi bilan yakunlandi. Ushbu natijadan keyin mankunianliklar turnir jadvalida 20-oʻringa tushib ketdi. “ ‘Manchester Yunayted’ kabi klub quyi ligaga tushib…",
+   "body": [
+    "“Manchester Yunayted” bosh murabiyi Maurisio Pochettino “Arsenal”ga qarshi oʻyindan keyin oʻz fikrlarini bildirib oʻtdi. Oʻyin 3:2 hisobida “Arsenal”ning gʻalabasi bilan yakunlandi. Ushbu natijadan keyin mankunianliklar turnir jadvalida 20-oʻringa tushib ketdi.",
+    "“ ‘Manchester Yunayted’ kabi klub quyi ligaga tushib ketish zonasida boʻlishi — falokat. Ammo biz kelganimizda jamoa allaqachon oʻsha yerda edi.",
+    "Bizning maqsadimiz — mavsumni quyi pogʻonalarda yakunlamaslik. Ishonamanki, biz u yerda qolmaymiz, chunki tarkibimiz sifatli, klub esa oxirigacha kurashadi.",
+    "Natija haqida gapiradigan boʻlsak, mamnun boʻlishning iloji yoʻq. Lekin Premyer-liga gʻolibiga, oʻtgan mavsumda Chempionlar ligasi finaligacha yetib borgan jamoaga qarshi oʻyinimiz juda yaxshi oʻtdi.",
+    "Bugun bizni yana xatolarimiz uchun jazolashdi, biroq oʻtgan haftada ‘Pelas’ga qarshi kechgan bahsdan koʻra ancha yaxshiroq oʻynadik. Va mavsum oxirida oʻzimizga munosib oʻrinni egallashimizga ishonchim komil.",
+    "Oʻylashimcha, bizdan bunday oʻyinni hech kim kutmagan edi. Biz kurashdik, ikkinchi boʻlimda esa ‘Arsenal’dan ancha yaxshiroq oʻynadik. Bunday vaziyatda jamoa kurashishda davom etadi va taslim boʻlmaydi. Oldinga harakatlanishimiz kerak.",
+    "Oʻyinimizni kuchaytirib borishimizga ishonaman. Bunga menda hech qanday shubha yoʻq.",
+    "Meni gʻamgin, salbiy kayfiyatda yoki pessimistik ruhda koʻryapsizmi? Atigi toʻrt hafta oʻtdi, biz esa allaqachon ijobiy oʻzgarishlarni koʻryapmiz. Jamoa tirik”, dedi Pochettino."
+   ],
+   "image": "https://gocdn.daryo.uz/large/uploads/9a/9a62907d2c7c47fd0679f79d49227cb4402b1da4e6a35cd6c62beb1d3fff1022.webp",
+   "url": "https://daryo.uz/2026/12/21/biz-ikkinchi-bolimda-arsenaldan-ancha-yaxshiroq-oynadik-maurisio-pochettino/",
+   "source": "Daryo",
+   "publishedAt": "2026-12-21T06:20:37.000Z",
+   "video": null,
+   "lang": "uz",
+   "tr": {}
+  },
+  {
+   "id": "z1wqf7",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - Arsenal",
+   "title": "Dorgu On THAT GOAL Arsenal",
+   "summary": "",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/N_AnT_w5YnI/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/N_AnT_w5YnI",
+   "source": "Manchester United",
+   "publishedAt": "2026-12-17T19:07:24.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "N_AnT_w5YnI"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Dorgu SHU GOLGA Arsenal"
+    }
+   }
+  },
+  {
+   "id": "gf4qbz",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - Maqsadlarni shunday nishonlaymiz",
+   "title": "This is how we CELEBRATE goals",
+   "summary": "",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/27vmG0tsm60/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/27vmG0tsm60",
+   "source": "FC Barcelona",
+   "publishedAt": "2026-12-20T13:00:26.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "27vmG0tsm60"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Maqsadlarni shunday nishonlaymiz"
+    }
+   }
+  },
+  {
+   "id": "r0lhwx",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Angliya",
+   "title": "England player ratings vs SA: Root earns top marks, Tribe shines on debut",
+   "summary": "England produced a near faultless performance in Johannesburg to topple the top-ranked Test team in the world as Joe Root's side won by 218 runs to take a 1-0 lead in the three-match series. As well as the captain himself, who else impressed?",
+   "body": null,
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-asa-tribe-england_7435822.jpg?20261217165102",
+   "url": "https://www.skysports.com/cricket/news/12040/13626123/england-player-ratings-for-first-test-vs-south-africa-joe-root-earns-full-marks-but-concerns-over-harry-brooks-form",
+   "source": "Sky Sports",
+   "publishedAt": "2026-12-21T06:00:00.000Z",
+   "video": null,
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Angliya oʻyinchi reytinglari va SA: Root eng yuqori ball oladi, Tribe debyutda porlaydi",
+     "summary": "Angliya Yoxannesburgda deyarli benuqson oʻyin koʻrsatib, dunyodagi eng yuqori pogʻonadagi Test jamoasini agʻdarib yubordi, chunki Jo Root jamoasi uch oʻyin seriyasida 1:0 hisobida oldinga chiqib, 218 yugurish bilan gʻalaba qozondi. Kapitanning oʻzi kabi, yana kimni hayratda qoldirdi?"
+    }
+   }
+  },
+  {
+   "id": "1edua6y",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Seyv",
+   "short": "Seyv - 6-turdan eng yaxshi konferentsiya ligasi",
+   "title": "Best Conference League Saves From Matchday 6",
+   "summary": "Enjoy all the best saves made during Matchday 6 of the UEFA Conference League! UEFA Champions League: UEFA Europa League: UEFA Conference League: UEFA Women's Champions League:",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/RqGNf4zBkXY/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=RqGNf4zBkXY",
+   "source": "UEFA",
+   "publishedAt": "2026-12-19T12:00:25.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "RqGNf4zBkXY"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "6-turdan eng yaxshi konferentsiya ligasi",
+     "summary": "UEFA Konferentsiya Ligasining 6-turi davomida qilingan eng yaxshi seyvlardan bahramand boʻling! UEFA Chempionlar Ligasi: UEFA Yevropa Ligasi: UEFA Konferentsiya Ligasi: UEFA Ayollar Chempionlar Ligasi:"
+    }
+   }
+  },
+  {
+   "id": "h95jwo",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Rooney",
+   "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
+   "summary": "Match of the Day pundits Alan Shearer and Wayne Rooney disagree with VAR for upholding the referee's on-field decision to award a penalty for Gabriel's grab on Harry Maguire, as the Manchester United defender was looking to go to ground in anticipation of the contact from the Arsenal centre half.",
+   "body": [
+    "There was an error",
+    "Match of the Day pundits Alan Shearer and Wayne Rooney believe the Video Assistant Referee should have sent referee Jarred Gillett to the screen to take a second look at the penalty awarded to Harry Maguire in Manchester United's 3-2 defeat at Arsenal.",
+    "MATCH REPORT: Premier League - Arsenal 3-2 Manchester United",
+    "Available to UK users only.",
+    "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision. Video, 00:00:59 'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
+    "Up Next. Man Utd players need to acknowledge relegation battle - Rooney. Video, 00:02:15 Man Utd players need to acknowledge relegation battle - Rooney",
+    "Can anyone catch Arsenal in Premier League title race? Video, 00:02:20 Can anyone catch Arsenal in Premier League title race?",
+    "Man Utd fan: 'Something I never thought I'd say!' Video, 00:01:20 Man Utd fan: 'Something I never thought I'd say!'",
+    "Wasted chances put Man Utd in relegation threat - Rooney. Video, 00:01:25 Wasted chances put Man Utd in relegation threat - Rooney",
+    "Cacace overcomes spirited Ball to retain world title. Video, 00:03:03 Cacace overcomes spirited Ball to retain world title",
+    "Root reacts to Baker becoming IPL's most expensive England player. Video, 00:00:48 Root reacts to Baker becoming IPL's most expensive England player",
+    "The teen sprinter whose unusual style went viral. Video, 00:01:30 The teen sprinter whose unusual style went viral",
+    "Norwegian Hana wins 21st Antarctic Ice Marathon. Video, 00:01:51 Norwegian Hana wins 21st Antarctic Ice Marathon",
+    "'That hurts a lot' - Emotional Joshua reflects on beating Fury. Video, 00:02:46 'That hurts a lot' - Emotional Joshua reflects on beating Fury",
+    "Joshua beats Fury as Cardiff superfight disappoints fans. Video, 00:01:32 Joshua beats Fury as Cardiff superfight disappoints fans",
+    "Pope Leo hosts Lazio and Roma squads ahead of derby. Video, 00:00:52 Pope Leo hosts Lazio and Roma squads ahead of derby",
+    "AEK Athens' Nikolic accuses Galatasaray manager of dive that led to mass brawl. Video, 00:01:08 AEK Athens' Nikolic accuses Galatasaray manager of dive that led to mass brawl",
+    "Time is not right yet to engage with Khawaja - Cummins. Video, 00:00:35 Time is not right yet to engage with Khawaja - Cummins",
+    "Pochettino 'so disappointed' with Premier League decision. Video, 00:01:26 Pochettino 'so disappointed' with Premier League decision",
+    "De Zerbi apologises to Arteta for goal celebration. Video, 00:00:41 De Zerbi apologises to Arteta for goal celebration",
+    "Copyright © 2026 BBC. The BBC is not responsible for the content of external sites. Read about our approach to external linking."
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/85b0/live/fbb73200-fcc5-11f1-83aa-1be806eb3ef7.jpg",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "publishedAt": "2026-12-21T00:00:44.000Z",
+   "video": null,
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Bizda VAR nima uchun bor? - Shirer va Runi Maguayrning penalti qarorini tanqid qilishmoqda",
+     "summary": "Kunning eng yaxshi oʻyini ekspertlari Alan Shirer va Ueyn Runi hakamning Gabrielning Garri Maguayrni ushlab olgani uchun penalti belgilash toʻgʻrisidagi qarorini tasdiqlaganliklari uchun VARga rozi emaslar, chunki \"Manchester Yunayted\" himoyachisi \"Arsenal\"ning markaziy yarmidan aloqani kutish uchun maydonga tushmoqchi edi.",
+     "body": [
+      "Xatolik yuz berdi",
+      "Kunning eng yaxshi oʻyini ekspertlari Alan Shirer va Ueyn Runining fikricha, videoyordamchi hakam \"Arsenal\"ga qarshi oʻyinda Garri Maguayrga belgilangan penaltini ikkinchi marta koʻrish uchun hakam Jarred Jilettni ekranga yuborishi kerak edi.",
+      "OʻYIN HESABATI: Premer-liga - \"Arsenal\" 3:2 \"Manchester Yunayted\"",
+      "Faqat Buyuk Britaniya foydalanuvchilari uchun mavjud.",
+      "Bizda VAR nima uchun bor? - Shirer va Runi Maguayrning penalti qarorini tanqid qilishmoqda. Video, 00:00:59 'Bizda VAR nima uchun bor?' - Shirer va Runi Maguayrning penalti qarorini tanqid qilishmoqda",
+      "Keyingiga. \"MYu\" futbolchilari quyi ligaga tushish jangini tan olishlari kerak - Runi. Video, 00:02:15 Man Utd oʻyinchilari quyi ligaga tushish jangini tan olishlari kerak - Runi",
+      "\"Arsenal\"ni Premer-liga chempionligi uchun kurashda kimdir ushlay oladimi? Video, 00:02:20 Premer-liga chempionligi uchun kurashda \"Arsenal\"ni kimdir ushlay oladimi?",
+      "\"MYu\" muxlisi: \"Men hech qachon aytaman deb oʻylamagandim!\" Video, 00:01:20 Man Utd muxlisi: \"Men hech qachon aytaman deb oʻylamagan narsam!\"",
+      "Bekor qilingan imkoniyatlar \"MYu\"ni quyi ligaga tushib ketish xavfi ostida qoldirdi - Runi. Video, 00:01:25 Bekor qilingan imkoniyatlar MYUni quyi ligaga tushib ketish xavfi ostida qoldi - Runi",
+      "Cacace jahon chempionligini saqlab qolish uchun ruhli Toʻpni yengdi. Video, 00:03:03 Cacace dunyo unvonini saqlab qolish uchun ruhli toʻpni yengib chiqdi",
+      "Root Beykerning IPLning eng qimmat angliyalik futbolchisiga aylanishiga munosabat bildiradi. Video, 00:00:48 Root Beykerning IPLning eng qimmat Angliya oʻyinchisiga aylanishiga munosabat bildiradi",
+      "Gʻayrioddiy uslubi virusga aylangan oʻsmir sprinter. Video, 00:01:30 Gʻayrioddiy uslubi virusga aylangan oʻsmir sprinter",
+      "Norvegiyalik Xana 21-Antarktika muz marafonida gʻolib chiqdi. Video, 00:01:51 Norvegiyalik Hana 21-Antarktika muz marafonida gʻolib chiqdi",
+      "\"Bu juda ogʻriyapti\" - hissiyotli Joshua Fyurini magʻlub etish haqida oʻylaydi. Video, 00:02:46 \"Bu juda ogʻriyapti\" - Hissiyotli Joshua Fyurini magʻlub etish haqida oʻylaydi",
+      "Joshua Fyurini magʻlub etdi, chunki Kardiff superjangi muxlislarni hafsalasi pir qildi. Video, 00:01:32 Joshua Fyurini magʻlub etdi, chunki Kardiff superjangi muxlislarning hafsalasi pir boʻldi",
+      "Papa Leo derbi oldidan “Latsio” va “Roma” jamoalarini qabul qiladi. Video, 00:00:52 Papa Leo derbi oldidan “Latsio” va “Roma” jamoalarini qabul qildi",
+      "AEKning Afina klubi futbolchisi Nikolich \"Galatasaroy\" bosh murabbiyini ommaviy mushtlashuvga olib kelgan shoʻngʻinda aybladi. Video, 00:01:08 AEK Afinadagi Nikolich Galatasaroy menejerini ommaviy mushtlashuvga olib kelgan shoʻngʻinda aybladi",
+      "Khawaja - Cummins bilan shugʻullanish uchun vaqt hali toʻgʻri emas. Video, 00:00:35 Xavaja bilan shugʻullanish uchun vaqt hali toʻgʻri emas - Cummins",
+      "Pochettino Premer-ligadagi qaroridan juda xafa boʻldi. Video, 00:01:26 Pochettino Premer-liga qaroridan juda hafsalasi pir boʻldi",
+      "De Zerbi gol nishonlash uchun Artetadan uzr soʻradi. Video, 00:00:41 De Zerbi gol nishonlash uchun Artetadan kechirim soʻradi",
+      "Mualliflik huquqi © 2026 BBC. BBC tashqi saytlar mazmuni uchun javobgar emas. Tashqi ulanishga bizning yondashuvimiz haqida oʻqing."
+     ]
+    }
+   }
+  },
+  {
+   "id": "un44c7",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Natija",
+   "short": "Natija - 2026 - Barcelona - Real Sociedad",
+   "title": "FC BARCELONA 3 vs 0 REAL SOCIEDAD - LALIGA 2026/27 MD17",
+   "summary": "FC Barcelona have rounded off 2026 in style with a 3-0 victory over Real Sociedad at Spotify Camp Nou. Two goals from Raphinha inside the opening five minutes and a fabulous second-half strike from João Cancelo ensured that the blaugranes head into the Christmas break with a new record of twelve consecutive wins under…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/dnrP90hkw84/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=dnrP90hkw84",
+   "source": "FC Barcelona",
+   "publishedAt": "2026-12-19T22:31:49.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "dnrP90hkw84"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "FC BARCELONA 3 vs 0 REAL SOCIEDAD - LALIGA 2026/27 MD17",
+     "summary": "\"Barselona\" 2026 yilni Spotify Kamp Nouda \"Real Sosedad\" ustidan 3:0 hisobida gʻalaba qozonish bilan yakunladi. Dastlabki 5 daqiqada Rafinyaning ikkita goli va João Kanseloning ikkinchi boʻlimdagi ajoyib zarbasi blaugranalarning Rojdestvo tanaffusiga kirib borishini ta'minladi va yangi rekord oʻrnatdi: ketma-ket oʻn ikki gʻalaba…"
+    }
+   }
+  }
+ ]
+}
