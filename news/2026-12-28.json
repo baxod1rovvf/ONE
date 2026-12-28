@@ -1,0 +1,364 @@
+{
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-28T08:14:18.826Z",
+ "fact": {
+  "key": "Honey never goes off",
+  "title": "Honey never goes off",
+  "text": "Pots of honey thousands of years old have been found in ancient Egyptian tombs, still safe to eat.",
+  "source": "Wikipedia",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Runny_hunny.jpg/960px-Runny_hunny.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "imageSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Runny_hunny.jpg/330px-Runny_hunny.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "url": "https://en.wikipedia.org/wiki/Honey",
+  "lang": "en",
+  "tr": {
+   "uz": {
+    "title": "Asal hech qachon oʻchmaydi",
+    "text": "Qadimgi Misr qabrlarida ming yillar yashagan asal solingan idishlar topilgan, ular hali ham yeyish uchun xavfsizdir."
+   }
+  }
+ },
+ "items": [
+  {
+   "id": "amr512",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - Iordaniya",
+   "title": "Jordan's First Ever World Cup Goal!",
+   "summary": "Ali Olwan scoring Jordan's first ever goal at the FIFA World Cup in their 3-1 loss v Austria in Group J.",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/iwVFulBmx3E/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/iwVFulBmx3E",
+   "source": "FIFA",
+   "publishedAt": "2026-12-28T03:30:39.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "iwVFulBmx3E"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Iordaniyaning jahon chempionatidagi ilk goli!",
+     "summary": "Ali Olvan J guruhida Avstriyaga qarshi oʻyinda (3:1) Iordaniyaning FIFA Jahon chempionatidagi ilk golini kiritdi."
+    }
+   }
+  },
+  {
+   "id": "3ptw7g",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Al-Hilol” bosh murabbiyi Simone Inzagi…",
+   "title": "“Al-Hilol” bosh murabbiyi Simone Inzagi shoshilinch operatsiya qilindi",
+   "summary": "Saudiya Arabistonining “Al-Hilol” futbol klubi bosh murabbiyi, italiyalik Simone Inzagi shoshilinch operatsiya qilindi. Bu haqda klub matbuot xizmati xabar berdi. Jamoani vaqtincha bosh murabbiy yordamchisi, italiyalik Massimiliano Farris boshqarib turadi. U “Al-Hilol”ni Saudiya Arabistoni chempionati doirasida…",
+   "body": [
+    "Saudiya Arabistonining “Al-Hilol” futbol klubi bosh murabbiyi, italiyalik Simone Inzagi shoshilinch operatsiya qilindi. Bu haqda klub matbuot xizmati xabar berdi.",
+    "Jamoani vaqtincha bosh murabbiy yordamchisi, italiyalik Massimiliano Farris boshqarib turadi. U “Al-Hilol”ni Saudiya Arabistoni chempionati doirasida Krishtianu Ronaldu toʻp surayotgan “Al-Nassr”ga qarshi safar oʻyiniga tayyorlaydi. Mazkur bahs 1-yanvar kuni boʻlib oʻtadi.",
+    "“Al-Hilol” bosh murabbiyi Simone Inzagi shoshilinch jarrohlik amaliyotini oʻtkazdi. Tibbiy tahlillar natijasi chiqqanidan keyin uning Ar-Riyodga qachon qaytishi ma’lum boʻladi”, deyiladi klub bayonotida.",
+    "50 yoshli Inzagi “Al-Hilol”ni 2025-yil iyun oyida qabul qilib olgan edi; 2026-yil mayida klub Saudiya Arabistoni Qiroli kubogini qoʻlga kiritdi.",
+    "Bungacha Inzagi Italiyaning “Inter” klubini boshqarib, uch marta Italiya Superkubogi (2021, 2022, 2023), ikki marta mamlakat kubogi (2022, 2023) va Italiya chempionligini (2024) qoʻlga kiritgan.",
+    "Shuningdek, jamoani ikki bor Chempionlar ligasi finaliga (2023, 2025) olib chiqqan. Bundan tashqari, “Latsio” bilan Superkubok (2017, 2019) va Italiya kubogiga (2019) ega chiqqan."
+   ],
+   "image": "https://gocdn.daryo.uz/large/2026/12/28/622f650b174d23539b70be29675c05dab794d790f06c52675a8058346f98c7fd.webp",
+   "url": "https://daryo.uz/2026/12/28/al-hilol-bosh-murabbiyi-simone-inzagi-shoshilinch-operatsiya-qilindi/",
+   "source": "Daryo",
+   "publishedAt": "2026-12-28T08:04:59.000Z",
+   "video": null,
+   "lang": "uz",
+   "tr": {}
+  },
+  {
+   "id": "k6nqet",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Natija",
+   "short": "Natija - Newcastle - Manchester City",
+   "title": "EXTENDED HIGHLIGHTS - Newcastle 1 - 2 Man City - Big Boxing Day three points for the Blues!",
+   "summary": "Relive the best of the action from Man City's 2-1 win over Newcastle away at St James' Park. An expertly taken and crafted opener from Erling Haaland was cancelled out by an excellent Murphy finish, following a mistake from Donnarumma. Almost immediately a trademark Doku finish sent City into half-time with a 2-1…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/u0GV4jCFkvo/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=u0GV4jCFkvo",
+   "source": "Manchester City",
+   "publishedAt": "2026-12-28T00:00:33.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "u0GV4jCFkvo"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "KENGAYDIGAN MA'LUMOTLAR - Nyukasl 1 - 2 Man Siti - Big Boxing Day koʻk-anorranglilar uchun uch ochko!",
+     "summary": "\"Man Siti\"ning \"Sent Jeyms Park\" stadionida \"Nyukasl\" ustidan qozonilgan 2:1 hisobidagi gʻalabasidan eng yaxshisini eslang. Donnarummaning xatosidan soʻng, Erling Xolanddan mohirlik bilan olingan va ishlangan ochuvchi Merfining ajoyib marrasi tufayli bekor qilindi. Deyarli darhol Doku savdo belgisi \"Siti\"ni 2:1 hisobida tanaffusga olib keldi…"
+    }
+   }
+  },
+  {
+   "id": "n1hizm",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - 2027 yilda Adare Manor va Rayder…",
+   "title": "What can we expect from Adare Manor and the Ryder Cup in 2027?",
+   "summary": "The Ryder Cup heads to Adare Manor in the Republic of Ireland next year as Europe and Luke Donald aim for three-consecutive victories. Sky Sports' Jamie Weir has been to the venue to look ahead to one of the great sporting occasions.",
+   "body": null,
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-ryder-cup-donald_7442869.jpg?20261228080028",
+   "url": "https://www.skysports.com/watch/video/13628013/ryder-cup-2027-what-can-we-expect-from-adare-manor",
+   "source": "Sky Sports",
+   "publishedAt": "2026-12-28T07:52:00.000Z",
+   "video": null,
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "2027 yilda Adare Manor va Rayder kubogidan nimani kutishimiz mumkin?",
+     "summary": "Ryder kubogi kelasi yili Irlandiya Respublikasidagi Adare Manorga boradi, chunki Evropa va Lyuk Donald uchta ketma-ket gʻalaba qozonishni maqsad qilgan. Sky Sports jurnalisti Jeymi Ueyr ajoyib sport tadbirlaridan birini kutish uchun maydonga keldi."
+    }
+   }
+  },
+  {
+   "id": "c94i2j",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Natija",
+   "short": "Natija - 2026 - Premer-liganing 17-2026/27-tur…",
+   "title": "EVERY Goal from Matchweek 17 - 2026/27 Premier League Highlights",
+   "summary": "Enjoy every goal from Matchweek 17’s Festive Fixtures action in the Premier League! 00:00 Aston Villa 2-0 Leeds 00:29 Everton 0-2 Sunderland 00:55 Fulham 0-4 Brighton 01:42 Tottenham 1-0 Bournemouth 02:00 Hull 1-1 Liverpool 02:28 Newcastle 1-2 Man City 03:12 Coventry 1-3 Chelsea 03:58 Man Utd 2-0 Nott'm Forest 04:20…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/q2NAxZXM52w/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=q2NAxZXM52w",
+   "source": "Premier League",
+   "publishedAt": "2026-12-28T00:00:18.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "q2NAxZXM52w"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Premer-liganing 17-2026/27-tur uchrashuvlaridagi HAR GOL.",
+     "summary": "Premer-ligadagi 17-turning bayram uchrashuvlaridagi har bir goldan rohatlaning! 00:00 “Aston Villa” 2:0 “Lids” 00:29 “Everton” 0:2 “Sanderlend” 00:55 “Fulhem” 0:4 “Brayton” 01:42 “Tottenxem” 1:0 “Bornmut” 02:00 “Xall” 1:1 “Liverpul” 02:28 “Nyukasl” 1:2 “Manchester Siti”3112 03:58 Man Utd 2:0 Nott'm Forest 04:20…"
+    }
+   }
+  },
+  {
+   "id": "1cxoyrq",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - 2026 - Fermín",
+   "title": "Fermín's Top 10 Goals of 2026",
+   "summary": "",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/yiXZuTyePPs/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/yiXZuTyePPs",
+   "source": "FC Barcelona",
+   "publishedAt": "2026-12-27T17:00:16.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "yiXZuTyePPs"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Ferminning 2026 yilgi eng yaxshi 10 ta goli"
+    }
+   }
+  },
+  {
+   "id": "vixxyu",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Arsenal",
+   "title": "«MU» xavfli zonadan chiqib oldi, «Arsenal» autsayderga ochko ulashdi",
+   "summary": "«MU»ga bitta gʻalaba turnir jadvalining quyi qismidan yuqoriga koʻtarilish uchun yetarli boʻldi; «Chelsi»da ikki oy jarohatini davolab maydonga qaytgan Pedro uchta gol urdi va yana jarohat oldi; «Arsenal»ni 20-oʻrindagi jamoa toʻxtatdi, endi peshqadam va eng yaqin taʼqibchisi «Manchester Siti» oʻrtasidagi farq 4 ochkoni tashkil…",
+   "body": [
+    "«MU»ga bitta gʻalaba turnir jadvalining quyi qismidan yuqoriga koʻtarilish uchun yetarli boʻldi; «Chelsi»da ikki oy jarohatini davolab maydonga qaytgan Pedro uchta gol urdi va yana jarohat oldi; «Arsenal»ni 20-oʻrindagi jamoa toʻxtatdi, endi peshqadam va eng yaqin taʼqibchisi «Manchester Siti» oʻrtasidagi farq 4 ochkoni tashkil etmoqda.",
+    "«Chelsi»ga yetishmayotgan hujumchi",
+    "«Koventri» – «Chelsi» 1:3Gollar: Joao Pedro, 7 (0:1). Joao Pedro, 56 (0:2). Joao Pedro, 62 (0:3). Meyson-Klark, 76 (1:3)«Koventri»: Rashuort, Tomas, Pinnok, Amenda (Dasilva, 74), Torp (Yirenki, 74), Hamer, Mfuni, van Eveyk, Sakamoto, Gboo (Meyson-Klark, 75), Sherif (Tomas-Asante, 57)«Chelsi»: Martines, Lakrua, Achimpong, Chavarriya, Gyusto (Fofana, 75), Henderson (Barko, 90+3), Kaysedo (Lavia, 75), Rojers, Pedru Netu, Palmer (Kenda, 90+3), Joao Pedro (Uelbek, 66)Ogohlantirishlar: Hamer, 82. Yirenki, 90 – Gyusto, 50. Lakrua, 81. Lavia, 90",
+    "«Chelsi» afsonasi va londonliklarning sobiq bosh murabbiyi Frenk Lempard yakshanba kuni «Koventri» bosh murabbiyi sifatida koʻklarga qarshi oʻyin oʻtkazdi. Uning sobiq jamoasiga raqib sifatidagi ilk oʻyini 2018-yilda boʻlib oʻtgan – oʻshanda «Derbi» Liga kubogi doirasida «Stemford Brij»da mehmon boʻlib, favoritga jiddiy qarshilik koʻrsatgandi (2:3). Uning «Everton» bosh murabbiyi sifatidagi mavsumda esa ikki tomon bittadan gʻalabaga erishgandi (1:0, 0:1).",
+    "48 yoshli mutaxassis uchinchi jamoasi bilan ushbu statistikani yaxshilashga muvaffaq boʻla olmadi. Uning shogirdlari birinchi boʻlimda deyarli jiddiy hujumlar uyushtira olmadi, mehmonlar hisobni ochishi uchun esa tarkibdagi yulduzli futbolchilarning mahorati yetarli boʻldi. Palmer toʻpni oʻng qanotga yetkazdi, u yerda oldinga borgan Gyusto jarima maydoniga kirib kelgan Joao Pedroga ideal uzatma berdi.",
+    "Oktabr oyidan buyon ilk bor boshlangʻich tarkibda maydonga tushgan braziliyalik hujumchi esa shu vaqtgacha jamoaga kim yetishmayotganini namoyish etib berdi. Oʻtgan turda u zaxiradan tushib gol urgan, ammo gol ofsayd tufayli bekor qilingandi, bu safar esa u startga qaytishini het-trik bilan nishonladi.",
+    "Uning ikkinchi goli vaqtida urildi – undan avvalroq «Chelsi» darvozasi oldida oʻta qulay vaziyat yuzaga kelgandi. Rojersning toʻp yoʻqotishidan keyin faqat Emiliano Martinesning aql bovar qilmas reaksiyasi jamoani goldan qutqardi: u gazonda yotgan holda toʻpni darvoza chizigʻi ustida barmoqlarining uchlari bilan toʻxtatib qoldi.",
+    "Keyin esa Pedro Palmerning darvozabon hududiga oshirgan uzatmasi uchun ideal darajada ochildi. Bu epizodda Koul ham oʻz mahoratini namoyish etdi: u sheriklari bilan devor uslubida harakatlandi va hal qiluvchi pas berishdan oldin pauza ushlab, raqib himoyachilarini chalgʻita oldi."
+   ],
+   "image": "https://storage.kun.uz/source/1/mEYM1vLVm-X-ErLUVun151qXy0fqcLTD.jpg",
+   "url": "https://kun.uz/news/2026/12/28/myu-xavfli-zonadan-chiqib-oldi-arsenal-autsayderga-ochko-ulashdi-66779",
+   "source": "Kun.uz",
+   "publishedAt": "2026-12-28T06:57:52.000Z",
+   "video": null,
+   "lang": "uz",
+   "tr": {}
+  },
+  {
+   "id": "65vd0i",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - 2026 - Real Madrid",
+   "title": "2026 RECAP: Every GOAL Real Madrid scored this YEAR!",
+   "summary": "RELIVE every single goal scored by Real Madrid throughout the calendar year 2026! From breathtaking strikes, long-range stunners, spectacular team moves to last-minute winners and unforgettable moments. This compilation brings together the goals that defined Los Blancos' year. Look back at the variety of goals that…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/2uXT2Wml6c4/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=2uXT2Wml6c4",
+   "source": "Real Madrid",
+   "publishedAt": "2026-12-27T15:49:00.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "2uXT2Wml6c4"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "2026 YIL QISHI: Bu YIL \"Real Madrid\" urgan har bir GOL!",
+     "summary": "2026 yil davomida \"Real Madrid\" tomonidan kiritilgan har bir golni KOʻRING! Hayratlanarli zarbalar, uzoq masofadan hayratlanarli zarbalar, ajoyib jamoa harakatlaridan soʻnggi daqiqalardagi gʻoliblar va unutilmas lahzalargacha. Ushbu kompilyatsiya Los Blancos yilini belgilagan maqsadlarni birlashtiradi. Maqsadlarning xilma-xilligiga orqaga qarang..."
+    }
+   }
+  },
+  {
+   "id": "137ts44",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Fabregas bosh murabbiy boʻlishni taklif…",
+   "title": "'Totally obsessed' Fabregas tipped for top as coach",
+   "summary": "Como's head of development tips Cesc Fabregas to rise to the very top of the coaching game and believes the Spaniard is already among the elite.",
+   "body": [
+    "Como's head of development Osian Roberts has tipped Cesc Fabregas to rise to the very top of the coaching game and believes the Spaniard is already among the elite.",
+    "Fabregas, 39, may only be into his fourth season as a manager, having also served as Roberts' assistant during Como's promotion to Serie A, but is already flying high.",
+    "His side are fourth in the league phase of the Champions League and fifth in Italy's top flight, above giants Juventus and nine points off leaders Lazio.",
+    "It is on the European stage that Fabregas' side have captured the attention, beating Manchester United 4-1 before a 9-1 mauling of French side Lens.",
+    "Roberts, who also counts Arsenal's Mikel Arteta as one of the coaches he has mentored, believes Fabregas is at the start of a very promising managerial career.",
+    "\"He can reach the top, without a question,\" Roberts insisted, speaking on the BBC's Welsh-language Y Coridor Ansicrwydd podcast.",
+    "In fact, the only question Roberts ponders is how long a thoroughly immersed Fabregas would want to coach at the elite level, though that is not a topic for today.",
+    "\"He is totally obsessed, as you have to be. On the recruitment side, he knows every player that is out there,\" Roberts added.",
+    "\"He knows about every team and what is happening everywhere across the football landscape. He takes ideas, and he creates ideas.",
+    "\"He changes things in games so smartly and, when you compare him with the best, he is up there already. There is no question about that for me.\"",
+    "Roberts believes Fabregas is also learning the art of delegation.",
+    "\"Cesc wants to do everything, which is totally natural for a young coach,\" the Welshman said.",
+    "\"He wants to be safe and make sure everything has been done down to the minute details and to the level that he expects. He tends to do everything, from the training pitch to the preparation.",
+    "\"As time has progressed, he has matured and learned to delegate more, and to trust his staff in team meetings or in training sessions early in the week.",
+    "\"Cesc knows that that's the way to get his messages across clearly, rather than the players hearing his voice all the time, every day.\"",
+    "Fabregas' influence has extended beyond the first team, though perhaps that is to be expected given his playing history and time in charge of Como's youth sides.",
+    "Alongside their Champions League commitments, Como are competing in the Uefa Youth League, with their under-19s playing six games against the same opposition as the first team.",
+    "The tournament's structure means Como's youth side will not face PSG or Barcelona, as the mirrored fixtures end after six games.",
+    "So Fabregas has instead organised a friendly in Barcelona on the same day his side play at Camp Nou in their final Champions League league phase fixture.",
+    "\"We need young, talented coaches like Cesc in the game because they bring new things to the sport,\" Roberts said.",
+    "\"It's great for us as a club because we want to bring young players into the first team.",
+    "\"Cesc gives them chances with the first team squad, training every day, because that's what he did, playing with Arsenal in the Premier League as a 17-year-old.",
+    "\"He's a great example for us as a club.\"",
+    "Como were a mid-table side in Serie B when Fabregas first joined as a player and they finished fourth in Serie A in the 2025-26 campaign, their second back in the top division.",
+    "Backed by Indonesian billionaires Robert Budi Hartono and Michael Bambang Hartono, there has naturally been a high player turnover, due to both the club's meteoric rise and player trading model.",
+    "Their home stadium, Stadio Giuseppe Sinigaglia, has a capacity of 13,600, meaning income generated from ticket revenue is limited in a city of around 83,000 residents - though Lake Como attracts millions of tourists annually.",
+    "To diversify their income streams, Como look to turn a profit on players, and Roberts believes Fabregas' handling of the dressing room warrants praise.",
+    "\"We are about four or five years ahead of the plan,\" Roberts explained.",
+    "\"I'd like to think that we are in a period where we want to establish ourselves, become a bit more stable and avoid a lot of player turnover in the transfer windows.",
+    "\"I would avoid so much turnover, but it has worked for us, and Cesc deserves a lot of credit for that.",
+    "\"It's not easy to maintain the dynamics when you're rebuilding the changing room every six months.",
+    "\"Cesc has done a fantastic job of continuing to build on those dynamics and preventing the steps we have taken from having a negative impact.\"",
+    "Roberts puts much of that success down to Fabregas' ability to build relationships with his players and maintain a strong dressing-room culture.",
+    "\"His man-management stands out, but the biggest thing about Cesc - and this is true of all the top-level players, too - is the humility,\" said Roberts.",
+    "\"There are some top-level players who become coaches and who struggle to deal with players who can't do what they did.",
+    "\"That doesn't happen with Cesc because his feet are on the ground, and because he can communicate with his players on a human level.",
+    "\"On the training pitch he doesn't say 'this is how I want you to pass' or 'this is how I want you to find space'.",
+    "\"He could do that. Sometimes he shows stuff to the players, and they stand there in awe because he's Cesc Fabregas, but he doesn't rely on that.",
+    "\"The big challenge for us will be who we get to replace him when he does move on. Cesc will be a big part of that process, and he deserves to be.",
+    "\"The big clubs would take him today, and yesterday, but he has chosen to stay. It's not easy to get the control at the big clubs that he has at Como.\"",
+    "Fabregas is uniquely positioned, as he is simultaneously Como manager and a minority shareholder of the club.",
+    "Roberts suggests the retired midfielder may struggle to enjoy the same level of control at an elite club as he does at Como.",
+    "\"Every coach wants to be in control of their destiny, with the final word, so that if you fail, you fail on your own two feet,\" Roberts explained.",
+    "\"But that's not easy to get anymore. That's why the term manager has changed to head coach, and Cesc knows that he has total support at Como.",
+    "\"If the data told us that a player wasn't worth signing, but Cesc had a gut feeling, we would sign the player Cesc wants.",
+    "\"There's no question about that, but he's also not going to ignore the data.",
+    "\"It has taken a lot of time for Mikel Arteta to get that control at Arsenal. It doesn't happen a lot these days.",
+    "\"This will be part of the decision Cesc will have to make one day, but he has shown that he can run the club as a manager rather than a head coach.\""
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d308/live/b4f1bf90-0209-11f2-857b-116d6e26972c.png",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "publishedAt": "2026-12-28T06:16:24.000Z",
+   "video": null,
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Fabregas bosh murabbiy boʻlishni taklif qildi",
+     "summary": "Komoning rivojlanish boʻlimi boshligʻi Sesk Fabregasga murabbiylik oʻyinida eng yuqori pogʻonaga koʻtarilish uchun maslahat beradi va ispaniyalik allaqachon elita qatorida deb hisoblaydi.",
+     "body": [
+      "Komoning rivojlanish boʻlimi boshligʻi Osian Roberts Sesk Fabregasga murabbiylik oʻyinining eng yuqori pogʻonasiga koʻtarilishini aytdi va ispaniyalik allaqachon elita qatoridan joy olgan deb hisoblaydi.",
+      "39 yoshli Fabregas murabbiy sifatidagi toʻrtinchi mavsumini oʻtkazishi mumkin, u Komoning A Seriyaga koʻtarilishi vaqtida Robertsning yordamchisi boʻlib ham ishlagan, ammo hozirdanoq yuqori parvozlarni amalga oshirmoqda.",
+      "Uning shogirdlari Chempionlar ligasi bosqichida toʻrtinchi va Italiyaning yuqori ligasida beshinchi oʻrinni egallab, \"Yuventus\" va peshqadam \"Latsio\"dan 9 ochko ortda qolmoqda.",
+      "Aynan Yevropa bosqichida Fabregas shogirdlari e’tiborni oʻziga tortdi va Fransiyaning “Lens” klubini 9:1 hisobida magʻlub etishdan oldin “Manchester Yunayted”ni 4:1 hisobida magʻlub etdi.",
+      "\"Arsenal\" a'zosi Mikel Artetani ham oʻzi murabbiylik qilgan murabbiylardan biri deb hisoblaydigan Roberts Fabregasni juda istiqbolli boshqaruv karerasini boshida deb hisoblaydi.",
+      "\"U hech qanday savol-javobsiz choʻqqiga chiqishi mumkin\", dedi Roberts BBCning uels tilidagi Y Coridor Ansicrwydd podkastida gapirar ekan.",
+      "Darhaqiqat, Robertsni oʻylantirayotgan yagona savol - bu oʻzini yaxshi bilgan Fabregas qachongacha elita darajasida murabbiy boʻlishni xohlaydi, ammo bu bugungi kun uchun mavzu emas.",
+      "\"U, xuddi siz boʻlishingiz kerak boʻlganidek, butunlay oʻziga berilib ketgan. Ishga qabul qilish tomonida, u erdagi har bir oʻyinchini biladi\", - deya qoʻshimcha qildi Roberts.",
+      "\"U har bir jamoa haqida va futbol manzarasi boʻylab hamma joyda nima boʻlayotganini biladi. U gʻoyalarni qabul qiladi va gʻoyalarni yaratadi.",
+      "\"U oʻyinlarda narsalarni juda aqlli oʻzgartiradi va uni eng yaxshisi bilan taqqoslasangiz, u allaqachon yuqorida. Men uchun bu haqda hech qanday savol yoʻq.\"",
+      "Robertsning fikricha, Fabregas delegatsiya san'atini ham oʻrganmoqda.",
+      "\"Sesk hamma narsani qilishni xohlaydi, bu yosh murabbiy uchun mutlaqo tabiiy\", - dedi uelslik futbolchi.",
+      "\"U xavfsiz boʻlishni va hamma narsa eng mayda tafsilotlarigacha va u kutgan darajada amalga oshirilganiga ishonch hosil qilishni xohlaydi. U mashgʻulot maydonidan tortib, tayyorgarlikgacha hamma narsani qilishga intiladi.",
+      "“Vaqt oʻtgan sari u etuk boʻldi va koʻproq vakolat berishni va hafta boshida jamoaviy yigʻilishlarda yoki mashgʻulotlarda oʻz xodimlariga ishonishni oʻrgandi.",
+      "\"Sesk biladiki, oʻyinchilar uning ovozini har kuni eshitishdan koʻra, bu uning xabarlarini aniq etkazishning yoʻli.\"",
+      "Fabregasning ta'siri asosiy jamoadan tashqariga chiqdi, lekin uning oʻyin tarixi va Komoning yoshlar jamoasini boshqargan vaqtini hisobga olsak, buni kutish mumkin.",
+      "Chempionlar Ligasidagi majburiyatlari bilan bir qatorda, Komo UEFA Yoshlar Ligasida ishtirok etadi, ularning 19 yoshgacha boʻlgan futbolchilari asosiy jamoa bilan bir xil raqibga qarshi oltita oʻyin oʻtkazishadi.",
+      "Turnirning tuzilishi shuni anglatadiki, Komoning yoshlar jamoasi \"PSJ\" yoki \"Barselona\" bilan toʻqnash kelmaydi, chunki aks ettirilgan oʻyinlar oltita oʻyindan keyin tugaydi.",
+      "Shunday qilib, Fabregas Chempionlar ligasining soʻnggi bosqichida \"Kamp Nou\"da oʻynagan oʻsha kuni Barselonada oʻrtoqlik uchrashuvini tashkil qildi.",
+      "\"Bizga oʻyinda Sesk kabi yosh, iqtidorli murabbiylar kerak, chunki ular sportga yangi narsalarni olib kelishadi\", dedi Roberts.",
+      "“Bu klub sifatida biz uchun ajoyib, chunki biz asosiy tarkibga yosh futbolchilarni jalb qilmoqchimiz.",
+      "\"Sesk ularga asosiy tarkibda, har kuni mashgʻulotlarda qatnashish imkoniyatini beradi, chunki u 17 yoshida \"Arsenal\" bilan Premer-ligada oʻynagan.",
+      "\"U klub sifatida biz uchun ajoyib namuna.\"",
+      "Fabregas oʻyinchi sifatida birinchi marta qoʻshilganida Komo B seriyaning oʻrtamiyona jamoasi edi va ular 2025-26 yilgi mavsumda A Seriyada toʻrtinchi oʻrinni egalladi, yuqori diviziondagi ikkinchi himoyachisi.",
+      "Indoneziyalik milliarderlar Robert Budi Xartono va Maykl Bambang Xartono tomonidan qoʻllab-quvvatlangan holda, tabiiyki, klubning meteorik oʻsishi va oʻyinchilar savdosi modeli tufayli yuqori oʻyinchilar almashinuvi kuzatildi.",
+      "Ularning uy stadioni Juzeppe Sinigaglia stadioni 13,600 tomoshabinga moʻljallangan, ya'ni 83 000 ga yaqin aholisi boʻlgan shaharda chiptadan tushgan daromad cheklangan, ammo Komo koʻli har yili millionlab sayyohlarni jalb qiladi.",
+      "Komo oʻz daromadlarini diversifikatsiya qilish uchun oʻyinchilarga foyda keltirmoqchi va Robertsning fikricha, Fabregasning kiyinish xonasini boshqarishi maqtovga loyiqdir.",
+      "\"Biz rejadan toʻrt-besh yil oldindamiz\", deb tushuntirdi Roberts.",
+      "\"Men oʻzimizni oʻrnatishni, biroz barqarorroq boʻlishni va transfer oynalarida koʻp oʻyinchilar almashinuvining oldini olishni istagan davrdamiz deb oʻylayman.",
+      "\"Men shunchalik koʻp aylanmalardan qochgan boʻlardim, ammo bu biz uchun ishladi va Sesk buning uchun katta hurmatga loyiqdir.",
+      "“Har olti oyda kiyinish xonasini qayta qurayotganda dinamikani saqlab qolish oson emas.",
+      "\"Cesc ushbu dinamikaga asoslanishni davom ettirish va biz qilgan qadamlar salbiy ta'sir koʻrsatishining oldini olish boʻyicha ajoyib ishni amalga oshirdi.\"",
+      "Roberts bu muvaffaqiyatning katta qismini Fabregasning oʻz oʻyinchilari bilan munosabatlarni oʻrnatish va kiyinish xonasi madaniyatini saqlab qolish qobiliyatiga bogʻlaydi.",
+      "\"Uning insoniy boshqaruvi ajralib turadi, lekin Seskdagi eng katta narsa - va bu barcha yuqori saviyadagi oʻyinchilarga ham tegishli - kamtarlik\", dedi Roberts.",
+      "“Ba’zi yuqori saviyali futbolchilar borki, ular murabbiy boʻlishadi va oʻzlari qilgan ishni qila olmaydigan oʻyinchilar bilan kurashishda qiynaladilar.",
+      "“Sesk bilan bunday boʻlmaydi, chunki uning oyoqlari yerda va u oʻz futbolchilari bilan insoniy darajada muloqot qila oladi.",
+      "\"Mashgʻulot maydonida u \"sizga shunday oʻtishingizni xohlayman\" yoki \"sizga boʻsh joy topishingizni xohlayman\" demaydi.",
+      "\"U buni qila olardi. Ba'zida u oʻyinchilarga narsalarni koʻrsatadi va ular qoʻrquv bilan turishadi, chunki u Sesk Fabregas, lekin u bunga tayanmaydi.",
+      "\"Biz uchun eng katta qiyinchilik - u oʻtganda uning oʻrniga kimni olishimiz boʻladi. Sesk bu jarayonning katta qismi boʻladi va u bunga loyiqdir.",
+      "\"Katta klublar uni bugun ham, kecha ham olib ketishardi, lekin u qolishni tanladi. Komodagi kabi katta klublarda nazoratni qoʻlga kiritish oson emas.\"",
+      "Fabregas oʻziga xos joylashuvga ega, chunki u bir vaqtning oʻzida Komo boshqaruvchisi va klubning minoritar aksiyadori.",
+      "Robertsning fikriga koʻra, nafaqaga chiqqan yarim himoyachi Komodagi kabi elit klubda ham xuddi shunday nazorat darajasidan bahramand boʻlishga qiynalishi mumkin.",
+      "\"Har bir murabbiy yakuniy soʻz bilan oʻz taqdirini nazorat qilishni xohlaydi, shunda muvaffaqiyatsizlikka uchrasangiz, oʻz oyoqlaringiz bilan muvaffaqiyatsizlikka uchraysiz\", - deb tushuntirdi Roberts.",
+      "\"Ammo endi buni olish oson emas. Shuning uchun menejer atamasi bosh murabbiyga aylandi va Sesk Komoda uni toʻliq qoʻllab-quvvatlashini biladi.",
+      "\"Agar ma'lumotlar bizga oʻyinchini imzolashga arzimasligini aytsa-yu, lekin Seskning oʻzini his qilgan boʻlsa, biz Sesk xohlagan futbolchi bilan shartnoma imzolagan boʻlardik.",
+      "\"Bu haqda hech qanday savol yoʻq, lekin u ham ma'lumotlarni e'tiborsiz qoldirmoqchi emas.",
+      "“Mikel Artetaning “Arsenal”da boshqaruvni qoʻlga kiritishi uchun koʻp vaqt kerak boʻldi. Bu kunlarda koʻp sodir boʻlmaydi.",
+      "\"Bu Sesk bir kun kelib qabul qilishi kerak boʻlgan qarorning bir qismi boʻladi, ammo u klubni bosh murabbiy emas, balki menejer sifatida boshqarishi mumkinligini koʻrsatdi\"."
+     ]
+    }
+   }
+  },
+  {
+   "id": "1uoza6j",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - Ødegaard - Arsenal",
+   "title": "EVERY Arsenal Goal Scored On December 27th Ft. Martin Odegaard & Kai Havertz",
+   "summary": "A compilation of every Arsenal goal scored on December 27th in the Premier League featuring Martin Odegaard, Kai Havertz, Ian Wright, Cesc Fabregas, Theo Walcott and more! What’s your Crystal Palace vs Arsenal score prediction? Let us know in the comments. This is the Official YouTube channel for Arsenal Football…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/qAsppX1uQZc/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=qAsppX1uQZc",
+   "source": "Arsenal",
+   "publishedAt": "2026-12-27T10:01:20.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "qAsppX1uQZc"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "27-dekabr kuni urilgan har bir gol. Martin Odegaard va Kay Havertz",
+     "summary": "Martin Odegaard, Kay Havertz, Ian Rayt, Sesk Fabregas, Teo Uolkott va boshqalar ishtirok etgan Premer-ligada 27 dekabr kuni \"Arsenal\"ning har bir gollari jamlanmasi! \"Kristal Pelas\" - \"Arsenal\" oʻyini uchun qanday taxminlar bor? Izohlarda bizga xabar bering. Bu “Arsenal” futboli uchun rasmiy YouTube kanali…"
+    }
+   }
+  }
+ ]
+}
