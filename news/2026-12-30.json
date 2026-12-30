@@ -1,0 +1,402 @@
+{
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-30T07:58:18.790Z",
+ "fact": {
+  "key": "Bananas are berries, strawberries aren't",
+  "title": "Bananas are berries, strawberries aren't",
+  "text": "To a botanist a berry grows from a single flower with one ovary. Bananas qualify; strawberries don't.",
+  "source": "Wikipedia",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/Bananavarieties.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "imageSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bananavarieties.jpg/330px-Bananavarieties.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "url": "https://en.wikipedia.org/wiki/Banana",
+  "lang": "en",
+  "tr": {
+   "uz": {
+    "title": "Bananlar rezavorlar, qulupnay esa emas",
+    "text": "Oʻsimlikshunosga bitta tuxumdonli bitta guldan reza oʻsadi. Bananlar talablarga javob beradi; qulupnay yoʻq."
+   }
+  }
+ },
+ "items": [
+  {
+   "id": "1ph5nyy",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - Barcha gollar JOÃO PEDRO",
+   "title": "All the goals from JOÃO PEDRO",
+   "summary": "For all the latest updates, team news and launches, visit: --- ABOUT CHELSEA FOOTBALL CLUB Founded in 1905, Chelsea Football Club is an English professional football club based in Fulham, West London with Stamford Bridge as the home of the club. Competing in the Premier League - the top division of English football…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/1xTFkZhlZ-c/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/1xTFkZhlZ-c",
+   "source": "Chelsea FC",
+   "publishedAt": "2026-12-28T16:00:30.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "1xTFkZhlZ-c"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Barcha gollar JOÃO PEDRO",
+     "summary": "Barcha soʻnggi yangiliklar, jamoa yangiliklari va ishga tushirilishi uchun tashrif buyuring: --- CHELSEA FUTBOL KLUBI HAQIDA 1905 yilda asos solingan Chelsea Football Club Angliyaning professional futbol klubi boʻlib, Gʻarbiy Londonning Fulhem shahrida joylashgan boʻlib, klubning uyi Stamford Bridj hisoblanadi. Angliya futbolining oliy divizioni - Premer-ligada raqobatlash..."
+    }
+   }
+  },
+  {
+   "id": "zaiiwv",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Barcelona - Chelsea",
+   "title": "The 'next Van Dijk' thriving after Barca & Chelsea setbacks",
+   "summary": "Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.",
+   "body": [
+    "Xavier Mbuyamba gets emotional when he hears the Champions League anthem.",
+    "The 24-year-old is living the dream he and his three brothers cherished, but his journey to the pinnacle of European football has been fraught with challenges.",
+    "It started with a senior debut at 16 for his hometown club in the Netherlands before moves to Barcelona and Chelsea as a teenager.",
+    "But alongside the highs came the challenges.",
+    "Mbuyamba experienced injuries and relegation as well as being diagnosed with cardiac arrhythmia - irregularities in his heartbeat - that sidelined him for a couple of months.",
+    "\"I definitely didn't envision my career the way it is now,\" Mbuyamba says.",
+    "\"Everything can happen and I am still not done. I still want to keep going and reach even higher levels.\"",
+    "The centre-back has had a taste of the higher echelons of elite football during his time in Spain and England, but it all started in the city of Maastricht.",
+    "At 16 years and 10 months, Mbuyamba made history as the youngest ever player at MVV Maastricht, a Dutch second-division (Eerste Divisie) side known for nurturing young talent.",
+    "Mbuyamba adds: \"I was ready because of my mindset. I was just really mature for my age and always calm. That's what made me ready.",
+    "\"I was a young player and they tried to use me to get coffee and do all those things, but I didn't. I had two guys - Shermaine and Shermar Martina - who always helped me.",
+    "\"Later, they told me that this was what made them respect me: that I just did my own thing and didn't care what the other players were saying to me. I was just focused.",
+    "\"In the beginning, I was just a normal player in the academy. From 15 onwards, I started to realise I could get into the first team.\"",
+    "Mbuyamba made 11 appearances for the club while his agent tried to get his name out there as much as possible.",
+    "Chelsea were impressed enough to give him a trial, then offered him a three-year contract. But a transfer ban imposed on the club meant Mbuyamba was unable to join and instead he moved to Barcelona.",
+    "The move to Catalonia meant a return to youth-team football as well as being in a country whose language he didn't speak - but Mbuyamba saw this as more of an opportunity to grow.",
+    "\"Some people said it was a step back. I saw it as a step forward because I knew I was going to learn so many different things that would improve my playing style,\" he says.",
+    "\"I adapted really quickly. It wasn't that hard for me to be in an environment where I didn't speak the language or to be alone.",
+    "\"I learned that I could handle myself in any situation. The coaches also told me when I left that they had never seen a player adapt that quickly.\"",
+    "He played in the Uefa Youth League and trained with the first team, but his favourite memory is the friendship he made with English striker Louie Barry, now at Sheffield Wednesday.",
+    "His time in Spain lasted a year. Chelsea's interest remained and the lure of the Blues' dominant academy and a chat with then manager Frank Lampard enticed him to join.",
+    "But what looked at first to be a dream move quickly lost its lustre. Within a couple of weeks of signing, Mbuyamba suffered a torn meniscus that required multiple surgeries. Then Lampard was sacked as manager.",
+    "Mbuyamba says: \"It's not what you want when you join a new club. I came hoping to do well in my first season, performing with the under-23s and maybe training with the first team.",
+    "\"And then we would see what happens. But a lot changed. Lampard got fired and I'm not saying that if he had stayed, it would have happened [for me], but it definitely changed some things.",
+    "\"It was difficult not to be involved with the team. You are doing your own programme all the time. You also don't bond with your team-mates as you normally would.",
+    "\"They told me they saw me angry every day and that I didn't smile a lot. That's just how it was. And then, in your second season, you get to speak with them more and hang out after training.",
+    "\"In my first season, I didn't get to do those things. It was more difficult.\"",
+    "Mbuyamba's spell in west London could have left a huge dent in his confidence, especially as he arrived at Cobham (Chelsea's training ground) with high hopes - and a reputation as \"the next Virgil van Dijk\".",
+    "But returning to the Netherlands with Volendam allowed him to get away from the hype surrounding Barcelona and Chelsea.",
+    "\"There was some pressure but that was just because of social media,\" he adds.",
+    "\"When I was young, I was checking everything but now I don't check it or look up my name.",
+    "\"You read and see what people expect from you or what they say about you, and it can affect you a little bit.\"",
+    "The return to the Netherlands was instantly successful. At the start of his second season, Mbuyamba was named captain at the age of 21.",
+    "It was then, however, that Mbuyamba discovered he had cardiac arrhythmia and was fitted with a defibrillator.",
+    "The club were relegated to the second division shortly after he made his return.",
+    "\"As long as you keep a cool head and do the things that you have to do, everything will be all right,\" he says.",
+    "\"You don't know when things will get better and sometimes you might have doubts. Make sure you have good people around you, it will help you keep going. Give everything you've got, then you'll be all right.\"",
+    "Mbuyamba's resilience helped Volendam return to the top flight, attracting him interest from around Europe, including LASK.",
+    "He joined the Austrian club in January, winning a league and cup double that got them into the Champions League play-offs. There, they beat Celtic in an epic 5-4 two-leg tie.",
+    "Mbuyamba's journey has taken him to pinnacle of European football. He has played six times in the competition's league phase against the likes of Liverpool, Sporting and Fenerbahce.",
+    "\"LASK also knows that it's a club where players want to move up,\" he adds.",
+    "\"It's giving me a platform where I can show what I can do while also helping the club achieve its goals. It's really a win-win situation.\""
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/da95/live/1a73daa0-e8de-11f1-a3b9-79c60ec9ab33.jpg",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "publishedAt": "2026-12-30T07:43:30.000Z",
+   "video": null,
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "\"Keyingi Van Deyk\" \"Barsa\" va \"Chelsi\" muvaffaqiyatsizliklaridan keyin gullab-yashnamoqda",
+     "summary": "Xavier Mbuyamba \"Barselona\" va \"Chelsi\"dagi qiyinchiliklarni yengib oʻtib, LASKdagi faoliyatini qayta tiklamoqda.",
+     "body": [
+      "Xaver Mbuyamba Chempionlar ligasi madhiyasini eshitib, hayajonga tushadi.",
+      "24 yoshli futbolchi oʻzi va uning uch akasi orzu qilgan orzusini amalga oshirmoqda, biroq uning Yevropa futboli choʻqqisiga borgan sayohati qiyinchiliklarga toʻla boʻldi.",
+      "Bu oʻsmirlik davrida Barselona va Chelsiga koʻchib oʻtishdan oldin Gollandiyadagi tugʻilgan klubida 16 yoshida debyut bilan boshlandi.",
+      "Ammo yuqori darajalar bilan bir qatorda qiyinchiliklar ham bor edi.",
+      "Mbuyamba jarohatlar va quyi ligaga tushib qolgan, shuningdek, yurak aritmiyasi - yurak urishidagi nosimmetrikliklar tashxisini qoʻygan va bu uni bir necha oyga chetlab oʻtgan.",
+      "\"Men, albatta, oʻz kareramni hozirgidek tasavvur qilmaganman\", deydi Mbuyamba.",
+      "\"Hamma narsa sodir boʻlishi mumkin va men hali tugamaganman. Men hali ham davom etishni va yanada yuqori darajalarga erishmoqchiman.\"",
+      "Markaz himoyachisi Ispaniya va Angliyadagi faoliyati davomida elita futbolining yuqori pogʻonalarini tatib koʻrgan, ammo hammasi Maastrixt shahrida boshlangan.",
+      "16 yoshu 10 oyligida Mbuyamba yosh iqtidorlarni tarbiyalash bilan tanilgan Gollandiyaning ikkinchi divizioni (Eerste Divisie) jamoasi MVV Maastrichtning eng yosh futbolchisi sifatida tarixga kirdi.",
+      "Mbuyamba qoʻshimcha qiladi: \"Men oʻz fikrlash tarzim tufayli tayyor edim. Men yoshimga koʻra haqiqatan ham etuk edim va har doim xotirjam edim. Meni tayyor boʻlgan narsa shu edi.",
+      "\"Men yosh oʻyinchi edim va ular mendan qahva ichish va hamma narsani qilish uchun foydalanishga harakat qilishdi, lekin men buni qilmadim. Mening ikkita yigitim bor edi - Shermaine va Shermar Martina - ular menga doimo yordam berishdi.",
+      "\"Keyinchalik ular meni hurmat qilishlariga sabab boʻlganini aytishdi: men shunchaki oʻz ishimni qildim va boshqa oʻyinchilar menga nima deyishayotganiga ahamiyat bermadim. Men diqqatimni jamlagan edim.",
+      "“Avvaliga men akademiyaning oddiy futbolchisi edim. 15 yoshdan boshlab men asosiy jamoaga tushishim mumkinligini tushuna boshladim.",
+      "Mbuyamba klub uchun 11 ta oʻyinda maydonga tushdi, uning agenti esa imkon qadar oʻz nomini e'lon qilishga harakat qildi.",
+      "\"Chelsi\" uni sinab koʻrish uchun etarlicha taassurot qoldirdi, keyin unga uch yillik shartnoma taklif qildi. Ammo klubga qoʻyilgan transfer taqiqi Mbuyambaning qoʻshila olmasligi va oʻrniga u \"Barselona\"ga koʻchib oʻtishini anglatardi.",
+      "Kataloniyaga koʻchib oʻtish yoshlar jamoasi futboliga qaytishni, shuningdek, u tilida gapirmaydigan mamlakatda boʻlishni anglatardi - lekin Mbuyamba buni oʻsish uchun koʻproq imkoniyat deb bildi.",
+      "\"Ba'zi odamlar buni orqaga qadam deb aytishdi. Men buni oldinga qadam sifatida koʻrdim, chunki men oʻyin uslubimni yaxshilaydigan juda koʻp narsalarni oʻrganishimni bilardim \", deydi u.",
+      "“Men juda tez moslashdim. Men uchun til bilmaydigan muhitda qolish yoki yolgʻiz qolish unchalik qiyin emas edi.",
+      "\"Men har qanday vaziyatda oʻzimni tuta olishimni bilib oldim. Men ketganimda murabbiylar ham hech qachon bunday tez moslasha oladigan futbolchini koʻrmaganliklarini aytishdi\".",
+      "U UEFA Yoshlar ligasida oʻynagan va asosiy jamoa bilan mashgʻulot oʻtkazgan, lekin uning eng sevimli xotirasi ingliz hujumchisi Lui Barri bilan hozir Sheffild Uensdeyda oʻtkazgan doʻstligidir.",
+      "Uning Ispaniyadagi faoliyati bir yil davom etdi. \"Chelsi\"ning qiziqishi saqlanib qoldi va \"koʻklar\"ning dominant akademiyasining jozibasi va oʻsha paytdagi menejer Frenk Lempard bilan suhbat uni qoʻshilishga undadi.",
+      "Ammo dastlab orzudek tuyulgan harakat tezda oʻz yorqinligini yoʻqotdi. Imzolanganidan keyin bir necha hafta oʻtgach, Mbuyamba bir nechta jarrohlik amaliyotini talab qiladigan menisk yirtilgan. Keyin Lempard bosh murabbiy lavozimidan boʻshatildi.",
+      "Mbuyamba shunday deydi: \"Yangi klubga qoʻshilganingda bu siz xohlagan narsa emas. Men birinchi mavsumimda yaxshi natijalarga erishaman, 23 yoshgacha boʻlganlar bilan oʻynayman va balki asosiy jamoa bilan mashgʻulot oʻtkazaman degan umidda kelgandim.",
+      "\"Va keyin nima boʻlishini koʻramiz. Lekin koʻp narsa oʻzgardi. Lempard ishdan boʻshatildi va agar u qolganida edi, bu [men uchun] sodir boʻlardi, deb aytmayman, lekin bu, albatta, ba'zi narsalarni oʻzgartirdi.",
+      "\"Jamoa bilan shugʻullanmaslik qiyin edi. Siz har doim oʻz dasturingizni qilyapsiz. Shuningdek, jamoadoshlaringiz bilan odatdagidek bogʻlanmaysiz.",
+      "\"Ular menga har kuni jahlimni koʻrishlarini va unchalik tabassum qilmasligimni aytishdi. Shunday boʻldi. Ikkinchi mavsumda esa siz ular bilan koʻproq gaplasha olasiz va mashgʻulotdan soʻng birga boʻlasiz.",
+      "“Birinchi mavsumda men bunday ishlarni qila olmadim. Bu qiyinroq edi.\"",
+      "Mbuyambaning gʻarbiy Londondagi afsungarligi uning oʻziga boʻlgan ishonchiga katta putur yetkazishi mumkin edi, ayniqsa u Kobxemga (\"Chelsi\"ning mashgʻulot maydoni) katta umidlar bilan kelganida - va \"keyingi Virjil van Deyk\" obroʻsiga ega.",
+      "Ammo Volendam bilan Gollandiyaga qaytish unga «Barselona» va «Chelsi» atrofidagi shov-shuvlardan uzoqlashish imkonini berdi.",
+      "\"Ba'zi bosimlar bor edi, lekin bu faqat ijtimoiy tarmoqlar tufayli edi\", deya qoʻshimcha qiladi u.",
+      "“Yoshligimda hamma narsani tekshirardim, lekin hozir tekshirmayman yoki ismimni qidirmayman.",
+      "\"Odamlar sizdan nimani kutishlarini yoki siz haqingizda nima deyishlarini oʻqiysiz va koʻrasiz va bu sizga ozgina ta'sir qilishi mumkin.\"",
+      "Gollandiyaga qaytish darhol muvaffaqiyatli boʻldi. Ikkinchi mavsumining boshida Mbuyamba 21 yoshida kapitan etib tayinlandi.",
+      "Ammo oʻshanda Mbuyamba uning yurak aritmiyasi borligini va unga defibrilator oʻrnatilganligini aniqladi.",
+      "U qaytganidan koʻp oʻtmay, klub ikkinchi divizionga tushib ketdi.",
+      "“Oʻzingni oʻzingga sigʻdirmay, qilishing kerak boʻlgan ishni qilsang, hammasi joyida boʻladi”, deydi u.",
+      "\"Siz qachon vaziyat yaxshilanishini bilmaysiz va ba'zida sizda shubha paydo boʻlishi mumkin. Atrofingizda yaxshi odamlar borligiga ishonch hosil qiling, bu sizga davom etishingizga yordam beradi. Qoʻlingizda boʻlgan hamma narsani bering, shunda hammasi yaxshi boʻladi.\"",
+      "Mbuyambaning chidamliligi Volendamga yuqori ligaga qaytishga yordam berdi va unga Evropaning turli burchaklaridan, jumladan LASKdan qiziqish uygʻotdi.",
+      "U yanvar oyida Avstriya klubiga qoʻshildi va chempionlar ligasi va kubokdagi dublni qoʻlga kiritdi va bu ularni Chempionlar ligasi pley-offiga olib chiqdi. U erda ular \"Seltik\"ni epik 5:4 hisobida ikki oyoqli durang bilan magʻlub etishdi.",
+      "Mbuyambaning sayohati uni Evropa futbolining choʻqqisiga olib chiqdi. U musobaqaning liga bosqichida \"Liverpul\", \"Sporting\" va \"Fenerbaxche\" kabi jamoalarga qarshi olti marta oʻynagan.",
+      "\"LASK shuningdek, bu oʻyinchilar yuqoriga koʻtarilishni xohlaydigan klub ekanligini biladi\", deya qoʻshimcha qiladi u.",
+      "\"Bu menga nima qila olishimni koʻrsatishim va klubga oʻz maqsadlariga erishishimga yordam beradigan platforma beradi. Bu haqiqatan ham gʻalaba qozongan vaziyat\"."
+     ]
+    }
+   }
+  },
+  {
+   "id": "1bjitvg",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Dribling",
+   "short": "Dribling - JP xet-trikni yakunladi",
+   "title": "JP completes the hat-trick",
+   "summary": "For all the latest updates, team news and launches, visit: --- ABOUT CHELSEA FOOTBALL CLUB Founded in 1905, Chelsea Football Club is an English professional football club based in Fulham, West London with Stamford Bridge as the home of the club. Competing in the Premier League - the top division of English football…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/a8nt9pVXYTk/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/a8nt9pVXYTk",
+   "source": "Chelsea FC",
+   "publishedAt": "2026-12-28T09:37:03.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "a8nt9pVXYTk"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "JP xet-trikni yakunladi",
+     "summary": "Barcha soʻnggi yangiliklar, jamoa yangiliklari va ishga tushirilishi uchun tashrif buyuring: --- CHELSEA FUTBOL KLUBI HAQIDA 1905 yilda asos solingan Chelsea Football Club Angliyaning professional futbol klubi boʻlib, Gʻarbiy Londonning Fulhem shahrida joylashgan boʻlib, klubning uyi Stamford Bridj hisoblanadi. Angliya futbolining oliy divizioni - Premer-ligada raqobatlash..."
+    }
+   }
+  },
+  {
+   "id": "16fafa0",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Avstraliya",
+   "title": "Smith cryptic on Australia future as rain prevents thrilling finish vs NZ",
+   "summary": "Steve Smith was cryptic about his Australia future as the third Test against New Zealand drifted to a draw in the Melbourne rain.",
+   "body": [
+    "Smith top-scored in Australia's second innings with 84 as the hosts made 346 all out before New Zealand reached 27-1 in 6.2 overs chasing 201 in 45 overs ahead of the wet weather intervening and preventing a grandstand finish. New Zealand, targeting a first series win in Australia since 1985\\/86, will take a 1-0 lead into the Sydney finale from Monday (Sunday night UK) - a game which rumours had suggested could be Smith's last. Scorecard: Australia vs New Zealand, third Test, Melbourne Latest Sky Sports deals or stream contract-free with NOW The batter, 37, seemingly quashed immediate retirement talk but said he was unsure if he would return to the MCG for the 150th anniversary Test against England in March. After the final Test against New Zealand at the SCG, Australia head to India for a five-match series that starts in Nagpur on January 21. Smith told 7Cricket : \\\"It's all news to me. I haven't spoken to anyone about anything. I'm enjoying (cricket) at the moment. \\\"It would have been nice to go on and make three figures out here and build this lead, but I'm feeling good and looking forward to Sydney next week.\\\" Smith took in the MCG atmosphere after being caught at slip off the bowling of Nathan Smith. He added: \\\"I don't know if I'll come back here \\\"I love playing at the MCG, it's been kind to me in the past and I've really enjoyed playing in front of the fans here. I had a look around the ground, soaked it all in - we'll see if I come back, I'm not sure.\\\" Nathan Smith top wicket-taker in Tests in 2026 The Black Caps won the second Test in Adelaide in gripping fashion before Christmas after the series opener in Perth was drawn. In Melbourne, New Zealand's run chase was halted shortly after opener Devon Conway (19 off 21 balls) had been run out via Josh Inglis' direct hit. The Kiwis shuffled their batting order with Rachin Ravindra (7no) promoted to open and captain Tom Latham sliding down. Earlier on, New Zealand's Nathan Smith finished with second-innings figures of 6-77. The seamer has taken the most wickets in Tests in 2026 with 42 scalps in nine matches, ahead of Pakistan's Mohammad Abbas (39 in eight games). England's Ollie Robinson and Australia's Mitchell Starc bagged 37 wickets apiece this year. Smith claimed the final three Australia wickets on Wednesday as his short balls did the damage - but much of the talk centred on namesake Steve. \",\"mainEntityOfPage\": {\"@type\": \"WebPage\",\"url\": \"/cricket/news/13628578/steve-smith-coy-on-australia-future-as-third-test-vs-new-zealand-at-mcg-drawn-with-rain-preventing-thrilling-finish\"},\"wordCount\": \"530\",\"inLanguage\": \"en-GB\",\"genre\": \"cricket\",\"publisher\": {\"@type\": \"Organization\",\"@id\": \"#Publisher\",\"name\": \"Sky Sports\",\"logo\": {\"@type\": \"ImageObject\",\"@id\": \"#Logo\",\"url\": \"https://e0.365dm.com/tvlogos/channels/Sky-Sports-Logo.png\",\"width\": \"172\",\"height\": \"36\"}},\"headline\": \"Steve Smith coy on Australia future as third Test vs New Zealand at MCG drawn with rain preventing thrilling finish\",\"description\": \"Players forced off after New Zealand reach 27-1 from 6.2 overs chasing 201 in 45 overs on day five in Melbourne; Black Caps lead four-match series 1-0 ahead of final game in Sydney; Kiwis targeting first Test series win in Australia since 1985\\/86 tour\",\"dateline\": \"London,UK\",\"copyrightHolder\": {\"@id\":\"#Publisher\"},\"author\": {\"@id\":\"#Publisher\"},\"datePublished\": \"2026-12-30T07:30:00+0000\",\"dateModified\": \"2026-12-30T07:55:27+0000\",\"dateCreated\": \"2026-12-30T07:14:20+0000\",\"image\": {\"@type\": \"ImageObject\",\"url\": \"https://e0.365dm.com/26/12/2048x1152/skysports-steve-smith-australia-test-cricket_7444224.jpg?20261230072432\",\"width\": 2048,\"height\": 1152 } ,\"url\":\"/cricket/news/13628578/steve-smith-coy-on-australia-future-as-third-test-vs-new-zealand-at-mcg-drawn-with-rain-preventing-thrilling-finish\" } Skip to main content Sky Sports Homepage Open menu Home Sports Football F1 Cricket Rugby Union Rugby League Golf Boxing NFL Tennis NBA Racing Darts Netball MMA More Sports Scores Football F1 Cricket Rugby Union Rugby League Golf NFL Tennis Watch Sky Bet More Podcasts Upcoming on Sky Get Sky Sports Sky Sports App Sky Sports with no contract Kick It Out British South Asians in Football Watch Sky Sports Cricket",
+    "Players forced off after New Zealand reach 27-1 from 6.2 overs chasing 201 in 45 overs on day five in Melbourne; Black Caps lead four-match series 1-0 ahead of final game in Sydney; Kiwis targeting first Test series win in Australia since 1985/86 tour",
+    "Wednesday 30 December 2026 07:55, UK",
+    "Steve Smith was cryptic about his Australia future as the third Test against New Zealand drifted to a draw in the Melbourne rain.",
+    "Smith top-scored in Australia's second innings with 84 as the hosts made 346 all out before New Zealand reached 27-1 in 6.2 overs chasing 201 in 45 overs ahead of the wet weather intervening and preventing a grandstand finish.",
+    "New Zealand, targeting a first series win in Australia since 1985/86, will take a 1-0 lead into the Sydney finale from Monday (Sunday night UK) - a game which rumours had suggested could be Smith's last.",
+    "The batter, 37, seemingly quashed immediate retirement talk but said he was unsure if he would return to the MCG for the 150th anniversary Test against England in March.",
+    "After the final Test against New Zealand at the SCG, Australia head to India for a five-match series that starts in Nagpur on January 21.",
+    "Smith told 7Cricket : \"It's all news to me. I haven't spoken to anyone about anything. I'm enjoying (cricket) at the moment.",
+    "\"It would have been nice to go on and make three figures out here and build this lead, but I'm feeling good and looking forward to Sydney next week.\"",
+    "Please use Chrome browser for a more accessible video player",
+    "Smith took in the MCG atmosphere after being caught at slip off the bowling of Nathan Smith.",
+    "He added: \"I don't know if I'll come back here",
+    "\"I love playing at the MCG, it's been kind to me in the past and I've really enjoyed playing in front of the fans here. I had a look around the ground, soaked it all in - we'll see if I come back, I'm not sure.\"",
+    "The Black Caps won the second Test in Adelaide in gripping fashion before Christmas after the series opener in Perth was drawn.",
+    "In Melbourne, New Zealand's run chase was halted shortly after opener Devon Conway (19 off 21 balls) had been run out via Josh Inglis' direct hit.",
+    "The Kiwis shuffled their batting order with Rachin Ravindra (7no) promoted to open and captain Tom Latham sliding down.",
+    "Earlier on, New Zealand's Nathan Smith finished with second-innings figures of 6-77.",
+    "The seamer has taken the most wickets in Tests in 2026 with 42 scalps in nine matches, ahead of Pakistan's Mohammad Abbas (39 in eight games).",
+    "England's Ollie Robinson and Australia's Mitchell Starc bagged 37 wickets apiece this year.",
+    "Smith claimed the final three Australia wickets on Wednesday as his short balls did the damage - but much of the talk centred on namesake Steve.",
+    "© 2026 Sky UK"
+   ],
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-steve-smith-australia-test-cricket_7444224.jpg?20261230072432",
+   "url": "https://www.skysports.com/cricket/news/12040/13628578/steve-smith-coy-on-australia-future-as-third-test-vs-new-zealand-at-mcg-drawn-with-rain-preventing-thrilling-finish",
+   "source": "Sky Sports",
+   "publishedAt": "2026-12-30T07:30:00.000Z",
+   "video": null,
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Smit Avstraliya kelajagi haqida sirli gapiradi, chunki yomgʻir NZga qarshi hayajonli yakunni oldini oladi",
+     "summary": "Stiv Smit Avstraliyadagi kelajagi haqida sirli edi, chunki Yangi Zelandiyaga qarshi uchinchi sinov Melburn yomgʻirida durangga olib keldi.",
+     "body": [
+      "Smit Avstraliyaning ikkinchi inningida 84 ta gol bilan birinchi oʻrinni egalladi, chunki Yangi Zelandiya 6,2 avarda 27:1 hisobiga yetib borgunga qadar mezbonlar 346 ta natijani qayd etib, hoʻl ob-havoning aralashuvi va tribunaning yakunlanishiga yoʻl qoʻymasligidan oldin 201 oʻyinda 45 oʻrinni egalladi. 1985\\/86 yildan beri Avstraliyada birinchi seriyali gʻalabani maqsad qilgan Yangi Zelandiya dushanba kunidan (Yakshanba oqshomida Buyuk Britaniya) Sidney finaliga 1:0 hisobida oldinda boradi - mish-mishlarga koʻra, bu oʻyin Smitning oxirgisi boʻlishi mumkin. Koʻrsatkichlar jadvali: Avstraliya va Yangi Zelandiya, uchinchi sinov, Melburn Oxirgi Sky Sports bitimlari yoki HOZIR bilan shartnomasiz translatsiya. 37 yoshli kaltakchi zudlik bilan nafaqaga chiqish haqidagi munozarani bekor qilganga oʻxshaydi, lekin u mart oyida Angliyaga qarshi 150 yillik sinov uchun MCGga qaytishiga ishonchi komil emasligini aytdi. SCGda Yangi Zelandiyaga qarshi soʻnggi sinovdan soʻng, Avstraliya 21-yanvar kuni Nagpurda boshlanadigan beshta oʻyindan iborat seriya uchun Hindistonga yoʻl oladi. Smit 7Cricket nashriga shunday dedi: \\\"Bu men uchun yangilik. Men hech kim bilan hech narsa haqida gaplashmadim. Ayni paytda men (kriket) zavqlanyapman. va kelasi hafta Sidneyni intiqlik bilan kutaman.\\\" Smit Neytan Smitning boulingida qolib ketganidan soʻng MCG atmosferasini oldi. U qoʻshimcha qildi: \"Men bu erga qaytib kelishimni bilmayman \\\"Men MCGda oʻynashni yaxshi koʻraman, oʻtmishda menga mehribon boʻlgan va men muxlislar oldida oʻynashni juda yaxshi koʻrganman. Men qaytib keldim, ishonchim komil emas.\\\" Natan Smit 2026 yilgi sinovlarda eng yaxshi oʻyinchi - Qora qalpoqchalar Pertdagi seriya ochilish marosimidan soʻng Rojdestvo arafasida Adelaidadagi ikkinchi sinovda gʻolib chiqdi. Melburnda Yangi Zelandiyaning yugurish quvgʻinlari Josh Inglisning toʻgʻridan-toʻgʻri zarbasi tufayli Devon Konvey (19 tadan 21 toʻp) oʻtib ketganidan koʻp oʻtmay toʻxtatildi. Rachin Ravindra (7no) ochilgan va kapitan Tom Latham pastga siljishi bilan kivilar oʻz zarbalarini aralashtirib yuborishdi. Avvalroq, yangi zelandiyalik Neytan Smit ikkinchi bosqichni 6-77 koʻrsatkichlari bilan yakunladi. Dengizchi 2026-yilda test sinovlarida toʻqqizta oʻyinda 42 ta bosh terisi bilan pokistonlik Muhammad Abbosni (sakkizta oʻyinda 39) ortda qoldirdi. Angliyalik Olli Robinson va avstraliyalik Mitchell Stark bu yil 37tadan gol urishdi. Chorshanba kuni Smit soʻnggi uchta Avstraliya darvozasini qoʻlga kiritdi, chunki uning kalta toʻplari zarar keltirdi - lekin nutqning asosiy qismi Stiv nomi bilan bogʻliq edi. \",\"mainEntityOfPage\": {\"@type\": \"WebPage\",\"url\": \"/cricket/news/13628578/steve-smith-coy-on-australia-future-as-third-test-vs-New-Zealand-at-mcg-drawn-with-rain-preventing-thrilling-finish\"},\"wordCount\": \"530\",\"\",:\"inLanregu \"kriket\",\"publisher\": {\"@type\": \"Tashkilot\",\"@id\": \"#Publisher\",\"name\": \"Sky Sports\",\"logo\": {\"@type\": \"ImageObject\",\"@id\": \"#Logo\",\"url\": \"https://e0.365dm.com/tvlogos/channels/Sky-Sports-Logo.png\",\"width\": \"172\",\"height\": \"36\"}},\"headline\": \"Stiv Smit Avstraliya kelajagi haqida uchinchi sinov sifatida Yangi Zelandiyaga qarshi MCGda yomgʻir yogʻishining oldini olgan holda hayajonli yakun topdi\" 27-1 dan 6,2 overs quvib 201 yilda 45 Melburnda besh kuni overs; Qora qalpoqlilar Sidneydagi soʻnggi oʻyin oldidan toʻrtta oʻyindan iborat seriyani 1:0 hisobida boshqaradi; Kivi Avstraliyada 1985\\/86 yilgi turnedan beri birinchi sinov seriyali gʻalabasini nishonlamoqda\",\"dateline\": \"London,BK\",\"copyrightHolder\": {\"@id\":\"#Publisher\"},\"author\": {\"@id\":\"#Publisher\"},\"datePublished\": \"2026-12-30T07:30:00+0000\",\"Oʻzgartirilgan sana\": \"2026-12-30T07:55:27+0000\",\"Yaratilgan sana\": \"2026-12-30T07:14:20+0000: {:\"tasvir\" \"ImageObject\",\"url\": \"https://e0.365dm.com/26/12/2048x1152/skysports-steve-smith-australia-test-cricket_7444224.jpg?20261230072432\",\"kenglik\":\"45:\"he ,\"url\":\"/cricket/news/13628578/steve-smith-coy-on-australia-future-as-third-test-vs-new-Zealand-at-mcg-drawn-with-to-ning-olding-hayajonli-finish\" } Bosh sahifaga oʻtish Focket Union Sports. Regbi ligasi Golf boks NFL tennis NBA poygasi Darts Netbol MMA Koʻproq Sport natijalari Futbol F1 Kriket Regbi ittifoqi Regbi ligasi Golf NFL Tennis Sky Bet Koʻproq podkastlar Osmonda yaqinlashib kelayotgan Sky Sports Sky Sports ilovasini oling Sky Sports hech qanday shartnomasiz Kick It Out Britaniya janubiy osiyoliklari Futbolda Sky Sports Cri",
+      "Yangi Zelandiya Melburnda beshinchi kuni 45 oʻyinda 201 ni quvib 6,2 oʻyindan 27-1 ga yetganidan soʻng oʻchirib qoʻyilgan oʻyinchilar; Qora qalpoqlilar Sidneydagi soʻnggi oʻyin oldidan toʻrtta oʻyindan iborat seriyani 1:0 hisobida boshqaradi; Kivi 1985/86 yilgi turnedan beri Avstraliyadagi birinchi sinov seriyali gʻalabasini maqsad qilgan",
+      "chorshanba 30 dekabr 2026 07:55, Buyuk Britaniya",
+      "Stiv Smit Avstraliyadagi kelajagi haqida sirli edi, chunki Yangi Zelandiyaga qarshi uchinchi sinov Melburn yomgʻirida durangga olib keldi.",
+      "Smit Avstraliyaning ikkinchi inningida 84 ta gol bilan birinchi oʻrinni egalladi, chunki Yangi Zelandiya 6,2 avarda 27:1 hisobiga yetib borgunga qadar mezbonlar 346 ta natijani qayd etib, hoʻl ob-havoning aralashuvi va tribunaning yakunlanishiga yoʻl qoʻymasligidan oldin 201 oʻyinda 45 oʻrinni egalladi.",
+      "1985/86 yilgi mavsumdan beri Avstraliyada birinchi seriyadagi gʻalabani maqsad qilgan Yangi Zelandiya dushanba kunidan (Yakshanba oqshomida Buyuk Britaniya) Sidney finaliga 1:0 hisobida oldinda boradi - mish-mishlarga koʻra, bu oʻyin Smitning oxirgisi boʻlishi mumkin.",
+      "Batter, 37, goʻyo zudlik bilan nafaqaga chiqish nutqini bekor qildi, lekin u mart oyida Angliyaga qarshi 150 yillik yubiley sinovi uchun MCGga qaytishiga ishonchi komil emasligini aytdi.",
+      "SCGda Yangi Zelandiyaga qarshi soʻnggi sinovdan soʻng, Avstraliya 21 yanvar kuni Nagpurda boshlanadigan beshta oʻyindan iborat seriya uchun Hindistonga boradi.",
+      "Smit 7Cricket ga shunday dedi: \"Bu men uchun yangilik. Men hech kimga hech narsa haqida gapirmadim. Hozirda (kriket) zavqlanyapman.",
+      "\"Davom etish va bu erda uchta raqamni ishlab chiqish va bu etakchilikni yaratish yaxshi boʻlardi, lekin men oʻzimni yaxshi his qilyapman va kelgusi hafta Sidneyni intiqlik bilan kutmoqdaman.\"",
+      "Iltimos, qulayroq video pleer uchun Chrome brauzeridan foydalaning",
+      "Smit Neytan Smitning boulingida qolib ketganidan keyin MCG atmosferasiga kirdi.",
+      "U qoʻshimcha qildi: \"Men bu erga qaytib kelamanmi, bilmayman",
+      "\"Men MCGda oʻynashni yaxshi koʻraman, oʻtmishda menga mehribon boʻlgan va bu erda muxlislar oldida oʻynash menga juda yoqdi. Men yerni koʻzdan kechirdim, hammasini ichimga singdirdim - qaytib kelsam, koʻramiz, ishonchim komil emas\".",
+      "Qora qalpoqchalar Rojdestvo oldidan Adelaidadagi ikkinchi sinovda Pertdagi seriya ochilganidan keyin gʻolib chiqdi.",
+      "Melburnda Yangi Zelandiyaning yugurish quvgʻinlari Josh Inglisning toʻgʻridan-toʻgʻri zarbasi tufayli Devon Konvey (19 tadan 21 toʻp) oʻtib ketganidan koʻp oʻtmay toʻxtatildi.",
+      "Rachin Ravindra (7no) ochilgan va kapitan Tom Latham pastga siljishi bilan kivilar oʻz zarbalarini aralashtirib yuborishdi.",
+      "Avvalroq, yangi zelandiyalik Neytan Smit ikkinchi bosqichni 6-77 koʻrsatkichlari bilan yakunladi.",
+      "Dengizchi 2026-yilda test sinovlarida toʻqqizta oʻyinda 42 ta bosh terisi bilan pokistonlik Muhammad Abbosni (sakkizta oʻyinda 39) ortda qoldirdi.",
+      "Angliyalik Olli Robinson va avstraliyalik Mitchell Stark bu yil 37tadan gol urishdi.",
+      "Chorshanba kuni Smit soʻnggi uchta Avstraliya darvozasini qoʻlga kiritdi, chunki uning kalta toʻplari zarar keltirdi - lekin nutqning asosiy qismi Stiv nomi bilan bogʻliq edi.",
+      "© 2026 Sky UK"
+     ]
+    }
+   }
+  },
+  {
+   "id": "14lr4k9",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Seyv",
+   "short": "Seyv - Donnarumma aql bovar qilmaydigan Rulli…",
+   "title": "Donnarumma Reacts To INCREDIBLE Rulli Save",
+   "summary": "Donnarumma and David Moyes are left in AWE as Man City's backup goalkeeper Geronimo Rulli pulls off an incredible double save in their 0-0 draw with Everton.",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/fK9_a4ol0d4/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/fK9_a4ol0d4",
+   "source": "Premier League",
+   "publishedAt": "2026-12-30T00:00:20.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "fK9_a4ol0d4"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Donnarumma aql bovar qilmaydigan Rulli tejashga munosabat bildiradi",
+     "summary": "Donnarumma va Devid Moyes \"Man Siti\"ning zaxira darvozaboni Geronimo Rulli \"Everton\"ga qarshi oʻyinda (0:0) ajoyib dublni amalga oshirgani uchun AWEda qoldi."
+    }
+   }
+  },
+  {
+   "id": "h3crbl",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Natija",
+   "short": "Natija - FPL muddatini ortga hisoblash - soʻnggi…",
+   "title": "FPL Deadline Countdown - Last-Minute Advice - GW18",
+   "summary": "Join Lee Bonfield and Az Phillips live from 16:00–17:00 GMT, as we run through our final Gameweek 18 team talk before the 18:00 GMT deadline. We're talking captaincy calls, last-minute transfers, differentials, and anything you need to lock in your squad before the whistle. Tune in, get your questions answered, and…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/YYdco2HQ-Zc/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=YYdco2HQ-Zc",
+   "source": "Premier League",
+   "publishedAt": "2026-12-29T17:05:32.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "YYdco2HQ-Zc"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "FPL muddatini ortga hisoblash - soʻnggi daqiqada maslahat - GW18",
+     "summary": "Li Bonfild va Az Fillipsga GMT bilan soat 16:00 dan 17:00 gacha boʻlgan jonli efirda qoʻshiling, chunki biz GMT 18:00 ga qadar yakuniy oʻyin haftasi 18 jamoaviy suhbatimizni oʻtkazamiz. Gap sardorlik chaqiruvlari, soʻnggi daqiqalardagi transferlar, farqlar va hushtak chalingunga qadar oʻz tarkibingizga kiritilishi kerak boʻlgan barcha narsalar haqida bormoqda. Sozlang, savollaringizga javob oling va…"
+    }
+   }
+  },
+  {
+   "id": "nymemp",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Liverpool",
+   "title": "«Siti» Liverpulda ochko yoʻqotdi",
+   "summary": "Mareska Donnarummani zaxirada qoldirdi va yangi darvozabon gol oʻtkazmadi. Ammo Holand ham gol urolmadi – u faqat futbolkasi yirtilgani bilan yodda qoldi. Kuchli uchlikdagi «Brayton» ham Londonda ochko yoʻqotdi, endi bugun «Arsenal» eng yaqin taʼqibchilari bilan oradagi farqni oshirib olishi mumkin.",
+   "body": [
+    "Mareska Donnarummani zaxirada qoldirdi va yangi darvozabon gol oʻtkazmadi. Ammo Holand ham gol urolmadi – u faqat futbolkasi yirtilgani bilan yodda qoldi. Kuchli uchlikdagi «Brayton» ham Londonda ochko yoʻqotdi, endi bugun «Arsenal» eng yaqin taʼqibchilari bilan oradagi farqni oshirib olishi mumkin.",
+    "«Siti»da darvozabon qahramon",
+    "«Everton» – «Manchester Siti» 0:0«Everton»: Pikford, OʻBrayen, Tarkovski, Brentueyt, Mikolenko, Garner, Armstrong (Hekni, 79), Dyusberi-Holl, Alkaras (Rohl, 85), Jorj, Jonson (Barri, 79).«Manchester Siti»: Rulli, Nunesh (Abduqodir Husanov, 64), Diash, Geyi, OʻRayli, Buaddi, Anderson, Semenyo, Sherki (Fernandes, 64), Doku (Ndiaye, 64), Holand.Ogohlantirishlar: Doku 23, Fernandes 84.",
+    "«Manchester Siti» APLning 18-turida «Everton»ni magʻlub etolmadi.",
+    "Hill Dickinson Stadium ilk daqiqalardanoq kurash maydoniga aylandi: har ikki jamoa ham jarima maydonini qattiq qoʻriqladi. Moyes shogirdlari bu oʻyinda yaqqol autsayder boʻlib koʻrinmasdi. Mezbonlar raqibni oʻrta blokda qarshi oldi va asosiy eʼtiborni yakkakurashlarga qaratdi.",
+    "«Manchester Siti»ning Holand boshchiligidagi hujum chizigʻida golli vaziyatlar yaratish uchun imkon boʻlmadi – norvegiyalik hujumchi birinchi boʻlimda deyarli koʻzga tashlanmadi.",
+    "Mareska jamoasining bu oqshomdagi asosiy qahramoni esa ketma-ket kulgili xatolaridan keyin zaxira oʻrindigʻida qoldirilgan Donnarumma oʻrniga darvozani qoʻriqlagan Rulli boʻldi. Argentinalik darvozabon birinchi boʻlim oʻrtalaridan oʻtganida ikkitalik seyv ijro etib, jamoasi joniga ora kirdi. Alkaras zarba berganida mezbonlar golni nishonlashga tayyor turishgandi, ammo argentinalik darvozabon yotgan holda toʻpni qaytarishga ulgurdi.",
+    "Boʻlim yakunlanishi arafasida esa u Dyusberri-Hollning jarima maydoni tashqarisidan yoʻllagan kuchli zarbasidan keyin darvozabon yana bir seyv ijro etishiga toʻgʻri keldi.",
+    "Birinchi boʻlim statistikasi Enso Mareska shogirdlari faqat omadi kelib gol oʻtkazmaganini koʻrsatadi: zarbalar soni boʻyicha – 6:2 (darvoza sohasiga toʻgʻri borgan zarbalar boʻyicha – 2:0) liverpulliklar foydasiga, xG – 0,68 ga qarshi 0,08, jarima maydoni ichida toʻpga teginishlar koʻrsatkichi – 11:9. Holand butun boʻlim davomida toʻpga atigi yetti bor tegindi.",
+    "«Manchester Siti» ikkinchi boʻlimni faol boshladi. Holand 49-daqiqada oʻyindagi ilk zarbasini berdi, ammo mezbonlar sardori Tarkovski chiziq ustida turib toʻpni toʻsib qoldi. Shu bilan «Siti»ning hujumdagi faolligi yana soʻndi, Holand esa oʻyinning qolgan qismida faqat toʻp uchun kurash chogʻida futbolkasi yirtilgani bilan yodda qoldi.",
+    "Ikkinchi boʻlimda ham ustunlik qilgan mezbonlar gʻalabaga yaqinroq edi. Ammo Rulli Dyusberri-Hollning oʻtkir burchakdan yoʻllagan zarbasini qaytardi, Alkaras esa yana bir qulay imkoniyatdan foydalana olmadi – bu safar toʻp toʻsin yuqorisidan oʻtib ketdi."
+   ],
+   "image": "https://storage.kun.uz/source/1/oIqsvrk7aGEa4EsFJ3-lTmHkcz48ndqT.jpg",
+   "url": "https://kun.uz/news/2026/12/30/siti-liverpulda-ochko-yoqotdi-67089",
+   "source": "Kun.uz",
+   "publishedAt": "2026-12-30T07:05:28.000Z",
+   "video": null,
+   "lang": "uz",
+   "tr": {}
+  },
+  {
+   "id": "w6193c",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - Lampard",
+   "title": "When midfielders score goals strikers dream of",
+   "summary": "Bournemouth’s Alex Scott rates and reacts to world class goals scored by Premier League midfielders, featuring goals from Dele Alli, Paul Scholes, Frank Lampard, and himself. How would you rate each goal out of 5 stars? Let us know in the comments.",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/ywEVHo5dAQk/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/ywEVHo5dAQk",
+   "source": "Premier League",
+   "publishedAt": "2026-12-29T14:01:28.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "ywEVHo5dAQk"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Yarim himoyachilar gol urishganda, hujumchilar orzu qiladilar",
+     "summary": "\"Bornmut\" a'zosi Aleks Skott Dele Alli, Pol Skoulz, Frenk Lempard va oʻzining gollari bilan Premer-liga yarim himoyachilari tomonidan kiritilgan jahon darajasidagi gollarni baholaydi va ularga munosabat bildiradi. Har bir golni 5 yulduzdan qanday baholaysiz? Izohlarda bizga xabar bering."
+    }
+   }
+  },
+  {
+   "id": "rrxo74",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Husanov - Everton",
+   "title": "Abduqodir Husanovning “Everton”ga qarshi oʻyini qanday baholandi?",
+   "summary": "Angliya Premyer-ligasining 18-turidan oʻrin olgan bahsda “Manchester Siti” safarda “Everton”ga qarshi maydonga tushdi. Oʻyin 0:0 hisobida durang bilan yakunlandi. Mazkur oʻyinda “shaharliklar“ bosh murabbiyi Enso Mareska jamoaning asosiy darvozaboni Janluiji Donnarumani zaxirada qoldirdi. Uning oʻrnini Xeronimo Rulyi…",
+   "body": [
+    "Angliya Premyer-ligasining 18-turidan oʻrin olgan bahsda “Manchester Siti” safarda “Everton”ga qarshi maydonga tushdi. Oʻyin 0:0 hisobida durang bilan yakunlandi.",
+    "Mazkur oʻyinda “shaharliklar“ bosh murabbiyi Enso Mareska jamoaning asosiy darvozaboni Janluiji Donnarumani zaxirada qoldirdi. Uning oʻrnini Xeronimo Rulyi egalladi.",
+    "Shuningdek, “Manchester Siti”ning oʻzbekistonlik himoyachisi Abduqodir Husanov ham oʻyinni zaxirada boshladi. U 64-daqiqaga kelib Mateush Nunyesh oʻrniga maydonga tushdi.",
+    "Uchrashuvda 30 daqiqa harakat qilgan Abduqodir Husanovning harakatlari Sofascore tomonidan 6,6 ballga baholandi. “Siti” tarkibida eng yuqori ballni darvozabon Rulyi olgan — 7,6 ball.",
+    "“Manchester Siti” keyingi turni 3-yanvar kuni “Tottenxem”ga qarshi oʻtkazadi. Uchrashuv “Etihad” stadionida boʻlib oʻtadi."
+   ],
+   "image": "https://gocdn.daryo.uz/large/uploads/99/9939faa3df0eb6f56e205eb178bb782ff5b4a814b1206e530c89c75f7d51d6fd.webp",
+   "url": "https://daryo.uz/2026/12/30/abduqodir-husanovning-evertonga-qarshi-oyini-qanday-baholandi/",
+   "source": "Daryo",
+   "publishedAt": "2026-12-30T05:37:21.000Z",
+   "video": null,
+   "lang": "uz",
+   "tr": {}
+  },
+  {
+   "id": "9di9yk",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - Mazraui AJOYIB QOʻYILGAN gol chizigʻini…",
+   "title": "Mazraoui INCREDIBLE Goal Line Clearance! 🇲🇦",
+   "summary": "Watch Noussair Mazraoui make an incredible goal-line clearance for Manchester United in their 2-0 win over Nottingham Forest.",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/INxKTvedeGo/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/INxKTvedeGo",
+   "source": "Premier League",
+   "publishedAt": "2026-12-29T13:30:14.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "INxKTvedeGo"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Mazraui AJOYIB QOʻYILGAN gol chizigʻini tozalash! 🇲🇦",
+     "summary": "Noussair Mazraui Nottingem Forest ustidan 2:0 hisobida gʻalaba qozongan \"Manchester Yunayted\" uchun ajoyib tarzda gol urishini tomosha qiling."
+    }
+   }
+  }
+ ]
+}
