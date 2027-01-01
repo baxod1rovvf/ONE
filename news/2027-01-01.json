@@ -1,0 +1,380 @@
+{
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T08:27:24.652Z",
+ "fact": {
+  "key": "Sea otters hold hands while they sleep",
+  "title": "Sea otters hold hands while they sleep",
+  "text": "Resting sea otters hold paws or wrap themselves in kelp so they don't drift apart.",
+  "source": "Wikipedia",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Sea_Otter_%28Enhydra_lutris%29_%2825169790524%29_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "imageSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Sea_Otter_%28Enhydra_lutris%29_%2825169790524%29_crop.jpg/330px-Sea_Otter_%28Enhydra_lutris%29_%2825169790524%29_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "url": "https://en.wikipedia.org/wiki/Sea_otter",
+  "lang": "en",
+  "tr": {
+   "uz": {
+    "title": "Dengiz otlari uxlayotganlarida qoʻllarini ushlab turishadi",
+    "text": "Dam olayotgan dengiz otterlari bir-biridan ajralib ketmasliklari uchun panjalarini ushlab turadilar yoki oʻzlarini laminariyaga oʻrashadi."
+   }
+  }
+ },
+ "items": [
+  {
+   "id": "196swo8",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Natija",
+   "short": "Natija - 2026 - Fulham - Arsenal",
+   "title": "HINCAPIE AND TZOLIS CAP OFF COMEBACK WIN - EXTENDED HIGHLIGHTS - Fulham vs Arsenal (1-2) - EPL",
+   "summary": "We ended 2026 victorious on Wednesday night at Craven Cottage, coming from behind to beat Fulham 2-1. Christos Tzolis tucked home Kai Havertz's pass after a tremendous launched throw from David Raya's penalty area late in the first half, and that proved to be the decisive goal in the contest. Piero Hincapie had…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/o4o9Z4fL7Sk/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=o4o9Z4fL7Sk",
+   "source": "Arsenal",
+   "publishedAt": "2027-01-01T00:00:05.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "o4o9Z4fL7Sk"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "HINCAPIE VA TZOLIS OʻZBEKISTON IQTISODIYoTIDA Gʻalaba qozonishdi - KOʻNGILGAN MA'LUMOTLAR - \"Fulxem\" - \"Arsenal\" (1:2) - APL",
+     "summary": "Biz 2026-yilni chorshanba kuni kechqurun Kreyven Kottejda gʻalaba bilan yakunladik va orqadan kelib, Fulxemni 2:1 hisobida magʻlub etdik. Birinchi boʻlim oxirida David Rayaning jarima maydonchasidan oshirib berilgan zarbasidan soʻng Kristos Tzolis Kay Havertsning uzatmasini aniq nishonga oldi va bu bahsda hal qiluvchi gol boʻldi. Piero Hincapie bor edi ..."
+    }
+   }
+  },
+  {
+   "id": "11drnxf",
+   "side": "football",
+   "topic": "news",
+   "kind": "Transfer",
+   "short": "Transfer - Marseille",
+   "title": "“Marsel” bir yil ichida tarkibi eng koʻp arzonlashgan klubga aylandi — Transfermarket",
+   "summary": "Transfermarket portali 2026-yil yakuniga koʻra dunyodagi tarkibi eng koʻp arzonlashgan klublar reytingini taqdim etdi. Futbolchilar qiymatining eng keskin pasayishi Fransiyaning “Marsel” klubida qayd etildi — 192 mln yevro . 2026-yilda tarkibi eng koʻp arzonlashgan klublar ( Transfermarket talqini): Oʻrin Klub…",
+   "body": [
+    "Transfermarket portali 2026-yil yakuniga koʻra dunyodagi tarkibi eng koʻp arzonlashgan klublar reytingini taqdim etdi.",
+    "Futbolchilar qiymatining eng keskin pasayishi Fransiyaning “Marsel” klubida qayd etildi — 192 mln yevro.",
+    "2026-yilda tarkibi eng koʻp arzonlashgan klublar (Transfermarket talqini):",
+    "Oʻrin",
+    "Klub",
+    "Mamlakat",
+    "Pasayish",
+    "Joriy qiymat",
+    "“Marsel”",
+    "Fransiya",
+    "-€192 mln",
+    "€206 mln",
+    "“Volfsburg”",
+    "Germaniya",
+    "-€147 mln",
+    "€89,1 mln",
+    "“Byornli”",
+    "Angliya",
+    "-€131 mln",
+    "€122 mln",
+    "“Vest Xem Yunayted”",
+    "Angliya",
+    "-€130 mln",
+    "€241 mln",
+    "“Vulverxempton”",
+    "Angliya",
+    "-€122 mln",
+    "€231 mln",
+    "“Lester Siti”",
+    "Angliya",
+    "-€105 mln",
+    "€57,2 mln",
+    "“Napoli”",
+    "Italiya",
+    "-€86,3 mln",
+    "€381 mln",
+    "“Jirona”",
+    "Ispaniya",
+    "-€82,9 mln",
+    "€63,7 mln",
+    "“Ayntraxt”",
+    "Germaniya",
+    "-€77,2 mln",
+    "€302 mln",
+    "10",
+    "“Atletik” Bilbao",
+    "Ispaniya",
+    "-€71,3 mln",
+    "€232 mln",
+    "2025-yilda tarkibi eng arzonlashgan klub sifatida Liverkuzenning “Bayer” jamoasi qayd etilgandi. Nemis klubi futbolchilarining umumiy narxi 183 million yevroga arzonlashgan."
+   ],
+   "image": "https://gocdn.daryo.uz/large/uploads/03/03d9793bf0a47071883352f2c63378e0b05ff506f867c362f56cc594bc6bc679.webp",
+   "url": "https://daryo.uz/2027/01/01/marsel-bir-yil-ichida-tarkibi-eng-kop-arzonlashgan-klubga-aylandi-transfermarket/",
+   "source": "Daryo",
+   "publishedAt": "2027-01-01T07:30:05.000Z",
+   "video": null,
+   "lang": "uz",
+   "tr": {}
+  },
+  {
+   "id": "1gy4god",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - 2026 - 2026 yilda urilgan 111 gol sari sayohat!",
+   "title": "The journey to 111 goals scored in 2026!",
+   "summary": "🔴 Get closer to LFC with All Red Video! Spoiler-free full match replays on demand, exclusive interviews, live audio and much more available now with a 14 day free trial. - Full details can be found at video.liverpoolfc.com - Ts&Cs apply You can edit the settings in order to make them as readable and personalised as…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/-i60X_2HzH8/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/-i60X_2HzH8",
+   "source": "Liverpool FC",
+   "publishedAt": "2026-12-31T20:00:39.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "-i60X_2HzH8"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "2026 yilda urilgan 111 gol sari sayohat!",
+     "summary": "🔴 All Red Video bilan LFCga yaqinlashing! Talab boʻyicha spoylersiz toʻliq oʻyinlarni takrorlash, eksklyuziv intervyular, jonli audio va boshqa koʻp narsalarni hozir 14 kunlik bepul sinov muddati bilan olish mumkin. - Toʻliq maʼlumotni video.liverpoolfc.com saytida topishingiz mumkin - Ts&C qoʻllaniladi Siz sozlamalarni oʻqish mumkin boʻlgan va moslashtirilgan qilib sozlashingiz mumkin…"
+    }
+   }
+  },
+  {
+   "id": "utxvke",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Bengals Shimoliy OFK chempionligini…",
+   "title": "Bengals clinch AFC North title as Chase dominates the Ravens",
+   "summary": "The Cincinnati Bengals clinched the AFC North title on New Year's Eve with a thrilling 37-30 overtime victory over the Baltimore Ravens, in which Ja'Marr Chase claimed three of Joe Burrow's four touchdown passes.",
+   "body": [
+    "Cincinnati (11-5), having won three straight, are heading to the NFL playoffs for the first time since 2022 after scoring on the opening possession of overtime, taking the ball 61 yards in eight plays. On this occasion, it was not Chase who found the end zone, although he did come up clutch on a crucial fourth-and-three from the Ravens' 41 yard-line to extend the game-winning drive. The sixth-year receiver caught it at the 32 and went 22 yards up the right sideline to the 10. Two plays later, Burrow, who completed 36 of 59 passes, connected with Andrei Iosivas to give the Bengals the lead. Baltimore (5-10-1) took over and were at the 47 before their drive stalled, with Cincinnati's Dexter Lawrence sacking Jacoby Brissett on third and fourth down to end the contest in front of a record crowd of 67,504 at Paycor Stadium. Latest NFL fixtures, results and UK kick-off times Get latest Sky Sports deals or stream with no contract Stats leaders Ravens: Passing: Jacoby Brissett, 23\\/31, 328 yards, 1 TD Rushing: Derrick Henry, 16 carries, 109 yards, 2 TDs Receiving: Zay Flowers, 7 catches, 120 Bengals: Passing: Joe Burrow, 36\\/59, 410 yards, 4 TDs Rushing: Samajie Perine, 8 carries, 22 yards Receiving: Ja'Marr Chase, 12 catches, 185 yards, 3 TDs It was Chase's fourth game with at least 175 receiving yards and three receiving touchdowns against the Ravens, already two more than any other player in NFL history against a single opponent. Only nine other players in NFL history have recorded multiple such games in their career against one team. \\\"It means something, but at this moment I'm not worried about any personal accolades,\\\" Chase said afterwards. \\\"I'll save that for the end of the year. I just want to help my team the best I can to get as far as we can. That's my job.\\\" Brissett completed 23 of 31 passes for 328 yards and a touchdown for Baltimore, while Derrick Henry had 16 carries for 109 yards and two scores, but turnovers ruined the Ravens' chances of winning in regulation Chase's third TD tied the game at 30-30 with three minutes remaining before Baltimore got the ball and appeared to be driving for a game-winning field goal. But Cincinnati linebacker Demetrius Knight Jr recovered a Brissett fumble at the Bengals' 31-yard line with 53 seconds remaining after the quarterback mishandled the snap. The Bengals had no timeouts but got to the Ravens' 35 when Drew Sample had a 14-yard reception with six seconds left. However, Burrow could not spike the ball in time to set up a possible game-winning field goal, and so he and the Bengals had to instead finish the job in overtime. \\\"I thought we challenged them, actually,\\\" Ravens head coach Jesse Minter said. \\\"On the fourth down [in overtime], the ball went right through our DB's hands, and we had a chance to intercept the ball. \\\"We were a little limited, maybe, in some of the stuff we were trying to do, but I give those guys credit. They made a bunch of plays.\\\" Watch the 2026 NFL season live on Sky Sports, including every minute of the playoffs and Super Bowl LXI on Sunday February 14, 2027. Get Sky Sports or stream contract-free with NOW. \",\"mainEntityOfPage\": {\"@type\": \"WebPage\",\"url\": \"/nfl/news/13629032/nfl-cincinnati-bengals-win-afc-north-as-jamarr-chase-and-joe-burrow-star-in-overtime-win-over-baltimore-ravens\"},\"wordCount\": \"696\",\"inLanguage\": \"en-GB\",\"genre\": \"American Football\",\"publisher\": {\"@type\": \"Organization\",\"@id\": \"#Publisher\",\"name\": \"Sky Sports\",\"logo\": {\"@type\": \"ImageObject\",\"@id\": \"#Logo\",\"url\": \"https://e0.365dm.com/tvlogos/channels/Sky-Sports-Logo.png\",\"width\": \"172\",\"height\": \"36\"}},\"headline\": \"NFL: Cincinnati Bengals win AFC North as Ja'Marr Chase and Joe Burrow star in overtime win over Baltimore Ravens\",\"description\": \"Joe Burrow throws for 410 yards passing and four touchdowns, with three of those to Ja'Marr Chase, as part of a 12-catch and 185-yard outing; watch the Detroit Lions take on Chicago Bears for the NFC North title live on Sky Sports at 9.25pm on Sunday \",\"dateline\": \"London,UK\",\"copyrightHolder\": {\"@id\":\"#Publisher\"},\"author\": {\"@id\":\"#Publisher\"},\"datePublished\": \"2027-01-01T07:12:00+0000\",\"dateModified\": \"2027-01-01T08:05:45+0000\",\"dateCreated\": \"2027-01-01T07:13:58+0000\",\"image\": {\"@type\": \"ImageObject\",\"url\": \"https://e0.365dm.com/27/01/2048x1152/skysports-jamarr-chase-cincinnati-bengals_7445513.jpg?20270101074750\",\"width\": 2048,\"height\": 1152 } ,\"url\":\"/nfl/news/13629032/nfl-cincinnati-bengals-win-afc-north-as-jamarr-chase-and-joe-burrow-star-in-overtime-win-over-baltimore-ravens\" } Skip to main content Sky Sports Homepage Open menu Home Sports Football F1 Cricket Rugby Union Rugby League Golf Boxing NFL Tennis NBA Racing Darts Netball MMA More Sports Scores Football F1 Cricket Rugby Union Rugby League Golf NFL Tennis Watch Sky Bet More Podcasts Upcoming on Sky Get Sky Sports Sky Sports App Sky Sports with no contract Kick It Out British South Asians in Football Watch Sky Sports NFL",
+    "Joe Burrow throws for 410 yards passing and four touchdowns, with three of those to Ja'Marr Chase, as part of a 12-catch and 185-yard outing; watch the Detroit Lions take on Chicago Bears for the NFC North title live on Sky Sports at 9.25pm on Sunday",
+    "Friday 1 January 2027 08:05, UK",
+    "Please use Chrome browser for a more accessible video player",
+    "The Cincinnati Bengals clinched the AFC North title on New Year's Eve with a thrilling 37-30 overtime victory over the Baltimore Ravens, in which Ja'Marr Chase claimed three of Joe Burrow's four touchdown passes.",
+    "Cincinnati (11-5), having won three straight, are heading to the NFL playoffs for the first time since 2022 after scoring on the opening possession of overtime, taking the ball 61 yards in eight plays.",
+    "On this occasion, it was not Chase who found the end zone, although he did come up clutch on a crucial fourth-and-three from the Ravens' 41 yard-line to extend the game-winning drive. The sixth-year receiver caught it at the 32 and went 22 yards up the right sideline to the 10.",
+    "Two plays later, Burrow, who completed 36 of 59 passes, connected with Andrei Iosivas to give the Bengals the lead.",
+    "Baltimore (5-10-1) took over and were at the 47 before their drive stalled, with Cincinnati's Dexter Lawrence sacking Jacoby Brissett on third and fourth down to end the contest in front of a record crowd of 67,504 at Paycor Stadium.",
+    "Please use Chrome browser for a more accessible video player",
+    "Ravens:",
+    "Bengals:",
+    "It was Chase's fourth game with at least 175 receiving yards and three receiving touchdowns against the Ravens, already two more than any other player in NFL history against a single opponent. Only nine other players in NFL history have recorded multiple such games in their career against one team.",
+    "\"It means something, but at this moment I'm not worried about any personal accolades,\" Chase said afterwards. \"I'll save that for the end of the year. I just want to help my team the best I can to get as far as we can. That's my job.\"",
+    "Brissett completed 23 of 31 passes for 328 yards and a touchdown for Baltimore, while Derrick Henry had 16 carries for 109 yards and two scores, but turnovers ruined the Ravens' chances of winning in regulation",
+    "Chase's third TD tied the game at 30-30 with three minutes remaining before Baltimore got the ball and appeared to be driving for a game-winning field goal.",
+    "But Cincinnati linebacker Demetrius Knight Jr recovered a Brissett fumble at the Bengals' 31-yard line with 53 seconds remaining after the quarterback mishandled the snap.",
+    "The Bengals had no timeouts but got to the Ravens' 35 when Drew Sample had a 14-yard reception with six seconds left. However, Burrow could not spike the ball in time to set up a possible game-winning field goal, and so he and the Bengals had to instead finish the job in overtime.",
+    "\"I thought we challenged them, actually,\" Ravens head coach Jesse Minter said. \"On the fourth down [in overtime], the ball went right through our DB's hands, and we had a chance to intercept the ball."
+   ],
+   "image": "https://e1.365dm.com/27/01/1920x1080/skysports-jamarr-chase-cincinnati-bengals_7445513.jpg?20270101074750",
+   "url": "https://www.skysports.com/nfl/news/12040/13629032/nfl-cincinnati-bengals-win-afc-north-as-jamarr-chase-and-joe-burrow-star-in-overtime-win-over-baltimore-ravens",
+   "source": "Sky Sports",
+   "publishedAt": "2027-01-01T07:12:00.000Z",
+   "video": null,
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Bengals Shimoliy OFK chempionligini qoʻlga kiritdi, chunki Chase Ravens ustidan hukmronlik qilmoqda",
+     "summary": "Cincinnati Bengals yangi yil arafasida Baltimor Ravens ustidan 37:30 qoʻshimcha vaqtda hayajonli gʻalaba qozonib, OFKning Shimoliy chempionligini qoʻlga kiritdi, bunda Ja'Marr Cheyz Jo Berrouning toʻrtta toʻp uzatishidan uchtasini qoʻlga kiritdi.",
+     "body": [
+      "Cincinnati (11-5), uchta ketma-ket gʻalaba qozonib, sakkizta oʻyinda toʻpni 61 yardga olib, qoʻshimcha vaqtda birinchi oʻyinda gol urib, 2022 yildan beri birinchi marta NFL pley-off bosqichiga yoʻl oldi. Shu munosabat bilan, Cheys yakuniy zonani topmadi, garchi u oʻyinda gʻalaba qozonish yoʻlini kengaytirish uchun qargʻalarning 41 yard chizigʻidan hal qiluvchi toʻrtinchi va uchinchi oʻrinni egallab oldi. Oltinchi yil qabul qiluvchisi uni 32 da ushladi va 22 yard oʻng tomonda 10 ga chiqdi. Ikki oʻyindan soʻng 59 oʻtishdan 36 tasini bajargan Burrow, Bengalsga etakchilik qilish uchun Andrey Iosivas bilan bogʻlandi. Baltimor (5-10-1) oʻz boshqaruvini qoʻlga oldi va ularning haydash toʻxtab qolganidan oldin 47-da edi, Cincinnati'dan Dekster Lourens uchinchi va toʻrtinchi oʻrinlarda Jeykobi Brissettni ishdan boʻshatib, Paycor stadionida rekord darajadagi 67,504 tomoshabin oldida musobaqani yakunladi. Eng soʻnggi NFL oʻyinlari, natijalari va Buyuk Britaniya boshlanish vaqtlari. Eng soʻnggi Sky Sports takliflarini oling yoki shartnomasiz translatsiya qiling. Statistika yetakchilari Ravens: Oʻtish: Jeykobi Brissett, 23\\/31, 328 yard, 1 TD Rushing: Derrik Genri, 16 yard, 109 yard, 2 TD. Bengals: Toʻp uzatish: Jo Berrou, 36\\/59, 410 yard, 4 TD Russhing: Samajie Perine, 8 ta yuk, 22 yard Qabul qilish: Ja'Marr Chase, 12 ushlash, 185 yard, 3 TD. Ravens, bitta raqibga qarshi NFL tarixidagi har qanday boshqa oʻyinchidan allaqachon ikkitasi koʻp. NFL tarixidagi faqat toʻqqiz nafar boshqa oʻyinchi oʻz faoliyatida bir jamoaga qarshi bir nechta bunday oʻyinlarni qayd etgan. \"Bu nimanidir anglatadi, lekin hozir men hech qanday shaxsiy maqtovlar haqida tashvishlanmayman\", dedi keyin Cheyz. \"Men buni yil oxirigacha saqlab qoʻyaman. Men jamoamga qoʻlimizdan kelganicha yordam berishni xohlayman. Bu mening ishim.\" Brissett 328 yardga 31 pasdan 23 tasini va Baltimorga tegdaunni amalga oshirdi, Derrik Genri esa 16 ta uzatmani 109 yard va ikkita gol bilan gʻalaba qozondi. reglament Chase uchinchi TD Baltimor toʻp olish va oʻyin gʻalaba maydoni gol uchun haydab koʻrinishidan uch daqiqa qolganida 30-30 oʻyinni tenglashtirdi. Ammo Cincinnati himoyachisi Demetrius Knight Jr Bengalsning 31-yard chizigʻida Brissettning zarbasini tikladi, 53 soniya qolganda, himoyachi zarbani notoʻgʻri boshqargan. Bengallarning taym-autlari yoʻq edi, ammo Drew Sample olti soniya qolganda 14 yardlik qabulga ega boʻlganida, Ravens' 35ga etib bordi. Biroq, Burrow oʻyinda gʻalaba qozonish mumkin boʻlgan maydon golini oʻrnatish uchun toʻpni oʻz vaqtida aylantira olmadi va shuning uchun u va Bengals ishni qoʻshimcha vaqtda tugatishga majbur boʻlishdi. \"Aslida biz ularga qarshi chiqdik deb oʻyladim\", dedi \"Ravens\" bosh murabbiyi Jessi Minter. \\\"Toʻrtinchi boʻlimda [qoʻshimcha vaqtda] toʻp toʻgʻridan-toʻgʻri DBning qoʻlidan oʻtib ketdi va bizda toʻpni ushlab olish imkoniyati paydo boʻldi. \\\"Biz biroz cheklangan edik, ehtimol, biz qilmoqchi boʻlgan ba'zi ishlarda, lekin men oʻsha yigitlarni hurmat qilaman. Ular bir qancha oʻyinlarni oʻtkazdilar.\\\" 2027-yil, 14-fevral, yakshanba kuni NFL-2026 mavsumini, jumladan, pley-off va Super Bowl LXIning har bir daqiqasini Sky Sports orqali jonli tomosha qiling. Sky Sports-ni oling yoki HOZIR bilan shartnomasiz translatsiya qiling. \",\"mainEntityOfPage\": {\"@type\": \"url\"Page \"/nfl/news/13629032/nfl-cincinnati-bengals-win-afc-north-as-jamarr-chase-and-joe-burrow-star-in-overtime-win-over-baltimore-ravens\"},\"wordCount\": \"696\",\"inLanguage\": \"en-\"\"geni\" Futbol\",\"noshir\": {\"@turi\": \"Tashkilot\",\"@id\": \"#Nashriyot\",\"name\": \"Sky Sports\",\"logo\": {\"@type\": \"ImageObject\",\"@id\": \"#Logo\",\"url\": \"https://e0.365dm.com/tvlogos/channels/Sky-Sports-Logo.png\",\"width\": \"172\",\"height\": \"36\"}},\"headline\": \"NFL: Cincinnati Bengals Shimoliy OFKni magʻlub etdi, Ja'Marr Cheyz va Jo Berrou qoʻshimcha taymlarda \"Barrow\" ustidan gʻalaba qozonishdi \":\" 410 yard oʻtish va toʻrtta teginish, ulardan uchtasi Ja'Marr Chase, 12 va 185 yardlik sayohatning bir qismi sifatida; yakshanba kuni soat 21:25 da Detroit Lionsning Chikago Ayiqlariga qarshi oʻyinini tomosha qiling, yakshanba kuni soat 21:25da. {\"@id\":\"#Publisher\"},\"muallif\": {\"@id\":\"#Publisher\"},\"datePublished\": \"2027-01-01T07:12:00+0000\",\"dateModified\": \"2027-01-01T08:05:04\"da, \"2027-01-01T07:13:58+0000\",\"rasm\": {\"@type\": \"ImageObject\",\"url\": \"https://e0.365dm.com/27/01/2048x1152/skysports-jamarr-chase-cincinnati-bengals_7445513.jpg?20270101074750\",\"kenglik\": 2048,\"balandlik\": 1152 ,\"url\":\"/nfl/news/13629032/nfl-cincinnati-bengals-win-afc-north-as-jamarr-chase-and-joe-burrow-star-in-overtime-win-over-baltimore-ravens\" } Asosiy tarkibga oʻtish Sky Sports Focketot Open menu Ruby Sports Ruby Sports ligasi Bosh sahifasi. NFL Tennis NBA Racing Darts Netbol MMA Koʻproq Sport natijalari Futbol F1 Kriket Regbi Ittifoqi Regbi Ligasi Golf NFL Tennis tomoshasi Sky Bet Koʻproq podkastlar Osmonda Kelgusi Sky Sports Sky Sports ilovasini oling Sky Sports hech qanday shartnomasiz Kick It Out Britaniya janubiy osiyoliklari Futbolda Sky Sports NFL tomosha qiling",
+      "Jou Burrow 410 yard oʻtib, toʻrtta teginish uchun uradi, ulardan uchtasi Ja'Marr Chasega, 12-qoʻlga olish va 185-yardga chiqishning bir qismi sifatida; Yakshanba kuni soat 21:25 da Sky Sports telekanalida jonli efirda Detroyt Lionsning NFC North chempionligi uchun Chikago Ayiqlariga qarshi oʻyinini tomosha qiling.",
+      "Juma 1 Yanvar 2027 08:05, Buyuk Britaniya",
+      "Iltimos, qulayroq video pleer uchun Chrome brauzeridan foydalaning",
+      "Cincinnati Bengals yangi yil arafasida Baltimor Ravens ustidan 37:30 qoʻshimcha vaqtda hayajonli gʻalaba qozonib, OFKning Shimoliy chempionligini qoʻlga kiritdi, bunda Ja'Marr Cheyz Jo Berrouning toʻrtta toʻp uzatishidan uchtasini qoʻlga kiritdi.",
+      "Cincinnati (11-5), uchta ketma-ket gʻalaba qozonib, sakkizta oʻyinda toʻpni 61 yardga olib, qoʻshimcha vaqtda birinchi oʻyinda gol urib, 2022 yildan beri birinchi marta NFL pley-off bosqichiga yoʻl oldi.",
+      "Shu munosabat bilan, Cheys yakuniy zonani topmadi, garchi u oʻyinda gʻalaba qozonish yoʻlini kengaytirish uchun qargʻalarning 41 yard chizigʻidan hal qiluvchi toʻrtinchi va uchinchi oʻrinni egallab oldi. Oltinchi kurs qabul qiluvchisi uni 32da ushladi va oʻng chiziqdan 22 yard yuqoriga chiqib, 10ga chiqdi.",
+      "Ikki oʻyindan soʻng, 59 ta pasdan 36 tasini toʻldirgan Berrou Andrey Iosivas bilan bogʻlanib, bengallarga ustunlik berdi.",
+      "Baltimor (5-10-1) oʻz boshqaruvini qoʻlga oldi va ularning haydash toʻxtab qolganidan oldin 47-da edi, Cincinnati'dan Dekster Lourens uchinchi va toʻrtinchi oʻrinlarda Jeykobi Brissettni ishdan boʻshatib, Paycor stadionida rekord darajadagi 67,504 tomoshabin oldida musobaqani yakunladi.",
+      "Iltimos, qulayroq video pleer uchun Chrome brauzeridan foydalaning",
+      "Qargʻalar:",
+      "Bengallar:",
+      "Bu Chasening toʻrtinchi oʻyini boʻlib, kamida 175 qabul qilish yardlari va qargʻalarga qarshi uchta toʻpni qabul qilishdi, bu NFL tarixidagi bitta raqibga qarshi har qanday boshqa oʻyinchidan ikki marta koʻp. NFL tarixidagi faqat toʻqqiz nafar boshqa oʻyinchi oʻz faoliyatida bir jamoaga qarshi bir nechta bunday oʻyinlarni qayd etgan.",
+      "\"Bu nimanidir anglatadi, lekin hozir men hech qanday shaxsiy maqtovlar haqida tashvishlanmayman\", dedi Cheyz. \"Men buni yil oxirigacha saqlab qoʻyaman. Men shunchaki jamoamga qoʻldan kelgancha yordam berishni xohlayman. Bu mening ishim.\"",
+      "Brissett 328 yardga 31 ta pasdan 23 tasini va Baltimorga tegmani bajardi, Derrik Genri esa 109 yardga 16 ta uzatma va ikkita gol urdi, ammo oʻzgarishlar Ravensning reglamentda gʻalaba qozonish imkoniyatini yoʻqotdi.",
+      "Chase uchinchi TD oʻyinni tenglashtirdi 30-30 Baltimor toʻpni olishiga uch daqiqa qolganda va oʻyinda gʻalaba qozonish uchun maydonga tushdi.",
+      "Ammo Cincinnati himoyachisi Demetrius Knight Jr Bengalsning 31-yard chizigʻida Brissettning zarbasini tikladi, 53 soniya qolganda, himoyachi zarbani notoʻgʻri boshqargan.",
+      "Bengallarning taym-autlari yoʻq edi, ammo Drew Sample olti soniya qolganda 14 yardlik qabulga ega boʻlganida, Ravens' 35ga etib bordi. Biroq, Burrow oʻyinda gʻalaba qozonish mumkin boʻlgan maydon golini oʻrnatish uchun toʻpni oʻz vaqtida aylantira olmadi va shuning uchun u va Bengals ishni qoʻshimcha vaqtda tugatishga majbur boʻlishdi.",
+      "\"Men ularga raqib boʻldik deb oʻyladim,\" dedi \"Ravens\" bosh murabbiyi Jessi Minter. “Toʻrtinchi boʻlimda (qoʻshimcha vaqtda) toʻp toʻgʻridan-toʻgʻri DB ning qoʻlidan oʻtib ketdi va bizda toʻpni ushlab olish imkoniyati boʻldi."
+     ]
+    }
+   }
+  },
+  {
+   "id": "1i9blzz",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - 2026 - 2026-yilgi Premer-ligadagi ENG YAXSHI…",
+   "title": "The BEST Premier League Goals Of 2026",
+   "summary": "As 2026 draws to a close, sit back and enjoy the very best goals we've been treated to in the Premier League over the last 12 months! Here's to many more in 2027! 🎉 Chapters 📖⤵️ 0:00 Diego Gomez: Brighton v Crystal Palace 0:20 Dominic Solanke: Spurs v Man City 0:42 Harrison Reed: Fulham v Liverpool 1:02 Matias…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/wQEBT-MRuVk/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=wQEBT-MRuVk",
+   "source": "Premier League",
+   "publishedAt": "2026-12-31T18:01:27.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "wQEBT-MRuVk"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "2026-yilgi Premer-ligadagi ENG YAXSHI gollar",
+     "summary": "2026 yil nihoyasiga yetar ekan, orqaga oʻtiring va soʻnggi 12 oy davomida Premer-ligada urgan eng yaxshi gollardan bahramand boʻling! 2027-yilda yana koʻp narsalar! 🎉 Boʻlimlar 📖⤵️ 0:00 Diego Gomes: \"Brayton\" - \"Kristal Pelas\" 0:20 Dominik Solanke: \"Spurs\" - \"Man Siti\" 0:42 Xarrison Rid: \"Fulxem\" - \"Liverpul\" 1:02 Matias..."
+    }
+   }
+  },
+  {
+   "id": "sywu3o",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Lahza",
+   "short": "Lahza - 2026 - Rasmlarda 2026!",
+   "title": "2026 in pictures!",
+   "summary": "Another incredible year! 💪 Go deeper with CITY+. Watch live games, full-match replays and exclusive City Studios documentaries with a subscription: Explore more from Manchester City:",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/p4xHkmDCg88/hqdefault.jpg",
+   "url": "https://www.youtube.com/shorts/p4xHkmDCg88",
+   "source": "Manchester City",
+   "publishedAt": "2026-12-31T17:24:07.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "p4xHkmDCg88"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Rasmlarda 2026!",
+     "summary": "Yana bir aql bovar qilmaydigan yil! 💪 CITY+ bilan chuqurroq boring. Obuna bilan jonli oʻyinlar, toʻliq oʻyin takrori va City Studios hujjatli filmlarini tomosha qiling: Manchester Siti haqida koʻproq maʼlumot oling:"
+    }
+   }
+  },
+  {
+   "id": "9il4v9",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - Arsenal - Chelsea",
+   "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+   "summary": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
+   "body": [
+    "Arsenal to rival Chelsea for Alex Scott, RB Leipzig increase asking price for Antonio Nusa, Bayern Munich officially inform Liverpool of Rio Ngumoha interest.",
+    "Arsenal are emerging as serious rivals to Chelsea to sign Bournemouth's England midfielder Alex Scott, 23, in January. (Talksport), external",
+    "But Arsenal have been dealt a blow in their attempts to sign winger Antonio Nusa, 21, as RB Leipzig have increased their asking price for the Norwegian to more than £83m. (Fabrizio Romano), external",
+    "Bayern Munich have officially informed Liverpool of their interest in 18-year-old England winger Rio Ngumoha. (Florian Plettenberg) , external",
+    "Brighton have emerged as a leading contender to sign Serbian striker Mihajlo Cvetkovic, 19, from Anderlecht for around £25m. (Teamtalk), external",
+    "Manchester United and Tottenham target, Greece striker Vangelis Pavlidis, 28, is unwilling to leave Benfica in January. (Sun), external",
+    "Paris FC's French centre-back Mohamed Sylla, 17, is also on Manchester United's radar. (L'Equipe - in French) , external",
+    "Everton, Aston Villa, Chelsea and Bournemouth are all interested in Boca Juniors' Argentine midfielder Milton Delgado, 21. (Teamtalk), external",
+    "Chelsea have no plans to sell English striker Danny Welbeck, 36, in January, despite him failing to score a league goal this season. (Telegraph), external",
+    "Chelsea are also yet to agree a new contract with England defender Levi Colwill, 23, after an agreement could not be reached in recent talks. (Sky Sports), external",
+    "Everton have enquired about signing German striker Stefano Marino, 22, from Paderborn as they seek attacking reinforcements in January. (Teamtalk), external",
+    "Napoli and Belgium midfielder Kevin de Bruyne, 35, is closing in on a January move to PSV Eindhoven. (Sacha Tavolieri), external",
+    "Championship rivals Southampton, Wrexham and Burnley are battling to sign Bournemouth and Canada striker Daniel Jebbison, who is available for £8.3m. (i paper), external",
+    "Chelsea will cut short the loan spell of English striker Jesse Derry, 19, at Sporting after he only made one start for the Portuguese club. (Sky Sports), external",
+    "Chilean Alexis Sanchez, 38, is set to have his contract terminated by Major League Soccer club CF Montreal following an unsuccessful spell in Canada. (Athletic - subscription required), external"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1656/live/4ad72940-053f-11f2-b462-6bbda1ac84cb.png",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "publishedAt": "2026-12-31T20:39:11.000Z",
+   "video": null,
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "\"Arsenal\" Skott uchun \"Chelsi\"ga raqib boʻladi - juma kungi gʻiybat",
+     "summary": "\"Arsenal\" Aleks Skott uchun \"Chelsi\"ga raqib boʻladi, \"RB Leyptsig\" Antonio Nusa uchun narxni koʻtardi va \"Bavariya\" \"Liverpul\"ga Rio Ngumoha qiziqishini rasman ma'lum qiladi va yana koʻp narsalar.",
+     "body": [
+      "\"Arsenal\" Aleks Skott uchun \"Chelsi\"ga raqib boʻladi, \"RB Leyptsig\" Antonio Nusaning narxini oshirdi, \"Bavariya\" rasman \"Liverpul\"ga Rio Ngumoha qiziqish bildirmoqda.",
+      "\"Arsenal\" yanvar oyida \"Bornmut\"ning angliyalik yarim himoyachisi, 23 yoshli Aleks Skottni sotib olish uchun \"Chelsi\"ga jiddiy raqib sifatida paydo boʻlmoqda. (Talksport), tashqi",
+      "Ammo \"Arsenal\" qanot himoyachisi 21 yoshli Antonio Nusani qoʻlga kiritishga urinishlarida zarba boʻldi, chunki RB Leyptsig norvegiyalik futbolchining narxini 83 million funt sterlingga oshirdi. (Fabritsio Romano), tashqi",
+      "Myunxenning \"Bavariya\" klubi \"Liverpul\"ga Angliya terma jamoasining 18 yoshli vingeri Rio Ngumoxaga qiziqish bildirayotganini rasman ma'lum qildi. (Florian Plettenberg), tashqi",
+      "\"Brayton\" \"Anderlext\"dan 19 yoshli serbiyalik hujumchi Mixaylo Tsvetkovichni taxminan 25 million funt sterlingga sotib olish uchun asosiy da'vogarga aylandi. (Teamtalk), tashqi",
+      "\"Manchester Yunayted\" va \"Tottenxem\"ning nishoni, Gretsiya terma jamoasi hujumchisi 28 yoshli Vangelis Pavlidis yanvarda \"Benfika\"ni tark etishni istamayapti. (Quyosh), tashqi",
+      "Parij klubining fransiyalik markaziy himoyachisi, 17 yoshli Muhammad Silla ham «Manchester Yunayted»ning radarida. (L'Equipe - frantsuz tilida) , tashqi",
+      "\"Boka Xuniors\"ning argentinalik yarim himoyachisi, 21 yoshli Milton Delgadoga \"Everton\", \"Aston Villa\", \"Chelsi\" va \"Bornmut\" qiziqish bildirmoqda. (Teamtalk), tashqi",
+      "\"Chelsi\" 36 yoshli ingliz hujumchisi Denni Uelbekni joriy mavsumda ligada gol ura olmaganiga qaramay, yanvar oyida sotishni rejalashtirmayapti. (Telegraf), tashqi",
+      "\"Chelsi\" ham soʻnggi muzokaralarda kelishuvga erishilmagandan soʻng, 23 yoshli Angliya terma jamoasi himoyachisi Levi Kolvill bilan yangi shartnoma boʻyicha kelisha olmadi. (Sky Sports), tashqi",
+      "\"Everton\" yanvar oyida hujumchilarni kuchaytirmoqchi boʻlgan \"Paderborn\"dan 22 yoshli nemis hujumchisi Stefano Marinoni sotib olishni soʻradi. (Teamtalk), tashqi",
+      "\"Napoli\" klubi va Belgiya terma jamoasi yarim himoyachisi, 35 yoshli Kevin de Bryuyne yanvarda PSV Eyndxovenga oʻtishga yaqin turibdi. (Sacha Tavolieri), tashqi",
+      "Chempionatdagi raqiblar Sautgempton, Rekxem va Bernli 8,3 million funt sterling evaziga \"Bornmut\" va Kanada hujumchisi Daniel Jebbisonni qoʻlga kiritish uchun kurashmoqda. (men qogʻoz), tashqi",
+      "\"Chelsi\" 19 yoshli ingliz hujumchisi Jessi Derrini Portugaliya klubida bor-yoʻgʻi bir marta boshlaganidan soʻng \"Sporting\"da ijara muddatini qisqartiradi. (Sky Sports), tashqi",
+      "38 yoshli chililik Aleksis Sanches Kanadadagi muvaffaqiyatsizlikdan soʻng, Oliy Liga futbol klubi CF Monreal bilan shartnomasini bekor qilmoqchi. (Atletik - obuna kerak), tashqi"
+     ]
+    }
+   }
+  },
+  {
+   "id": "10zr09b",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - 2026 - Flick",
+   "title": "KOEMAN'S SPECIAL VISIT! - LAST TRAINING OF 2026",
+   "summary": "FC Barcelona legend and former head coach Ronald Koeman paid a special visit to Barça's final training session of 2026. The Dutchman, who scored the historic winning goal at Wembley in 1992 to secure the Club's first European Cup, reunited with Barça as Hansi Flick's team wrapped up the year.",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/LWue6mDOAjw/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=LWue6mDOAjw",
+   "source": "FC Barcelona",
+   "publishedAt": "2026-12-31T16:18:58.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "LWue6mDOAjw"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "KOEMANNING MAXSUS TAHRIFI! - 2026 YIL SOʻNGI TRENING",
+     "summary": "\"Barselona\" afsonasi va sobiq bosh murabbiyi Ronald Kuman \"Barsa\"ning 2026 yilgi soʻnggi mashgʻulotiga maxsus tashrif buyurdi. 1992 yilda \"Uembli\"da tarixiy gʻalaba golini urib, klubning ilk evrokubogini qoʻlga kiritgan gollandiyalik futbolchi Hansi Flik jamoasi yilni yakunlaganida \"Barsa\" bilan yana birlashdi."
+    }
+   }
+  },
+  {
+   "id": "ur5yb1",
+   "side": "football",
+   "topic": "news",
+   "kind": "Yangilik",
+   "short": "Yangilik - 16 yoshli angliyalik hujumchi “Real”…",
+   "title": "16 yoshli angliyalik hujumchi “Real” Madrid klubiga oʻtdi",
+   "summary": "“Manchester Yunayted” klubining 16 yoshli hujumchisi Jey-Jey Gabriel “Real” akademiyasiga qoʻshiladigan boʻldi. Bu haqida Madrid klubi rasman xabar berdi. Avvalroq “Real” angliyalik futbolchining transferi uchun 1 million yevrodan ortiq mablag‘ toʻlashi haqida xabar berilgan edi. Nufuzli insayderlar ma’lumotiga koʻra…",
+   "body": [
+    "“Manchester Yunayted” klubining 16 yoshli hujumchisi Jey-Jey Gabriel “Real” akademiyasiga qoʻshiladigan boʻldi. Bu haqida Madrid klubi rasman xabar berdi.",
+    "Avvalroq “Real” angliyalik futbolchining transferi uchun 1 million yevrodan ortiq mablag‘ toʻlashi haqida xabar berilgan edi. Nufuzli insayderlar ma’lumotiga koʻra, hujumchi “Real”ning ikkinchi jamoasida toʻp suradi va asosiy tarkib mashgʻulotlariga jalb etib boriladi.",
+    "Eslatib oʻtamiz, Gabriel 2026-yil noyabr oyidayoq “Manchester Yunayted”dan ketishini ma’lum qilgan edi.",
+    "Gabriel \"Manchester Yunayted\"ning yoshlar jamoasida oʻtgan mavsumlarning eng yaxshi futbolchisi sifatida e’tirof etilgan. Jumladan, 2025/26-yilgi mavsumda U-18 jamoasida 21 ta oʻyinda maydonga tushib, 20 ta gol kiritishga muvaffaq boʻlgan."
+   ],
+   "image": "https://gocdn.daryo.uz/large/2027/01/01/e5282fb14ec96e0c160bc12c77c70c55c1731cf4c66d1281fc927fd430571d0f.webp",
+   "url": "https://daryo.uz/2027/01/01/16-yoshli-angliyalik-hujumchi-real-madrid-klubiga-otdi/",
+   "source": "Daryo",
+   "publishedAt": "2027-01-01T06:10:42.000Z",
+   "video": null,
+   "lang": "uz",
+   "tr": {}
+  },
+  {
+   "id": "1lb2py1",
+   "side": "football",
+   "topic": "moments",
+   "kind": "Gol",
+   "short": "Gol - 2026 - Chelsea",
+   "title": "Goal of the Year - Chelsea FC 2026",
+   "summary": "🤔 Which goal is your favourite from 2026? You decide... For all the latest updates, team news and launches, visit: --- ABOUT CHELSEA FOOTBALL CLUB Founded in 1905, Chelsea Football Club is an English professional football club based in Fulham, West London with Stamford Bridge as the home of the club. Competing in the…",
+   "body": null,
+   "image": "https://i.ytimg.com/vi/LYaflNsYL8w/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=LYaflNsYL8w",
+   "source": "Chelsea FC",
+   "publishedAt": "2026-12-31T14:15:21.000Z",
+   "video": {
+    "provider": "youtube",
+    "id": "LYaflNsYL8w"
+   },
+   "lang": "en",
+   "tr": {
+    "uz": {
+     "title": "Yilning eng yaxshi goli - \"Chelsi\" 2026",
+     "summary": "🤔 2026-yildan qaysi gol sizga yoqadi? Oʻzingiz qaror qilasiz... Barcha soʻnggi yangiliklar, jamoa yangiliklari va ishga tushirish uchun tashrif buyuring: --- CHELSEA FUTBALL CUB HAQIDA 1905 yilda tashkil etilgan Chelsea Football Club - Angliyaning professional futbol klubi boʻlib, Gʻarbiy Londonning Fulhem shahrida joylashgan boʻlib, klubning uyi Stamford Bridj hisoblanadi. Musobaqalarda…"
+    }
+   }
+  }
+ ]
+}
